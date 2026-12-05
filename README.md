@@ -52,3 +52,19 @@ Feature Engineering: Generate additional columns such as Gross Revenue, Net Reve
 The cleaned dataset is saved as:
 
 data/cleaned_data.csv
+
+
+## 3. Required Project Structure
+
+
+```text
+city-pulse/
+├── readme.md
+├── setup.sh
+├── requirement.txt
+├── data/
+│   └── raw_data.csv
+└── scripts/
+    ├── clean.py
+    └── analysis.py
+```
