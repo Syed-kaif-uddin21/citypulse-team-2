@@ -8,7 +8,7 @@
 5. Harsita 
 1. Project Overview
 
-Project Name: City Pulse
+# Project Name: City Pulse
 Domain: Retail – Multi-City Omnichannel Operations
 Technology: Python, Pandas, NumPy
 Development Environment: Visual Studio Code (VS Code)
