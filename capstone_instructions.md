@@ -8,7 +8,7 @@
 * **Dataset:** `data/raw_data.csv` (1,235 raw retail transaction records across 5 major cities in 2025)
 
 **Business Context:**  
-City Pulse is a fast-growing omnichannel retail chain operating flagship stores and rapid-delivery hubs across **Mumbai, Pune, Bengaluru, Delhi, and Hyderabad**. Leadership has exported a year of Point-of-Sale (POS) and e-commerce order logs (`raw_data.csv`), but manual store entries, legacy POS integrations, and missing fields have corrupted the dataset. Your mission is to build a reproducible, script-driven **Pandas data engineering and analytics pipeline** in VS Code that cleans the raw data and surfaces actionable commercial insights.
+City Pulse is a fast-growing omnichannel retail chain operating flagship stores and rapid-delivery hubs across **Mumbai, Pune, Bengaluru, Delhi, and Hyderabad**. Leadership has exported a year of Point-of-Sale (POS) and e-commerce order logs (`city_pulse_retail/raw_data.csv`), but manual store entries, legacy POS integrations, and missing fields have corrupted the dataset. Your mission is to build a reproducible, script-driven **Pandas data engineering and analytics pipeline** in VS Code that cleans the raw data and surfaces actionable commercial insights.
 
 ---
 
@@ -34,7 +34,7 @@ city-pulse/
 ## 3. VS Code Setup & Environment Guidelines
 
 ### Step 1: Initialize Workspace in VS Code
-1. Create a folder named `city-pulse` on your machine and place the provided `raw_data.csv` inside `city-pulse/data/`.
+1. Create a folder named `city-pulse` on your machine and place the provided `city_pulse_retail/raw_data.csv` inside `city-pulse/data/`.
 2. Open VS Code, go to **File > Open Folder...**, and select `city-pulse`.
 3. Open the VS Code Integrated Terminal using `` Ctrl+` `` (Windows/Linux) or `` Cmd+` `` (macOS).
 
