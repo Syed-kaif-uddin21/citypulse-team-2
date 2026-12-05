@@ -6,7 +6,7 @@
 3. Aiman : AU25UG075
 4. Supriya : AU25UG058
 5. Harsita 
-1. Project Overview
+
 
 # Project Name: City Pulse
 Domain: Retail – Multi-City Omnichannel Operations
@@ -68,3 +68,26 @@ city-pulse/
     ├── clean.py
     └── analysis.py
 ```
+
+
+## Workflow
+1. Load the raw retail dataset.
+2. Clean missing values, duplicates and invalid records.
+3. Transform and prepare the cleaned dataset.
+4. Perform business analysis using Pandas.
+5. Generate KPIs and visualisations.
+6. Identify actionable business insights.
+
+
+## How to Run
+
+```bash
+bash setup.sh
+python scripts/clean.py
+python scripts/analysis.py
+```
+
+## Expected Outputs
+- Cleaned retail dataset.
+- Business KPIs and analysis results.
+- Business insights to support data-driven decisions.
