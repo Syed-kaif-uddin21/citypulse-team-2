@@ -18,3 +18,37 @@ City Pulse is a retail data engineering and analytics project designed to clean,
 The dataset contains 1,235 raw retail transaction records from 2025. However, the data contains several inconsistencies, including duplicate records, missing values, incorrect dates, inconsistent city names, invalid numerical values, and formatting errors.
 
 The main goal of this project is to build a reproducible data pipeline that cleans the raw dataset and generates meaningful business insights to help retail management make better decisions.
+
+# 2. Project Objectives
+
+The project is divided into two major stages:
+
+A. Data Cleaning
+
+The raw dataset is processed using Pandas to improve data quality and consistency.
+
+The cleaning process includes:
+
+Duplicate Removal: Remove exact duplicate records and duplicate Transaction IDs.
+
+Text Standardization: Remove unnecessary spaces and standardize text casing.
+
+City Normalization: Correct spelling mistakes and standardize city names.
+
+Date Validation: Convert different date formats into a consistent datetime format and remove invalid dates.
+
+Numeric Cleaning: Convert text-based quantities, prices, and delivery days into numeric values.
+
+Discount Normalization: Convert discount values into decimal format and handle invalid percentages.
+
+Missing Value Imputation: Fill missing values using appropriate business rules and statistical methods.
+
+Outlier Handling: Remove invalid quantities and handle negative delivery days.
+
+Rating Validation: Validate customer ratings and fill missing ratings using category-wise median values.
+
+Feature Engineering: Generate additional columns such as Gross Revenue, Net Revenue, Order Month, and Order Day of Week.
+
+The cleaned dataset is saved as:
+
+data/cleaned_data.csv
