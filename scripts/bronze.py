@@ -1,81 +1,12 @@
-
-# ============================================
-# CITY PULSE - BRONZE LAYER
-# Purpose: Clean the raw retail dataset
-# ============================================
-
+import os
 import pandas as pd
-import numpy as np
-from pathlib import Path
 
-# 1. Set project file paths
-PROJECT_DIR = Path(__file__).resolve().parents[1]
+# File paths
+RAW_PATH = os.path.join("data", "raw_data.csv")
+BRONZE_PATH = os.path.join("data", "bronze_data.csv")
 
-INPUT_FILE = PROJECT_DIR / "data" / "raw_data.csv"
-OUTPUT_FILE = PROJECT_DIR / "data" / "bronze_data.csv"
-
-
-# 2. Function to print cleaning audit
-def audit(step, before, after):
-    print(f"{step}: {before} -> {after} rows")
-
-
-# 3. Read raw data
-print("\n========== BRONZE LAYER STARTED ==========")
-
-df = pd.read_csv(INPUT_FILE)
-
-print("Original dataset shape:", df.shape)
-
-# Convert empty spaces into missing values
-for column in df.select_dtypes(include="object").columns:
-    df[column] = df[column].replace(r"^\s*$", np.nan, regex=True)
-
-# 4. Remove exact duplicate records
-before = len(df)
-
-df = df.drop_duplicates()
-
-audit("Exact duplicates removed", before, len(df))
-
-
-# 5. Remove extra spaces from text columns
-for column in df.select_dtypes(include="object").columns:
-    df[column] = df[column].str.strip()
-
-# Standardize text casing
-text_columns = [
-    "Customer_Segment",
-    "Product_Category",
-    "Order_Status"
-]
-
-for column in text_columns:
-    df[column] = df[column].str.title()
-
-
-# 6. Standardize payment methods
-payment_mapping = {
-    "cc": "Credit Card",
-    "credit card": "Credit Card",
-    "dc": "Debit Card",
-    "debit card": "Debit Card",
-    "wallet": "Digital Wallet",
-    "digital wallet": "Digital Wallet",
-    "upi": "UPI",
-    "cash": "Cash"
-}
-
-df["Payment_Method"] = (
-    df["Payment_Method"]
-    .str.lower()
-    .map(payment_mapping)
-    .fillna("Unknown")
-)
-
-
-# 7. Standardize city names
-city_mapping = {
+# Mapping tables for standardizing text values
+CITY_MAP = {
     "mumbai": "Mumbai",
     "mumabi": "Mumbai",
     "pune": "Pune",
@@ -84,230 +15,187 @@ city_mapping = {
     "delhi": "Delhi",
     "new delhi": "Delhi",
     "hyderabad": "Hyderabad",
-    "hyd": "Hyderabad"
+    "hyd": "Hyderabad",
 }
 
-df["Store_City"] = (
-    df["Store_City"]
-    .str.lower()
-    .map(city_mapping)
-)
-
-
-# 8. Parse and validate dates
-before = len(df)
-
-df["Order_Date"] = pd.to_datetime(
-    df["Order_Date"],
-    format="mixed",
-    dayfirst=True,
-    errors="coerce"
-)
-
-df = df.dropna(subset=["Order_Date"])
-
-audit("Invalid dates removed", before, len(df))
-
-
-# 9. Convert quantity words into numbers
-df["Quantity"] = (
-    df["Quantity"]
-    .str.lower()
-    .replace({
-        "two": "2",
-        "three": "3"
-    })
-)
-
-df["Quantity"] = pd.to_numeric(
-    df["Quantity"],
-    errors="coerce"
-)
-
-
-# 10. Clean unit prices
-df["Unit_Price"] = (
-    df["Unit_Price"]
-    .str.replace("$", "", regex=False)
-    .str.replace(",", "", regex=False)
-    .str.strip()
-)
-
-df["Unit_Price"] = pd.to_numeric(
-    df["Unit_Price"],
-    errors="coerce"
-)
-
-
-# 11. Clean delivery days
-df["Delivery_Days"] = (
-    df["Delivery_Days"]
-    .str.replace(" days", "", regex=False)
-    .str.strip()
-)
-
-df["Delivery_Days"] = pd.to_numeric(
-    df["Delivery_Days"],
-    errors="coerce"
-)
-
-
-# 12. Normalize discount percentages
-def clean_discount(value):
-
-    if pd.isna(value):
-        return 0.0
-
-    value = str(value).strip()
-
-    if "%" in value:
-        value = value.replace("%", "")
-        number = pd.to_numeric(value, errors="coerce")
-
-        if pd.isna(number):
-            return 0.0
-
-        number = number / 100
-
-    else:
-        number = pd.to_numeric(value, errors="coerce")
-
-        if pd.isna(number):
-            return 0.0
-
-        if number > 1:
-            number = number / 100
-
-    if number < 0 or number > 0.80:
-        return 0.0
-
-    return float(number)
-
-
-df["Discount_Pct"] = df["Discount_Pct"].apply(
-    clean_discount
-)
-
-
-# 13. Remove invalid quantities
-before = len(df)
-
-df = df.dropna(subset=["Quantity"])
-
-df = df[
-    (df["Quantity"] > 0) &
-    (df["Quantity"] <= 100)
-]
-
-df["Quantity"] = df["Quantity"].astype(int)
-
-audit("Invalid quantities removed", before, len(df))
-
-
-# 14. Resolve duplicate transaction IDs
-before = len(df)
-
-df = df.drop_duplicates(
-    subset=["Transaction_ID"],
-    keep="first"
-)
-
-audit("Duplicate transaction IDs removed", before, len(df))
-
-
-# 15. Fill missing store zones
-zone_mapping = {
+ZONE_MAP = {
     "Mumbai": "West",
     "Pune": "West",
     "Bengaluru": "South",
     "Hyderabad": "South",
-    "Delhi": "North"
+    "Delhi": "North",
 }
 
-df["Store_Zone"] = df["Store_Zone"].fillna(
-    df["Store_City"].map(zone_mapping)
-)
+SEGMENT_MAP = {
+    "vip": "VIP",
+    "loyalty": "Loyalty",
+    "regular": "Regular",
+    "new": "New",
+}
+
+PAYMENT_MAP = {
+    "cc": "Credit Card",
+    "credit card": "Credit Card",
+    "dc": "Debit Card",
+    "debit card": "Debit Card",
+    "wallet": "Digital Wallet",
+    "digital wallet": "Digital Wallet",
+    "upi": "UPI",
+    "cash": "Cash",
+}
+
+WORD_NUMBERS = {
+    "one": 1,
+    "two": 2,
+    "three": 3,
+    "four": 4,
+    "five": 5,
+}
 
 
-# 16. Fill missing customer details
-df["Customer_ID"] = df["Customer_ID"].fillna("GUEST")
+def clean_discount(value):
+    """Convert discount strings/numbers into a decimal between 0.0 and 0.80."""
+    if pd.isna(value):
+        return 0.0
 
-df["Customer_Segment"] = df["Customer_Segment"].fillna(
-    "Regular"
-)
+    text = str(value).strip()
+    if text == "":
+        return 0.0
 
+    has_percent = text.endswith("%")
+    if has_percent:
+        text = text[:-1].strip()
 
-# 17. Fix and impute unit prices
-df.loc[df["Unit_Price"] <= 0, "Unit_Price"] = np.nan
+    try:
+        num = float(text)
+    except ValueError:
+        return 0.0
 
-overall_price_median = df["Unit_Price"].median()
+    if has_percent or num > 1.0:
+        num = num / 100.0
 
-price_medians = df.groupby("Product_SKU")[
-    "Unit_Price"
-].transform("median")
+    if num < 0.0 or num > 0.80:
+        return 0.0
 
-df["Unit_Price"] = df["Unit_Price"].fillna(
-    price_medians
-)
-
-df["Unit_Price"] = df["Unit_Price"].fillna(
-    overall_price_median
-)
-
-
-# 18. Fix delivery days
-df.loc[df["Delivery_Days"] < 0, "Delivery_Days"] = np.nan
-
-delivery_median = df["Delivery_Days"].median()
-
-df["Delivery_Days"] = df["Delivery_Days"].fillna(
-    delivery_median
-)
-
-df["Delivery_Days"] = df["Delivery_Days"].astype(int)
+    return round(num, 4)
 
 
-# 19. Validate and impute customer ratings
-df.loc[
-    (df["Customer_Rating"] < 1.0) |
-    (df["Customer_Rating"] > 5.0),
-    "Customer_Rating"
-] = np.nan
+def clean_text_columns(df):
+    """Strip whitespace and standardize category, status, segment, city, and payment text."""
+    for col in df.select_dtypes(include=["object", "string"]).columns:
+        df[col] = df[col].apply(lambda x: x.strip() if isinstance(x, str) else x)
+        df[col] = df[col].replace("", pd.NA)
 
-rating_medians = df.groupby("Product_Category")[
-    "Customer_Rating"
-].transform("median")
+    df["Product_Category"] = df["Product_Category"].str.title()
+    df["Order_Status"] = df["Order_Status"].str.title()
 
-overall_rating_median = df["Customer_Rating"].median()
-
-df["Customer_Rating"] = df["Customer_Rating"].fillna(
-    rating_medians
-)
-
-df["Customer_Rating"] = df["Customer_Rating"].fillna(
-    overall_rating_median
-).round(1)
-
-
-# 20. Final verification
-print("\n========== CLEANING VERIFICATION ==========")
-
-print("Final dataset shape:", df.shape)
-
-print("\nMissing values in each column:")
-print(df.isnull().sum())
-
-if df.isnull().sum().sum() > 0:
-    raise ValueError(
-        "Cleaning incomplete: missing values still exist."
+    df["Customer_Segment"] = (
+        df["Customer_Segment"]
+        .str.lower()
+        .map(SEGMENT_MAP)
+        .fillna(df["Customer_Segment"].str.title())
     )
 
-print("\nAll missing values have been handled!")
+    df["Store_City"] = (
+        df["Store_City"]
+        .str.lower()
+        .map(CITY_MAP)
+        .fillna(df["Store_City"].str.title())
+    )
 
-# 21. Export cleaned dataset
-df.to_csv(OUTPUT_FILE, index=False)
+    df["Payment_Method"] = (
+        df["Payment_Method"]
+        .str.lower()
+        .map(PAYMENT_MAP)
+        .fillna("Unknown")
+    )
+    return df
 
-print("\nCleaned data saved successfully!")
-print("Output:", OUTPUT_FILE)
 
-print("\n========== BRONZE LAYER COMPLETED ==========")
+def main():
+    df = pd.read_csv(RAW_PATH)
+    print(f"[Start] Raw rows: {len(df)}")
+
+    # 1. Deduplication
+    df["Transaction_ID"] = df["Transaction_ID"].astype(str).str.strip()
+    df = df.drop_duplicates()
+    print(f"[Step 1a] After removing exact duplicates: {len(df)}")
+
+    df = df.drop_duplicates(subset=["Transaction_ID"], keep="first")
+    print(f"[Step 1b] After removing duplicate Transaction_IDs: {len(df)}")
+
+    # 2 & 3. Whitespace, casing, payment, and city normalization
+    df = clean_text_columns(df)
+
+    # 4. Multi-format date parsing & validation
+    df["Order_Date"] = pd.to_datetime(
+        df["Order_Date"], format="mixed", dayfirst=True, errors="coerce"
+    )
+    df = df.dropna(subset=["Order_Date"])
+    print(f"[Step 4] After dropping invalid/missing Order_Date: {len(df)}")
+
+    # 5. Numeric string sanitization
+    qty_text = df["Quantity"].astype(str).str.strip().str.lower().replace(WORD_NUMBERS)
+    df["Quantity"] = pd.to_numeric(qty_text, errors="coerce")
+
+    price_text = (
+        df["Unit_Price"]
+        .astype(str)
+        .str.replace("$", "", regex=False)
+        .str.replace(",", "", regex=False)
+        .str.strip()
+    )
+    df["Unit_Price"] = pd.to_numeric(price_text, errors="coerce")
+
+    delivery_text = (
+        df["Delivery_Days"]
+        .astype(str)
+        .str.replace("days", "", case=False, regex=False)
+        .str.strip()
+    )
+    df["Delivery_Days"] = pd.to_numeric(delivery_text, errors="coerce")
+
+    # 6. Discount percentage normalization
+    df["Discount_Pct"] = df["Discount_Pct"].apply(clean_discount)
+
+    # 7. Domain-driven missing value imputation
+    df["Store_Zone"] = df["Store_Zone"].fillna(df["Store_City"].map(ZONE_MAP))
+    df["Customer_ID"] = df["Customer_ID"].fillna("GUEST")
+    df["Customer_Segment"] = df["Customer_Segment"].fillna("Regular")
+
+    df.loc[df["Unit_Price"] <= 0, "Unit_Price"] = pd.NA
+    sku_median_price = df.groupby("Product_SKU")["Unit_Price"].transform("median")
+    df["Unit_Price"] = df["Unit_Price"].fillna(sku_median_price)
+    df["Unit_Price"] = df["Unit_Price"].fillna(df["Unit_Price"].median()).round(2)
+
+    # 8. Quantity & delivery outlier handling
+    df = df[(df["Quantity"] > 0) & (df["Quantity"] <= 100)]
+    df["Quantity"] = df["Quantity"].astype(int)
+    print(f"[Step 8] After filtering Quantity outliers (<=0 or >100): {len(df)}")
+
+    df.loc[df["Delivery_Days"] < 0, "Delivery_Days"] = pd.NA
+    delivery_median = int(round(df["Delivery_Days"].median()))
+    df["Delivery_Days"] = df["Delivery_Days"].fillna(delivery_median).astype(int)
+
+    # 9. Customer rating validation & imputation
+    df["Customer_Rating"] = pd.to_numeric(df["Customer_Rating"], errors="coerce")
+    df.loc[(df["Customer_Rating"] < 1.0) | (df["Customer_Rating"] > 5.0), "Customer_Rating"] = pd.NA
+    cat_median_rating = df.groupby("Product_Category")["Customer_Rating"].transform("median")
+    df["Customer_Rating"] = df["Customer_Rating"].fillna(cat_median_rating)
+    df["Customer_Rating"] = df["Customer_Rating"].fillna(df["Customer_Rating"].median()).round(1)
+
+    # 10. Verification & clean export
+    df = df.reset_index(drop=True)
+    remaining_nulls = int(df.isna().sum().sum())
+    print(f"[Step 10] Remaining null values: {remaining_nulls}")
+    if remaining_nulls > 0:
+        print(df.isna().sum())
+        raise ValueError("Cleaned data still contains null values!")
+
+    os.makedirs(os.path.dirname(BRONZE_PATH), exist_ok=True)
+    df.to_csv(BRONZE_PATH, index=False)
+    print(f"[Done] Saved {len(df)} clean rows to {BRONZE_PATH}")
+
+
+if __name__ == "__main__":
+    main()
