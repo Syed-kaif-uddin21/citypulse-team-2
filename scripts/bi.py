@@ -243,7 +243,73 @@ def plot_order_status(df):
     plt.close()
 
 
+def plot_delivery_vs_rating(df):
+    """9. Line chart of mean Customer Rating by Delivery Days."""
+    delivery_rating = (
+        df.groupby("Delivery_Days")["Customer_Rating"]
+        .mean()
+        .sort_index()
+    )
+
+    plt.figure(figsize=(8, 5))
+    plt.plot(
+        delivery_rating.index,
+        delivery_rating.values,
+        marker="o",
+        color="#e53e3e",
+        linewidth=2,
+    )
+    plt.title("Mean Customer Rating by Delivery Days")
+    plt.xlabel("Delivery Days")
+    plt.ylabel("Mean Customer Rating (1.0 - 5.0)")
+    plt.ylim(1.0, 5.0)
+    plt.xticks(delivery_rating.index)
+    plt.grid(True, linestyle="--", alpha=0.5)
+    plt.tight_layout()
+    plt.savefig("reports/09_delivery_vs_rating.png", dpi=150)
+    plt.close()
+
+
+def plot_discount_tier(completed):
+    """10. Bar chart of Average Net Revenue per Order by discount tier."""
+    tier_rev = completed.groupby("Discount_Tier", observed=False)["Net_Revenue"].mean()
+
+    plt.figure(figsize=(8, 5))
+    plt.bar(tier_rev.index.astype(str), tier_rev.values, color="#319795")
+    plt.title("Average Net Revenue per Order by Discount Tier")
+    plt.xlabel("Discount Tier")
+    plt.ylabel("Average Net Revenue ($)")
+    plt.xticks(rotation=15)
+    plt.tight_layout()
+    plt.savefig("reports/10_discount_tier.png", dpi=150)
+    plt.close()
+
+
+def plot_payment_by_city(completed):
+    """11. Stacked bar chart of payment method share (%) by city."""
+    city_payment_pct = (
+        pd.crosstab(
+            completed["Store_City"], completed["Payment_Method"], normalize="index"
+        )
+        * 100
+    )
+
+    ax = city_payment_pct.plot(kind="bar", stacked=True, figsize=(9, 6))
+    ax.set_title("Payment Method Share (%) by Store City")
+    ax.set_xlabel("Store City")
+    ax.set_ylabel("Share of Completed Orders (%)")
+    plt.xticks(rotation=0)
+    plt.legend(title="Payment Method", bbox_to_anchor=(1.02, 1), loc="upper left")
+    plt.tight_layout()
+    plt.savefig("reports/11_payment_by_city.png", dpi=150)
+    plt.close()
+
+
 def main():
+    print("=" * 55)
+    print("CITY PULSE - BI CHART GENERATION")
+    print("=" * 55)
+
     df = load_data()
     completed = df[df["Order_Status"] == "Completed"].copy()
 
@@ -255,7 +321,12 @@ def main():
     plot_day_of_week(completed)
     plot_segment_value(completed)
     plot_order_status(df)
-    print("Generated charts 1-8 in reports/")
+    plot_delivery_vs_rating(df)
+    plot_discount_tier(completed)
+    plot_payment_by_city(completed)
+
+    print("Successfully generated all 11 charts in reports/!")
+    print("=" * 55)
 
 
 if __name__ == "__main__":
