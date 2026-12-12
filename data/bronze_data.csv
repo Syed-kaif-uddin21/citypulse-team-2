@@ -1,10 +1,10 @@
 Transaction_ID,Order_Date,Store_City,Store_Zone,Customer_ID,Customer_Segment,Product_Category,Product_SKU,Quantity,Unit_Price,Discount_Pct,Payment_Method,Order_Status,Customer_Rating,Delivery_Days
-TXN-10754,2025-10-24,Delhi,North,CUST-1195,Vip,Beauty & Personal Care,SKU-BP-501,2,27.44,0.2,Debit Card,Pending,3.5,5
+TXN-10754,2025-10-24,Delhi,North,CUST-1195,VIP,Beauty & Personal Care,SKU-BP-501,2,27.44,0.2,Debit Card,Pending,3.5,5
 TXN-10583,2025-11-15,Bengaluru,South,CUST-1041,Loyalty,Groceries,SKU-GR-301,2,18.01,0.1,Credit Card,Completed,4.6,0
 TXN-10549,2025-04-27,Pune,West,CUST-1263,Regular,Apparel,SKU-AP-202,2,92.88,0.05,UPI,Completed,4.7,4
 TXN-10114,2025-11-24,Bengaluru,South,CUST-1066,Loyalty,Electronics,SKU-EL-102,4,892.96,0.0,Credit Card,Completed,4.3,2
-TXN-10175,2025-02-23,Delhi,North,CUST-1106,Vip,Home & Kitchen,SKU-HK-403,1,203.05,0.15,Digital Wallet,Returned,3.7,3
-TXN-10421,2025-11-30,Hyderabad,South,CUST-1213,Vip,Apparel,SKU-AP-203,3,33.97,0.0,Digital Wallet,Cancelled,4.2,3
+TXN-10175,2025-02-23,Delhi,North,CUST-1106,VIP,Home & Kitchen,SKU-HK-403,1,203.05,0.15,Digital Wallet,Returned,3.7,3
+TXN-10421,2025-11-30,Hyderabad,South,CUST-1213,VIP,Apparel,SKU-AP-203,3,33.97,0.0,Digital Wallet,Cancelled,4.2,3
 TXN-10310,2025-11-14,Bengaluru,South,CUST-1223,New,Electronics,SKU-EL-104,2,242.82,0.1,UPI,Completed,3.5,3
 TXN-10999,2025-02-25,Pune,West,GUEST,New,Groceries,SKU-GR-303,2,12.08,0.05,Credit Card,Completed,4.9,3
 TXN-10414,2025-09-28,Hyderabad,South,CUST-1081,Loyalty,Groceries,SKU-GR-302,3,40.29,0.2,Credit Card,Completed,3.7,5
@@ -12,15 +12,15 @@ TXN-11055,2025-05-28,Bengaluru,South,CUST-1141,Regular,Beauty & Personal Care,SK
 TXN-11172,2025-11-08,Delhi,North,CUST-1070,Loyalty,Beauty & Personal Care,SKU-BP-503,8,18.81,0.0,Digital Wallet,Returned,4.1,5
 TXN-10276,2025-04-04,Delhi,North,CUST-1028,Regular,Beauty & Personal Care,SKU-BP-503,10,20.32,0.25,Credit Card,Completed,5.0,0
 TXN-10772,2025-10-05,Bengaluru,South,CUST-1259,Regular,Home & Kitchen,SKU-HK-401,6,141.94,0.0,Debit Card,Completed,3.9,3
-TXN-11136,2025-05-08,Pune,West,CUST-1343,Vip,Home & Kitchen,SKU-HK-401,2,141.05,0.3,UPI,Completed,3.8,1
+TXN-11136,2025-05-08,Pune,West,CUST-1343,VIP,Home & Kitchen,SKU-HK-401,2,141.05,0.3,UPI,Completed,3.8,1
 TXN-10416,2025-01-18,Bengaluru,South,CUST-1027,Loyalty,Apparel,SKU-AP-201,1,56.21,0.1,UPI,Completed,2.6,6
 TXN-10479,2025-04-01,Mumbai,West,CUST-1175,Loyalty,Beauty & Personal Care,SKU-BP-502,3,66.76,0.15,Unknown,Completed,4.1,1
 TXN-10610,2025-07-12,Mumbai,West,GUEST,Regular,Beauty & Personal Care,SKU-BP-502,3,64.48,0.05,Cash,Cancelled,3.5,3
 TXN-10169,2025-12-18,Bengaluru,South,CUST-1141,Regular,Beauty & Personal Care,SKU-BP-501,2,28.18,0.1,Digital Wallet,Completed,4.6,1
-TXN-10333,2025-01-25,Mumbai,West,CUST-1326,Vip,Apparel,SKU-AP-203,6,36.73,0.1,Credit Card,Returned,4.7,4
-TXN-10934,2025-07-20,Bengaluru,South,CUST-1064,Vip,Apparel,SKU-AP-202,2,87.5,0.15,Credit Card,Completed,4.8,0
+TXN-10333,2025-01-25,Mumbai,West,CUST-1326,VIP,Apparel,SKU-AP-203,6,36.73,0.1,Credit Card,Returned,4.7,4
+TXN-10934,2025-07-20,Bengaluru,South,CUST-1064,VIP,Apparel,SKU-AP-202,2,87.5,0.15,Credit Card,Completed,4.8,0
 TXN-10491,2025-02-02,Bengaluru,South,CUST-1237,Loyalty,Home & Kitchen,SKU-HK-402,1,75.49,0.0,Debit Card,Completed,4.6,0
-TXN-10907,2025-07-30,Bengaluru,South,CUST-1061,Vip,Apparel,SKU-AP-204,8,122.79,0.0,Credit Card,Completed,4.2,0
+TXN-10907,2025-07-30,Bengaluru,South,CUST-1061,VIP,Apparel,SKU-AP-204,8,122.79,0.0,Credit Card,Completed,4.2,0
 TXN-11074,2025-01-29,Pune,West,CUST-1163,Regular,Home & Kitchen,SKU-HK-401,1,137.89,0.2,Debit Card,Pending,5.0,0
 TXN-10129,2025-04-24,Pune,West,GUEST,New,Groceries,SKU-GR-303,1,12.28,0.0,Credit Card,Completed,4.8,2
 TXN-10108,2025-06-30,Bengaluru,South,CUST-1327,Regular,Apparel,SKU-AP-202,1,87.06,0.1,Credit Card,Completed,3.1,6
@@ -30,24 +30,24 @@ TXN-11169,2025-08-01,Mumbai,West,CUST-1249,Loyalty,Beauty & Personal Care,SKU-BP
 TXN-10328,2025-08-15,Delhi,North,CUST-1122,Loyalty,Home & Kitchen,SKU-HK-401,5,143.61,0.05,UPI,Completed,4.2,1
 TXN-10611,2025-07-20,Mumbai,West,CUST-1306,Regular,Beauty & Personal Care,SKU-BP-502,2,65.1,0.0,Credit Card,Completed,4.5,2
 TXN-10597,2025-12-30,Mumbai,West,CUST-1164,New,Home & Kitchen,SKU-HK-401,3,144.41,0.0,UPI,Completed,3.3,4
-TXN-10632,2025-03-22,Bengaluru,South,CUST-1323,Vip,Beauty & Personal Care,SKU-BP-502,5,65.28,0.15,Cash,Completed,4.2,3
+TXN-10632,2025-03-22,Bengaluru,South,CUST-1323,VIP,Beauty & Personal Care,SKU-BP-502,5,65.28,0.15,Cash,Completed,4.2,3
 TXN-11121,2025-06-08,Bengaluru,South,CUST-1153,New,Electronics,SKU-EL-104,1,249.67,0.15,UPI,Completed,4.9,0
-TXN-10535,2025-11-30,Pune,West,GUEST,Vip,Groceries,SKU-GR-303,2,12.07,0.0,Debit Card,Completed,4.4,2
+TXN-10535,2025-11-30,Pune,West,GUEST,VIP,Groceries,SKU-GR-303,2,12.07,0.0,Debit Card,Completed,4.4,2
 TXN-10598,2025-12-10,Bengaluru,South,CUST-1190,Loyalty,Beauty & Personal Care,SKU-BP-503,1,19.25,0.05,UPI,Completed,5.0,0
 TXN-10221,2025-08-17,Mumbai,West,CUST-1048,Regular,Groceries,SKU-GR-302,5,41.78,0.0,Credit Card,Completed,4.1,4
-TXN-10912,2025-01-26,Pune,West,CUST-1144,New,Apparel,SKU-AP-202,6,89.105,0.15,Credit Card,Completed,4.3,0
+TXN-10912,2025-01-26,Pune,West,CUST-1144,New,Apparel,SKU-AP-202,6,88.88,0.15,Credit Card,Completed,4.3,0
 TXN-10199,2025-02-03,Mumbai,West,GUEST,Loyalty,Home & Kitchen,SKU-HK-402,2,78.46,0.15,Unknown,Completed,3.8,2
 TXN-10744,2025-07-22,Pune,West,CUST-1125,New,Groceries,SKU-GR-301,1,18.02,0.1,Debit Card,Completed,3.9,2
 TXN-10986,2025-06-24,Mumbai,West,CUST-1191,New,Groceries,SKU-GR-301,1,18.09,0.0,UPI,Completed,4.4,2
-TXN-10232,2025-07-07,Mumbai,West,CUST-1028,Loyalty,Groceries,SKU-GR-302,2,42.29,0.0,Digital Wallet,Completed,4.9,0
+TXN-10232,2025-07-07,Mumbai,West,CUST-1028,Loyalty,Groceries,SKU-GR-302,2,42.27,0.0,Digital Wallet,Completed,4.9,0
 TXN-10866,2025-08-21,Hyderabad,South,CUST-1283,Regular,Apparel,SKU-AP-202,2,91.56,0.0,Debit Card,Returned,4.2,4
 TXN-11089,2025-07-23,Delhi,North,CUST-1081,Regular,Home & Kitchen,SKU-HK-403,1,211.76,0.0,UPI,Completed,4.6,0
-TXN-10716,2025-05-26,Delhi,North,CUST-1193,Vip,Electronics,SKU-EL-103,3,128.86,0.1,UPI,Completed,3.1,6
+TXN-10716,2025-05-26,Delhi,North,CUST-1193,VIP,Electronics,SKU-EL-103,3,128.86,0.1,UPI,Completed,3.1,6
 TXN-10307,2025-10-15,Mumbai,West,CUST-1169,New,Home & Kitchen,SKU-HK-402,2,71.64,0.0,Digital Wallet,Completed,4.4,0
 TXN-10102,2025-12-04,Mumbai,West,CUST-1060,Regular,Apparel,SKU-AP-201,8,55.98,0.15,Credit Card,Completed,4.2,0
 TXN-10439,2025-02-19,Mumbai,West,CUST-1317,New,Home & Kitchen,SKU-HK-401,1,151.54,0.0,Debit Card,Completed,4.4,0
 TXN-10079,2025-02-08,Mumbai,West,CUST-1085,Regular,Home & Kitchen,SKU-HK-402,2,74.04,0.05,Credit Card,Completed,4.0,1
-TXN-10345,2025-01-11,Bengaluru,South,CUST-1345,Loyalty,Groceries,SKU-GR-301,1,18.475,0.15,Debit Card,Cancelled,4.5,0
+TXN-10345,2025-01-11,Bengaluru,South,CUST-1345,Loyalty,Groceries,SKU-GR-301,1,18.48,0.15,Debit Card,Cancelled,4.5,0
 TXN-10050,2025-01-11,Mumbai,West,CUST-1338,Loyalty,Beauty & Personal Care,SKU-BP-502,4,63.9,0.1,Digital Wallet,Completed,4.5,2
 TXN-10737,2025-11-22,Mumbai,West,CUST-1321,Regular,Home & Kitchen,SKU-HK-403,1,217.0,0.1,Debit Card,Completed,3.6,7
 TXN-10244,2025-06-24,Bengaluru,South,CUST-1153,Loyalty,Home & Kitchen,SKU-HK-403,2,207.56,0.15,UPI,Pending,4.4,2
@@ -56,13 +56,13 @@ TXN-11097,2025-08-07,Delhi,North,CUST-1328,Loyalty,Electronics,SKU-EL-104,2,253.
 TXN-10938,2025-04-19,Delhi,North,CUST-1043,Regular,Home & Kitchen,SKU-HK-401,4,146.2,0.0,UPI,Completed,3.9,1
 TXN-10382,2025-02-15,Bengaluru,South,CUST-1235,Regular,Electronics,SKU-EL-101,5,467.49,0.0,Digital Wallet,Completed,4.1,2
 TXN-10768,2025-01-16,Bengaluru,South,CUST-1269,Loyalty,Electronics,SKU-EL-103,2,128.63,0.0,Debit Card,Completed,2.8,2
-TXN-10064,2025-04-08,Delhi,North,CUST-1293,Vip,Beauty & Personal Care,SKU-BP-502,2,64.48,0.0,UPI,Completed,4.0,3
+TXN-10064,2025-04-08,Delhi,North,CUST-1293,VIP,Beauty & Personal Care,SKU-BP-502,2,64.48,0.0,UPI,Completed,4.0,3
 TXN-10324,2025-05-28,Pune,West,CUST-1301,New,Groceries,SKU-GR-302,1,42.35,0.1,Digital Wallet,Completed,4.0,5
 TXN-10045,2025-03-18,Mumbai,West,CUST-1251,Loyalty,Electronics,SKU-EL-101,1,451.86,0.0,Cash,Completed,4.5,1
 TXN-10944,2025-09-15,Bengaluru,South,GUEST,Loyalty,Apparel,SKU-AP-201,4,57.06,0.2,Credit Card,Completed,3.6,3
 TXN-11099,2025-11-26,Mumbai,West,CUST-1122,Regular,Groceries,SKU-GR-303,1,12.0,0.0,Digital Wallet,Completed,4.2,3
 TXN-10483,2025-07-15,Pune,West,CUST-1173,Regular,Apparel,SKU-AP-201,1,55.39,0.0,UPI,Completed,3.3,2
-TXN-10576,2025-08-28,Delhi,North,CUST-1349,Vip,Beauty & Personal Care,SKU-BP-503,1,19.67,0.0,Digital Wallet,Completed,4.2,7
+TXN-10576,2025-08-28,Delhi,North,CUST-1349,VIP,Beauty & Personal Care,SKU-BP-503,1,19.67,0.0,Digital Wallet,Completed,4.2,7
 TXN-10530,2025-05-29,Delhi,North,CUST-1235,Loyalty,Groceries,SKU-GR-302,3,42.94,0.0,UPI,Completed,4.3,2
 TXN-10287,2025-05-30,Pune,West,CUST-1234,New,Apparel,SKU-AP-201,2,57.14,0.2,Credit Card,Pending,3.6,1
 TXN-10993,2025-08-19,Bengaluru,South,GUEST,Loyalty,Groceries,SKU-GR-301,2,18.08,0.0,Digital Wallet,Pending,4.2,2
@@ -70,7 +70,7 @@ TXN-10124,2025-02-17,Mumbai,West,CUST-1020,Regular,Beauty & Personal Care,SKU-BP
 TXN-10077,2025-05-23,Pune,West,CUST-1209,New,Beauty & Personal Care,SKU-BP-502,1,66.86,0.0,Debit Card,Completed,5.0,0
 TXN-10219,2025-10-05,Mumbai,West,CUST-1331,Regular,Beauty & Personal Care,SKU-BP-502,1,64.88,0.05,Cash,Completed,4.3,5
 TXN-11111,2025-12-30,Mumbai,West,CUST-1018,Regular,Groceries,SKU-GR-302,4,42.9,0.0,UPI,Cancelled,5.0,1
-TXN-10546,2025-07-12,Pune,West,CUST-1022,Vip,Home & Kitchen,SKU-HK-401,2,151.62,0.15,Digital Wallet,Completed,3.7,4
+TXN-10546,2025-07-12,Pune,West,CUST-1022,VIP,Home & Kitchen,SKU-HK-401,2,151.62,0.15,Digital Wallet,Completed,3.7,4
 TXN-10293,2025-11-17,Hyderabad,South,CUST-1077,Loyalty,Beauty & Personal Care,SKU-BP-501,3,27.42,0.2,Debit Card,Cancelled,4.9,0
 TXN-10702,2025-02-03,Mumbai,West,CUST-1104,Regular,Apparel,SKU-AP-201,1,53.1,0.2,Unknown,Completed,4.5,0
 TXN-10464,2025-03-23,Hyderabad,South,CUST-1127,Regular,Beauty & Personal Care,SKU-BP-501,1,29.07,0.0,UPI,Completed,4.4,1
@@ -84,10 +84,10 @@ TXN-10959,2025-10-10,Delhi,North,CUST-1331,Loyalty,Electronics,SKU-EL-103,2,129.
 TXN-10591,2025-04-30,Mumbai,West,CUST-1322,Regular,Groceries,SKU-GR-302,1,39.9,0.0,Credit Card,Completed,4.2,6
 TXN-10677,2025-06-01,Mumbai,West,CUST-1069,Loyalty,Beauty & Personal Care,SKU-BP-503,2,19.97,0.25,UPI,Completed,4.3,2
 TXN-10071,2025-05-15,Mumbai,West,CUST-1128,Regular,Apparel,SKU-AP-203,8,33.78,0.05,Debit Card,Completed,3.7,2
-TXN-10567,2025-02-02,Mumbai,West,CUST-1261,Vip,Apparel,SKU-AP-204,1,118.72,0.05,UPI,Returned,4.5,2
-TXN-10024,2025-03-14,Bengaluru,South,CUST-1167,Vip,Apparel,SKU-AP-204,10,125.09,0.15,Debit Card,Completed,3.0,2
-TXN-10156,2025-12-03,Bengaluru,South,CUST-1254,New,Apparel,SKU-AP-204,3,119.07,0.15,Unknown,Completed,4.2,2
-TXN-10708,2025-10-30,Delhi,North,CUST-1289,Vip,Electronics,SKU-EL-102,5,895.675,0.0,UPI,Completed,4.1,3
+TXN-10567,2025-02-02,Mumbai,West,CUST-1261,VIP,Apparel,SKU-AP-204,1,118.72,0.05,UPI,Returned,4.5,2
+TXN-10024,2025-03-14,Bengaluru,South,CUST-1167,VIP,Apparel,SKU-AP-204,10,125.09,0.15,Debit Card,Completed,3.0,2
+TXN-10156,2025-12-03,Bengaluru,South,CUST-1254,New,Apparel,SKU-AP-204,3,119.18,0.15,Unknown,Completed,4.2,2
+TXN-10708,2025-10-30,Delhi,North,CUST-1289,VIP,Electronics,SKU-EL-102,5,895.35,0.0,UPI,Completed,4.1,3
 TXN-10059,2025-11-12,Mumbai,West,CUST-1004,Regular,Electronics,SKU-EL-103,1,127.86,0.0,Debit Card,Returned,4.6,1
 TXN-10429,2025-05-30,Mumbai,West,CUST-1062,New,Electronics,SKU-EL-101,4,449.49,0.2,Digital Wallet,Completed,3.3,3
 TXN-11009,2025-07-16,Bengaluru,South,CUST-1238,Regular,Home & Kitchen,SKU-HK-401,1,147.38,0.2,Digital Wallet,Completed,5.0,1
@@ -95,12 +95,12 @@ TXN-11058,2025-07-01,Delhi,North,CUST-1211,New,Beauty & Personal Care,SKU-BP-502
 TXN-10343,2025-11-22,Hyderabad,South,CUST-1188,Regular,Home & Kitchen,SKU-HK-402,3,74.27,0.1,Credit Card,Pending,5.0,2
 TXN-10630,2025-10-09,Delhi,North,CUST-1009,New,Home & Kitchen,SKU-HK-401,1,140.4,0.0,Credit Card,Completed,4.2,2
 TXN-10082,2025-12-06,Pune,West,CUST-1098,Loyalty,Groceries,SKU-GR-302,3,42.74,0.0,UPI,Returned,3.9,3
-TXN-11128,2025-06-15,Bengaluru,South,CUST-1204,Vip,Beauty & Personal Care,SKU-BP-502,3,61.77,0.05,Debit Card,Completed,4.2,1
+TXN-11128,2025-06-15,Bengaluru,South,CUST-1204,VIP,Beauty & Personal Care,SKU-BP-502,3,61.77,0.05,Debit Card,Completed,4.2,1
 TXN-11116,2025-06-11,Pune,West,CUST-1305,Loyalty,Beauty & Personal Care,SKU-BP-502,3,61.9,0.05,UPI,Completed,3.2,7
 TXN-11053,2025-09-10,Pune,West,CUST-1350,New,Apparel,SKU-AP-202,3,87.55,0.2,Credit Card,Completed,4.2,5
-TXN-10552,2025-02-12,Delhi,North,CUST-1186,Vip,Electronics,SKU-EL-102,4,890.41,0.1,Credit Card,Completed,3.3,6
-TXN-10773,2025-04-28,Mumbai,West,GUEST,Vip,Beauty & Personal Care,SKU-BP-502,3,62.39,0.0,Credit Card,Completed,4.2,2
-TXN-10197,2025-12-13,Bengaluru,South,CUST-1084,Vip,Groceries,SKU-GR-302,6,43.25,0.15,Credit Card,Completed,4.2,2
+TXN-10552,2025-02-12,Delhi,North,CUST-1186,VIP,Electronics,SKU-EL-102,4,890.41,0.1,Credit Card,Completed,3.3,6
+TXN-10773,2025-04-28,Mumbai,West,GUEST,VIP,Beauty & Personal Care,SKU-BP-502,3,62.39,0.0,Credit Card,Completed,4.2,2
+TXN-10197,2025-12-13,Bengaluru,South,CUST-1084,VIP,Groceries,SKU-GR-302,6,43.25,0.15,Credit Card,Completed,4.2,2
 TXN-10309,2025-09-09,Pune,West,CUST-1036,New,Groceries,SKU-GR-302,1,42.34,0.15,UPI,Completed,4.8,2
 TXN-10171,2025-02-12,Mumbai,West,CUST-1164,Regular,Electronics,SKU-EL-103,2,126.69,0.0,Debit Card,Cancelled,5.0,0
 TXN-10241,2025-10-25,Bengaluru,South,CUST-1061,Regular,Home & Kitchen,SKU-HK-403,3,200.0,0.0,UPI,Completed,3.5,4
@@ -111,25 +111,25 @@ TXN-11151,2025-11-19,Mumbai,West,CUST-1235,Regular,Electronics,SKU-EL-101,2,468.
 TXN-11197,2025-09-06,Hyderabad,South,CUST-1167,New,Groceries,SKU-GR-301,1,17.72,0.2,UPI,Completed,4.3,0
 TXN-10673,2025-10-09,Bengaluru,South,CUST-1291,Regular,Electronics,SKU-EL-104,2,255.7,0.1,Debit Card,Completed,4.2,1
 TXN-11144,2025-02-10,Mumbai,West,CUST-1089,New,Apparel,SKU-AP-203,1,35.43,0.0,UPI,Completed,4.4,2
-TXN-10840,2025-06-01,Pune,West,CUST-1237,Vip,Apparel,SKU-AP-203,4,36.46,0.2,UPI,Pending,2.9,4
+TXN-10840,2025-06-01,Pune,West,CUST-1237,VIP,Apparel,SKU-AP-203,4,36.46,0.2,UPI,Pending,2.9,4
 TXN-10055,2025-06-27,Bengaluru,South,CUST-1062,Regular,Apparel,SKU-AP-204,1,125.56,0.1,Unknown,Completed,4.1,4
 TXN-10678,2025-10-24,Mumbai,West,CUST-1240,Loyalty,Groceries,SKU-GR-301,1,18.46,0.15,Debit Card,Completed,4.2,2
 TXN-10631,2025-08-26,Pune,West,CUST-1345,Regular,Home & Kitchen,SKU-HK-403,1,220.05,0.0,Cash,Completed,4.0,1
 TXN-10057,2025-03-17,Bengaluru,South,CUST-1174,Regular,Electronics,SKU-EL-101,1,461.67,0.1,Digital Wallet,Completed,3.2,2
-TXN-10087,2025-12-21,Bengaluru,South,CUST-1062,Vip,Apparel,SKU-AP-204,1,120.86,0.0,Credit Card,Completed,3.4,5
+TXN-10087,2025-12-21,Bengaluru,South,CUST-1062,VIP,Apparel,SKU-AP-204,1,120.86,0.0,Credit Card,Completed,3.4,5
 TXN-10650,2025-04-02,Bengaluru,South,CUST-1148,New,Apparel,SKU-AP-203,2,33.53,0.0,Debit Card,Completed,4.6,2
 TXN-10278,2025-07-06,Bengaluru,South,CUST-1105,Regular,Groceries,SKU-GR-301,8,18.36,0.0,Credit Card,Completed,4.3,0
 TXN-10614,2025-01-05,Bengaluru,South,CUST-1188,New,Home & Kitchen,SKU-HK-401,3,140.46,0.15,Debit Card,Completed,4.1,0
 TXN-10856,2025-07-29,Delhi,North,CUST-1078,Regular,Home & Kitchen,SKU-HK-401,1,149.0,0.15,Credit Card,Completed,4.6,2
 TXN-10954,2025-01-18,Hyderabad,South,CUST-1322,Loyalty,Apparel,SKU-AP-201,2,55.34,0.0,Debit Card,Completed,3.3,3
 TXN-10603,2025-03-07,Mumbai,West,CUST-1128,Regular,Apparel,SKU-AP-202,1,88.27,0.1,Digital Wallet,Completed,3.9,5
-TXN-10990,2025-10-20,Pune,West,CUST-1296,Vip,Electronics,SKU-EL-103,3,129.55,0.1,Debit Card,Completed,4.0,0
-TXN-10248,2025-02-10,Delhi,North,CUST-1283,Vip,Electronics,SKU-EL-103,1,134.09,0.0,UPI,Completed,3.7,4
+TXN-10990,2025-10-20,Pune,West,CUST-1296,VIP,Electronics,SKU-EL-103,3,129.55,0.1,Debit Card,Completed,4.0,0
+TXN-10248,2025-02-10,Delhi,North,CUST-1283,VIP,Electronics,SKU-EL-103,1,134.09,0.0,UPI,Completed,3.7,4
 TXN-11091,2025-10-14,Mumbai,West,CUST-1090,Regular,Home & Kitchen,SKU-HK-401,3,150.4,0.0,Debit Card,Completed,4.6,2
 TXN-10574,2025-05-11,Delhi,North,CUST-1065,Regular,Groceries,SKU-GR-303,2,12.16,0.0,UPI,Completed,4.3,1
-TXN-10266,2025-05-27,Bengaluru,South,CUST-1300,New,Home & Kitchen,SKU-HK-403,4,212.89,0.05,UPI,Completed,4.2,2
+TXN-10266,2025-05-27,Bengaluru,South,CUST-1300,New,Home & Kitchen,SKU-HK-403,4,212.43,0.05,UPI,Completed,4.2,2
 TXN-10661,2025-06-28,Delhi,North,CUST-1116,Regular,Apparel,SKU-AP-204,3,124.77,0.1,UPI,Completed,4.9,0
-TXN-10825,2025-02-18,Mumbai,West,CUST-1040,Vip,Home & Kitchen,SKU-HK-401,1,142.78,0.0,Credit Card,Completed,4.1,5
+TXN-10825,2025-02-18,Mumbai,West,CUST-1040,VIP,Home & Kitchen,SKU-HK-401,1,142.78,0.0,Credit Card,Completed,4.1,5
 TXN-10430,2025-03-26,Hyderabad,South,CUST-1221,Regular,Apparel,SKU-AP-202,1,93.27,0.15,Credit Card,Returned,5.0,0
 TXN-10486,2025-07-19,Bengaluru,South,CUST-1225,Loyalty,Electronics,SKU-EL-102,2,873.24,0.25,Credit Card,Completed,3.9,4
 TXN-10515,2025-05-17,Pune,West,CUST-1319,Loyalty,Beauty & Personal Care,SKU-BP-501,4,28.81,0.1,UPI,Completed,4.0,3
@@ -145,20 +145,20 @@ TXN-10334,2025-11-29,Mumbai,West,CUST-1348,New,Apparel,SKU-AP-201,6,55.26,0.0,Cr
 TXN-10383,2025-02-17,Mumbai,West,CUST-1246,Regular,Home & Kitchen,SKU-HK-402,2,77.7,0.1,Credit Card,Completed,4.2,1
 TXN-10291,2025-01-19,Mumbai,West,GUEST,Loyalty,Groceries,SKU-GR-301,1,18.29,0.2,Credit Card,Completed,4.2,4
 TXN-11031,2025-10-05,Pune,West,CUST-1062,Regular,Home & Kitchen,SKU-HK-401,1,142.12,0.15,Cash,Completed,3.2,7
-TXN-11146,2025-04-22,Bengaluru,South,GUEST,Vip,Electronics,SKU-EL-103,2,127.44,0.05,UPI,Completed,5.0,0
+TXN-11146,2025-04-22,Bengaluru,South,GUEST,VIP,Electronics,SKU-EL-103,2,127.44,0.05,UPI,Completed,5.0,0
 TXN-10919,2025-12-02,Mumbai,West,CUST-1347,New,Beauty & Personal Care,SKU-BP-502,4,60.97,0.2,Credit Card,Cancelled,3.7,2
-TXN-10941,2025-11-14,Pune,West,CUST-1220,Vip,Electronics,SKU-EL-103,1,131.86,0.15,UPI,Cancelled,3.9,4
-TXN-10809,2025-10-21,Mumbai,West,CUST-1055,Vip,Electronics,SKU-EL-103,1,124.93,0.0,Credit Card,Completed,4.9,2
+TXN-10941,2025-11-14,Pune,West,CUST-1220,VIP,Electronics,SKU-EL-103,1,131.86,0.15,UPI,Cancelled,3.9,4
+TXN-10809,2025-10-21,Mumbai,West,CUST-1055,VIP,Electronics,SKU-EL-103,1,124.93,0.0,Credit Card,Completed,4.9,2
 TXN-10222,2025-11-26,Mumbai,West,CUST-1125,New,Groceries,SKU-GR-302,1,41.83,0.0,Credit Card,Cancelled,5.0,2
 TXN-10193,2025-10-23,Delhi,North,CUST-1103,Loyalty,Electronics,SKU-EL-101,1,434.91,0.0,Credit Card,Cancelled,4.2,5
 TXN-10368,2025-10-17,Pune,West,CUST-1036,Loyalty,Apparel,SKU-AP-203,3,35.15,0.0,Unknown,Completed,3.7,1
 TXN-10372,2025-03-08,Pune,West,CUST-1067,Loyalty,Groceries,SKU-GR-301,5,17.92,0.15,Digital Wallet,Completed,4.2,2
 TXN-10148,2025-09-08,Hyderabad,South,CUST-1227,Loyalty,Beauty & Personal Care,SKU-BP-501,2,28.77,0.1,Digital Wallet,Completed,4.2,0
 TXN-10542,2025-04-22,Bengaluru,South,CUST-1165,Loyalty,Electronics,SKU-EL-103,3,132.43,0.1,UPI,Returned,4.7,0
-TXN-10717,2025-02-12,Mumbai,West,CUST-1335,Vip,Home & Kitchen,SKU-HK-401,10,138.75,0.2,Digital Wallet,Completed,4.3,0
+TXN-10717,2025-02-12,Mumbai,West,CUST-1335,VIP,Home & Kitchen,SKU-HK-401,10,138.75,0.2,Digital Wallet,Completed,4.3,0
 TXN-10863,2025-01-11,Pune,West,CUST-1059,Loyalty,Electronics,SKU-EL-101,5,431.3,0.15,UPI,Pending,4.8,0
-TXN-10378,2025-09-15,Bengaluru,South,CUST-1270,Vip,Electronics,SKU-EL-103,2,131.05,0.0,Cash,Cancelled,3.5,2
-TXN-10210,2025-09-04,Mumbai,West,CUST-1239,Vip,Home & Kitchen,SKU-HK-403,5,215.97,0.0,Cash,Pending,4.5,3
+TXN-10378,2025-09-15,Bengaluru,South,CUST-1270,VIP,Electronics,SKU-EL-103,2,131.05,0.0,Cash,Cancelled,3.5,2
+TXN-10210,2025-09-04,Mumbai,West,CUST-1239,VIP,Home & Kitchen,SKU-HK-403,5,215.97,0.0,Cash,Pending,4.5,3
 TXN-10784,2025-02-18,Pune,West,CUST-1041,New,Home & Kitchen,SKU-HK-401,6,140.95,0.0,Debit Card,Cancelled,4.1,2
 TXN-10846,2025-06-06,Mumbai,West,CUST-1307,Regular,Beauty & Personal Care,SKU-BP-502,10,63.31,0.0,Debit Card,Completed,4.9,0
 TXN-11180,2025-08-30,Pune,West,CUST-1305,Regular,Apparel,SKU-AP-202,10,84.66,0.05,Credit Card,Pending,3.7,4
@@ -167,11 +167,11 @@ TXN-10299,2025-07-16,Hyderabad,South,CUST-1198,New,Apparel,SKU-AP-201,3,53.05,0.
 TXN-10813,2025-12-05,Mumbai,West,CUST-1221,Regular,Beauty & Personal Care,SKU-BP-503,5,20.3,0.15,UPI,Completed,3.6,5
 TXN-10351,2025-11-15,Bengaluru,South,CUST-1060,Loyalty,Apparel,SKU-AP-201,1,56.7,0.15,Debit Card,Completed,4.8,2
 TXN-10616,2025-03-25,Pune,West,CUST-1100,Loyalty,Home & Kitchen,SKU-HK-401,2,145.24,0.0,Debit Card,Completed,4.5,0
-TXN-10391,2025-06-03,Mumbai,West,CUST-1221,Vip,Apparel,SKU-AP-204,2,119.97,0.05,Digital Wallet,Completed,4.1,6
+TXN-10391,2025-06-03,Mumbai,West,CUST-1221,VIP,Apparel,SKU-AP-204,2,119.97,0.05,Digital Wallet,Completed,4.1,6
 TXN-10433,2025-03-19,Bengaluru,South,CUST-1037,Loyalty,Home & Kitchen,SKU-HK-402,2,71.28,0.05,UPI,Returned,4.3,3
 TXN-10136,2025-08-14,Bengaluru,South,CUST-1198,Loyalty,Apparel,SKU-AP-203,3,34.43,0.0,Credit Card,Completed,4.4,0
 TXN-10209,2025-12-16,Mumbai,West,CUST-1316,New,Beauty & Personal Care,SKU-BP-502,1,62.56,0.0,UPI,Completed,4.0,4
-TXN-10667,2025-08-28,Mumbai,West,CUST-1046,Vip,Apparel,SKU-AP-204,2,119.76,0.05,Credit Card,Completed,3.9,3
+TXN-10667,2025-08-28,Mumbai,West,CUST-1046,VIP,Apparel,SKU-AP-204,2,119.76,0.05,Credit Card,Completed,3.9,3
 TXN-11095,2025-01-20,Mumbai,West,CUST-1294,Loyalty,Electronics,SKU-EL-102,8,930.65,0.1,UPI,Returned,4.3,2
 TXN-11008,2025-02-17,Bengaluru,South,CUST-1150,Regular,Groceries,SKU-GR-302,1,40.23,0.15,Credit Card,Returned,4.7,0
 TXN-11148,2025-04-05,Mumbai,West,CUST-1133,Regular,Groceries,SKU-GR-303,3,11.74,0.0,Credit Card,Completed,4.2,3
@@ -185,8 +185,8 @@ TXN-10662,2025-02-21,Hyderabad,South,CUST-1052,Loyalty,Home & Kitchen,SKU-HK-403
 TXN-11134,2025-01-23,Hyderabad,South,CUST-1289,New,Electronics,SKU-EL-102,6,885.93,0.0,Debit Card,Completed,4.6,0
 TXN-10765,2025-09-06,Pune,West,CUST-1329,Regular,Beauty & Personal Care,SKU-BP-502,4,64.41,0.2,UPI,Completed,4.8,2
 TXN-11142,2025-01-10,Mumbai,West,CUST-1018,Loyalty,Beauty & Personal Care,SKU-BP-503,1,20.13,0.25,Digital Wallet,Completed,4.2,2
-TXN-10507,2025-05-19,Hyderabad,South,CUST-1075,Regular,Apparel,SKU-AP-201,4,54.91,0.1,UPI,Completed,3.7,5
-TXN-10359,2025-06-29,Delhi,North,CUST-1228,Vip,Apparel,SKU-AP-204,1,118.01,0.0,Credit Card,Cancelled,4.0,3
+TXN-10507,2025-05-19,Hyderabad,South,CUST-1075,Regular,Apparel,SKU-AP-201,4,54.76,0.1,UPI,Completed,3.7,5
+TXN-10359,2025-06-29,Delhi,North,CUST-1228,VIP,Apparel,SKU-AP-204,1,118.01,0.0,Credit Card,Cancelled,4.0,3
 TXN-10732,2025-06-17,Mumbai,West,CUST-1258,Loyalty,Groceries,SKU-GR-302,2,42.31,0.0,Debit Card,Completed,4.5,3
 TXN-10295,2025-03-17,Pune,West,CUST-1279,Loyalty,Beauty & Personal Care,SKU-BP-501,3,27.67,0.1,UPI,Completed,5.0,2
 TXN-10454,2025-05-18,Bengaluru,South,CUST-1241,Regular,Groceries,SKU-GR-302,1,42.73,0.1,Cash,Completed,3.5,3
@@ -197,8 +197,8 @@ TXN-10271,2025-11-19,Pune,West,CUST-1254,Regular,Groceries,SKU-GR-302,1,43.82,0.
 TXN-10260,2025-01-20,Bengaluru,South,GUEST,Loyalty,Electronics,SKU-EL-103,1,126.42,0.0,Digital Wallet,Pending,5.0,1
 TXN-10164,2025-01-22,Hyderabad,South,GUEST,Loyalty,Beauty & Personal Care,SKU-BP-503,1,18.57,0.2,UPI,Completed,5.0,0
 TXN-10440,2025-12-17,Mumbai,West,GUEST,Regular,Home & Kitchen,SKU-HK-403,2,218.99,0.0,Cash,Completed,4.4,1
-TXN-10992,2025-04-27,Bengaluru,South,CUST-1256,Vip,Apparel,SKU-AP-202,2,89.58,0.25,Unknown,Completed,4.2,1
-TXN-10157,2025-05-04,Bengaluru,South,CUST-1336,Vip,Electronics,SKU-EL-101,2,472.3,0.15,UPI,Completed,4.8,3
+TXN-10992,2025-04-27,Bengaluru,South,CUST-1256,VIP,Apparel,SKU-AP-202,2,89.58,0.25,Unknown,Completed,4.2,1
+TXN-10157,2025-05-04,Bengaluru,South,CUST-1336,VIP,Electronics,SKU-EL-101,2,472.3,0.15,UPI,Completed,4.8,3
 TXN-11125,2025-09-12,Pune,West,CUST-1050,Regular,Apparel,SKU-AP-203,1,35.54,0.05,Unknown,Returned,4.2,2
 TXN-10991,2025-06-15,Pune,West,CUST-1255,Regular,Beauty & Personal Care,SKU-BP-503,4,19.16,0.0,Credit Card,Pending,3.8,0
 TXN-10366,2025-10-27,Bengaluru,South,CUST-1026,Regular,Apparel,SKU-AP-204,1,119.64,0.15,Unknown,Completed,4.8,0
@@ -213,11 +213,11 @@ TXN-10332,2025-08-28,Mumbai,West,CUST-1118,Loyalty,Home & Kitchen,SKU-HK-401,1,1
 TXN-10908,2025-09-06,Bengaluru,South,CUST-1108,Loyalty,Home & Kitchen,SKU-HK-401,2,149.42,0.2,UPI,Completed,3.7,3
 TXN-10561,2025-06-07,Mumbai,West,CUST-1063,Regular,Apparel,SKU-AP-201,2,55.49,0.0,Unknown,Completed,4.2,2
 TXN-10466,2025-07-09,Bengaluru,South,CUST-1145,Loyalty,Home & Kitchen,SKU-HK-402,4,76.36,0.25,Debit Card,Completed,4.6,1
-TXN-11181,2025-10-07,Mumbai,West,CUST-1301,Vip,Home & Kitchen,SKU-HK-401,2,145.09,0.1,Cash,Completed,4.2,2
+TXN-11181,2025-10-07,Mumbai,West,CUST-1301,VIP,Home & Kitchen,SKU-HK-401,2,145.14,0.1,Cash,Completed,4.2,2
 TXN-11113,2025-12-08,Pune,West,CUST-1038,Regular,Groceries,SKU-GR-303,2,12.24,0.0,Credit Card,Completed,3.7,2
 TXN-10462,2025-06-03,Pune,West,CUST-1078,New,Electronics,SKU-EL-102,3,914.43,0.05,UPI,Completed,4.8,2
 TXN-10722,2025-01-03,Pune,West,CUST-1127,Regular,Beauty & Personal Care,SKU-BP-501,3,28.07,0.15,Debit Card,Completed,4.2,2
-TXN-11019,2025-10-26,Bengaluru,South,CUST-1191,Vip,Electronics,SKU-EL-103,3,129.59,0.15,Cash,Completed,3.1,5
+TXN-11019,2025-10-26,Bengaluru,South,CUST-1191,VIP,Electronics,SKU-EL-103,3,129.59,0.15,Cash,Completed,3.1,5
 TXN-10875,2025-05-27,Mumbai,West,CUST-1344,Regular,Beauty & Personal Care,SKU-BP-503,1,19.68,0.0,Cash,Completed,4.7,2
 TXN-10592,2025-08-20,Mumbai,West,CUST-1329,Regular,Groceries,SKU-GR-302,6,40.65,0.15,Debit Card,Completed,4.2,2
 TXN-10550,2025-04-08,Mumbai,West,CUST-1074,New,Beauty & Personal Care,SKU-BP-501,1,27.51,0.0,Debit Card,Completed,4.3,2
@@ -230,38 +230,38 @@ TXN-10032,2025-03-06,Pune,West,CUST-1261,Regular,Electronics,SKU-EL-103,1,129.48
 TXN-10779,2025-02-24,Pune,West,CUST-1092,Regular,Electronics,SKU-EL-104,2,247.4,0.0,UPI,Completed,3.0,6
 TXN-10911,2025-01-09,Bengaluru,South,GUEST,Loyalty,Electronics,SKU-EL-102,2,922.76,0.25,Credit Card,Completed,4.9,2
 TXN-10362,2025-11-10,Hyderabad,South,CUST-1142,New,Electronics,SKU-EL-104,6,250.56,0.05,Cash,Completed,5.0,1
-TXN-10524,2025-09-13,Bengaluru,South,CUST-1199,Loyalty,Groceries,SKU-GR-301,1,18.475,0.0,Credit Card,Completed,5.0,0
+TXN-10524,2025-09-13,Bengaluru,South,CUST-1199,Loyalty,Groceries,SKU-GR-301,1,18.48,0.0,Credit Card,Completed,5.0,0
 TXN-10870,2025-07-30,Mumbai,West,CUST-1315,Regular,Apparel,SKU-AP-203,3,33.42,0.05,UPI,Completed,4.5,0
 TXN-10729,2025-11-06,Delhi,North,CUST-1023,New,Home & Kitchen,SKU-HK-402,1,73.73,0.15,Debit Card,Completed,3.8,5
-TXN-10804,2025-03-24,Bengaluru,South,CUST-1117,Loyalty,Home & Kitchen,SKU-HK-402,2,75.04499999999999,0.1,Debit Card,Returned,3.3,2
+TXN-10804,2025-03-24,Bengaluru,South,CUST-1117,Loyalty,Home & Kitchen,SKU-HK-402,2,74.9,0.1,Debit Card,Returned,3.3,2
 TXN-10645,2025-03-21,Mumbai,West,CUST-1161,Regular,Apparel,SKU-AP-202,3,89.86,0.2,Debit Card,Completed,2.9,7
 TXN-10089,2025-10-02,Bengaluru,South,CUST-1215,Regular,Beauty & Personal Care,SKU-BP-503,3,20.28,0.1,UPI,Completed,5.0,0
-TXN-10637,2025-05-19,Bengaluru,South,CUST-1294,New,Electronics,SKU-EL-104,4,250.81,0.0,Credit Card,Returned,4.1,0
+TXN-10637,2025-05-19,Bengaluru,South,CUST-1294,New,Electronics,SKU-EL-104,4,250.86,0.0,Credit Card,Returned,4.1,0
 TXN-10680,2025-11-27,Mumbai,West,CUST-1235,Regular,Groceries,SKU-GR-301,3,18.9,0.0,Cash,Completed,2.7,6
 TXN-10381,2025-09-12,Bengaluru,South,CUST-1338,Regular,Beauty & Personal Care,SKU-BP-503,3,18.55,0.0,UPI,Completed,5.0,2
 TXN-10756,2025-01-29,Bengaluru,South,CUST-1255,Loyalty,Beauty & Personal Care,SKU-BP-501,2,27.14,0.0,UPI,Cancelled,3.3,2
 TXN-10431,2025-06-01,Pune,West,CUST-1067,Loyalty,Home & Kitchen,SKU-HK-402,2,74.77,0.0,UPI,Cancelled,4.6,3
 TXN-11150,2025-05-04,Delhi,North,CUST-1142,New,Beauty & Personal Care,SKU-BP-503,2,18.68,0.05,Cash,Completed,4.8,2
 TXN-10313,2025-07-10,Pune,West,CUST-1151,New,Home & Kitchen,SKU-HK-401,4,149.14,0.25,Credit Card,Completed,4.2,2
-TXN-10060,2025-09-03,Delhi,North,CUST-1324,Loyalty,Apparel,SKU-AP-204,5,119.07,0.1,Credit Card,Completed,5.0,0
+TXN-10060,2025-09-03,Delhi,North,CUST-1324,Loyalty,Apparel,SKU-AP-204,5,119.18,0.1,Credit Card,Completed,5.0,0
 TXN-10329,2025-01-08,Mumbai,West,CUST-1012,Regular,Home & Kitchen,SKU-HK-402,3,72.73,0.2,UPI,Completed,4.2,4
 TXN-10740,2025-12-30,Mumbai,West,CUST-1193,Loyalty,Apparel,SKU-AP-202,5,86.69,0.0,UPI,Completed,4.6,0
 TXN-10694,2025-06-30,Mumbai,West,CUST-1113,Loyalty,Apparel,SKU-AP-201,3,54.06,0.0,UPI,Completed,4.9,0
 TXN-10322,2025-04-03,Mumbai,West,CUST-1239,Regular,Apparel,SKU-AP-202,1,93.03,0.0,UPI,Completed,4.3,0
 TXN-10987,2025-12-02,Delhi,North,CUST-1061,Loyalty,Electronics,SKU-EL-101,2,451.1,0.15,Digital Wallet,Completed,4.7,0
-TXN-10865,2025-01-07,Bengaluru,South,CUST-1265,Vip,Apparel,SKU-AP-202,6,89.24,0.15,UPI,Completed,4.4,0
+TXN-10865,2025-01-07,Bengaluru,South,CUST-1265,VIP,Apparel,SKU-AP-202,6,89.24,0.15,UPI,Completed,4.4,0
 TXN-10304,2025-03-16,Delhi,North,CUST-1039,Regular,Beauty & Personal Care,SKU-BP-502,1,61.48,0.1,Debit Card,Returned,3.4,7
 TXN-10495,2025-04-06,Delhi,North,CUST-1027,Regular,Beauty & Personal Care,SKU-BP-502,2,61.2,0.0,UPI,Completed,3.9,1
 TXN-10693,2025-09-04,Pune,West,CUST-1152,Regular,Home & Kitchen,SKU-HK-401,1,140.81,0.15,Digital Wallet,Cancelled,3.8,3
 TXN-10465,2025-09-06,Mumbai,West,CUST-1187,Regular,Home & Kitchen,SKU-HK-401,2,144.67,0.05,UPI,Completed,3.3,4
-TXN-10130,2025-06-15,Mumbai,West,CUST-1143,New,Electronics,SKU-EL-103,3,130.24,0.1,UPI,Completed,4.7,0
-TXN-10655,2025-06-26,Bengaluru,South,CUST-1148,Vip,Electronics,SKU-EL-103,1,124.46,0.0,UPI,Cancelled,4.2,2
+TXN-10130,2025-06-15,Mumbai,West,CUST-1143,New,Electronics,SKU-EL-103,3,131.05,0.1,UPI,Completed,4.7,0
+TXN-10655,2025-06-26,Bengaluru,South,CUST-1148,VIP,Electronics,SKU-EL-103,1,124.46,0.0,UPI,Cancelled,4.2,2
 TXN-10882,2025-02-09,Mumbai,West,GUEST,Loyalty,Electronics,SKU-EL-104,1,258.2,0.05,UPI,Completed,3.1,5
-TXN-10775,2025-03-10,Delhi,North,CUST-1009,Loyalty,Home & Kitchen,SKU-HK-403,6,212.89,0.0,UPI,Cancelled,4.0,1
+TXN-10775,2025-03-10,Delhi,North,CUST-1009,Loyalty,Home & Kitchen,SKU-HK-403,6,212.43,0.0,UPI,Cancelled,4.0,1
 TXN-10261,2025-04-06,Mumbai,West,CUST-1222,New,Groceries,SKU-GR-303,1,12.43,0.1,UPI,Completed,4.2,1
 TXN-10562,2025-07-14,Delhi,North,CUST-1038,Loyalty,Beauty & Personal Care,SKU-BP-501,10,27.84,0.0,UPI,Completed,4.2,4
 TXN-10874,2025-11-28,Hyderabad,South,CUST-1235,Loyalty,Electronics,SKU-EL-104,1,251.62,0.0,Cash,Completed,5.0,2
-TXN-10933,2025-05-01,Bengaluru,South,CUST-1321,Vip,Beauty & Personal Care,SKU-BP-501,1,26.75,0.0,Credit Card,Completed,4.5,3
+TXN-10933,2025-05-01,Bengaluru,South,CUST-1321,VIP,Beauty & Personal Care,SKU-BP-501,1,26.75,0.0,Credit Card,Completed,4.5,3
 TXN-11027,2025-12-08,Delhi,North,CUST-1140,Regular,Apparel,SKU-AP-204,1,114.84,0.2,UPI,Completed,4.6,2
 TXN-10139,2025-08-12,Mumbai,West,CUST-1221,Regular,Electronics,SKU-EL-103,3,126.46,0.1,Digital Wallet,Completed,3.8,2
 TXN-11154,2025-04-04,Delhi,North,CUST-1147,New,Home & Kitchen,SKU-HK-401,1,144.73,0.0,Digital Wallet,Cancelled,4.2,2
@@ -273,20 +273,20 @@ TXN-10140,2025-03-24,Pune,West,CUST-1170,Regular,Groceries,SKU-GR-303,6,12.07,0.
 TXN-10395,2025-12-29,Delhi,North,CUST-1079,Regular,Beauty & Personal Care,SKU-BP-502,2,63.76,0.15,UPI,Completed,4.4,3
 TXN-10948,2025-08-08,Pune,West,CUST-1037,Regular,Apparel,SKU-AP-204,4,119.97,0.0,Credit Card,Completed,4.4,1
 TXN-10225,2025-08-03,Pune,West,CUST-1181,Regular,Beauty & Personal Care,SKU-BP-501,1,26.64,0.25,Unknown,Completed,5.0,0
-TXN-10275,2025-11-05,Bengaluru,South,CUST-1264,Loyalty,Beauty & Personal Care,SKU-BP-501,4,27.79,0.25,UPI,Pending,3.3,3
+TXN-10275,2025-11-05,Bengaluru,South,CUST-1264,Loyalty,Beauty & Personal Care,SKU-BP-501,4,27.7,0.25,UPI,Pending,3.3,3
 TXN-10594,2025-10-10,Pune,West,CUST-1038,Regular,Electronics,SKU-EL-102,1,886.95,0.0,Credit Card,Completed,4.4,0
 TXN-10423,2025-03-11,Bengaluru,South,CUST-1146,New,Beauty & Personal Care,SKU-BP-502,4,63.05,0.2,Debit Card,Completed,4.1,1
 TXN-10606,2025-10-27,Mumbai,West,CUST-1255,Regular,Electronics,SKU-EL-101,2,457.0,0.05,Cash,Pending,2.5,5
 TXN-10399,2025-07-20,Delhi,North,CUST-1344,Loyalty,Electronics,SKU-EL-104,2,252.7,0.15,Credit Card,Completed,3.3,6
-TXN-10736,2025-11-28,Delhi,North,CUST-1286,Vip,Apparel,SKU-AP-202,8,90.03,0.2,UPI,Completed,4.1,0
+TXN-10736,2025-11-28,Delhi,North,CUST-1286,VIP,Apparel,SKU-AP-202,8,90.03,0.2,UPI,Completed,4.1,0
 TXN-10651,2025-09-20,Bengaluru,South,CUST-1251,Regular,Groceries,SKU-GR-303,3,11.92,0.0,Digital Wallet,Returned,5.0,1
 TXN-10705,2025-02-10,Pune,West,CUST-1106,Regular,Beauty & Personal Care,SKU-BP-502,2,63.71,0.2,Credit Card,Pending,3.1,2
-TXN-11098,2025-09-01,Mumbai,West,CUST-1073,Vip,Groceries,SKU-GR-303,10,11.46,0.1,UPI,Completed,3.3,2
+TXN-11098,2025-09-01,Mumbai,West,CUST-1073,VIP,Groceries,SKU-GR-303,10,11.46,0.1,UPI,Completed,3.3,2
 TXN-10520,2025-10-14,Mumbai,West,CUST-1341,Loyalty,Electronics,SKU-EL-103,1,131.48,0.0,Cash,Completed,4.5,0
 TXN-10924,2025-11-01,Pune,West,CUST-1233,Regular,Groceries,SKU-GR-303,1,12.48,0.15,UPI,Completed,3.7,4
 TXN-10719,2025-10-27,Pune,West,CUST-1066,Regular,Apparel,SKU-AP-204,1,125.94,0.05,Credit Card,Completed,4.9,0
 TXN-11042,2025-11-28,Mumbai,West,CUST-1063,Regular,Electronics,SKU-EL-101,1,452.02,0.0,UPI,Completed,3.9,4
-TXN-10794,2025-05-06,Bengaluru,South,CUST-1291,Vip,Groceries,SKU-GR-301,1,19.06,0.1,UPI,Returned,4.2,4
+TXN-10794,2025-05-06,Bengaluru,South,CUST-1291,VIP,Groceries,SKU-GR-301,1,19.06,0.1,UPI,Returned,4.2,4
 TXN-10671,2025-04-23,Mumbai,West,CUST-1149,Regular,Electronics,SKU-EL-102,2,858.87,0.15,Unknown,Pending,3.9,1
 TXN-10894,2025-11-11,Delhi,North,CUST-1288,Regular,Beauty & Personal Care,SKU-BP-503,3,19.96,0.0,UPI,Cancelled,2.7,7
 TXN-11109,2025-11-07,Pune,West,CUST-1246,Regular,Apparel,SKU-AP-204,2,119.7,0.3,Unknown,Cancelled,4.2,4
@@ -295,23 +295,23 @@ TXN-10031,2025-04-21,Bengaluru,South,CUST-1186,Regular,Apparel,SKU-AP-204,1,124.
 TXN-10243,2025-04-14,Pune,West,CUST-1268,Loyalty,Beauty & Personal Care,SKU-BP-501,1,29.35,0.2,Credit Card,Completed,4.7,3
 TXN-11041,2025-02-01,Bengaluru,South,CUST-1053,Regular,Apparel,SKU-AP-201,2,56.75,0.15,UPI,Completed,4.2,0
 TXN-10137,2025-09-30,Mumbai,West,CUST-1131,Regular,Home & Kitchen,SKU-HK-403,3,215.47,0.15,Credit Card,Completed,3.9,3
-TXN-10311,2025-11-23,Delhi,North,CUST-1228,Regular,Apparel,SKU-AP-202,3,89.105,0.15,Digital Wallet,Completed,4.3,2
-TXN-11030,2025-02-03,Mumbai,West,CUST-1085,Vip,Beauty & Personal Care,SKU-BP-501,3,27.79,0.15,Credit Card,Completed,3.5,2
+TXN-10311,2025-11-23,Delhi,North,CUST-1228,Regular,Apparel,SKU-AP-202,3,88.88,0.15,Digital Wallet,Completed,4.3,2
+TXN-11030,2025-02-03,Mumbai,West,CUST-1085,VIP,Beauty & Personal Care,SKU-BP-501,3,27.7,0.15,Credit Card,Completed,3.5,2
 TXN-10452,2025-04-28,Bengaluru,South,CUST-1322,New,Groceries,SKU-GR-303,6,11.67,0.0,UPI,Completed,3.7,4
 TXN-11090,2025-09-23,Pune,West,CUST-1333,Regular,Groceries,SKU-GR-303,2,11.54,0.0,Unknown,Completed,4.9,1
 TXN-10004,2025-10-02,Delhi,North,CUST-1280,Regular,Home & Kitchen,SKU-HK-403,2,217.33,0.0,UPI,Completed,4.8,2
 TXN-11023,2025-06-17,Mumbai,West,GUEST,Regular,Apparel,SKU-AP-201,3,52.37,0.15,Digital Wallet,Completed,4.1,2
 TXN-10844,2025-12-21,Mumbai,West,CUST-1217,Loyalty,Home & Kitchen,SKU-HK-402,2,78.28,0.3,Digital Wallet,Pending,4.2,4
-TXN-11066,2025-06-04,Mumbai,West,CUST-1139,Vip,Apparel,SKU-AP-202,2,87.9,0.05,Credit Card,Cancelled,5.0,0
+TXN-11066,2025-06-04,Mumbai,West,CUST-1139,VIP,Apparel,SKU-AP-202,2,87.9,0.05,Credit Card,Cancelled,5.0,0
 TXN-10808,2025-06-26,Hyderabad,South,CUST-1200,Regular,Groceries,SKU-GR-303,3,11.71,0.0,UPI,Completed,3.5,5
-TXN-11120,2025-01-01,Hyderabad,South,CUST-1098,Regular,Groceries,SKU-GR-301,3,18.475,0.0,Digital Wallet,Cancelled,3.6,2
+TXN-11120,2025-01-01,Hyderabad,South,CUST-1098,Regular,Groceries,SKU-GR-301,3,18.48,0.0,Digital Wallet,Cancelled,3.6,2
 TXN-10786,2025-09-05,Pune,West,CUST-1290,Loyalty,Apparel,SKU-AP-204,1,123.97,0.1,Digital Wallet,Completed,4.0,3
-TXN-11178,2025-01-01,Bengaluru,South,CUST-1259,Vip,Electronics,SKU-EL-104,1,243.53,0.15,Debit Card,Cancelled,3.9,3
+TXN-11178,2025-01-01,Bengaluru,South,CUST-1259,VIP,Electronics,SKU-EL-104,1,243.53,0.15,Debit Card,Cancelled,3.9,3
 TXN-10315,2025-09-04,Pune,West,CUST-1126,Loyalty,Home & Kitchen,SKU-HK-403,2,214.26,0.05,Debit Card,Completed,4.6,2
 TXN-11081,2025-03-20,Delhi,North,CUST-1001,Regular,Groceries,SKU-GR-303,1,11.59,0.1,Cash,Returned,2.9,5
 TXN-10320,2025-08-09,Delhi,North,CUST-1327,New,Groceries,SKU-GR-301,1,18.47,0.05,Credit Card,Completed,3.8,2
 TXN-10412,2025-11-27,Bengaluru,South,CUST-1272,Loyalty,Home & Kitchen,SKU-HK-402,5,74.28,0.1,UPI,Completed,5.0,0
-TXN-10997,2025-06-19,Hyderabad,South,GUEST,Regular,Home & Kitchen,SKU-HK-401,2,145.09,0.0,Credit Card,Completed,4.2,1
+TXN-10997,2025-06-19,Hyderabad,South,GUEST,Regular,Home & Kitchen,SKU-HK-401,2,145.14,0.0,Credit Card,Completed,4.2,1
 TXN-10006,2025-06-21,Mumbai,West,CUST-1288,Loyalty,Apparel,SKU-AP-203,1,34.18,0.0,UPI,Completed,4.1,2
 TXN-10101,2025-01-31,Pune,West,CUST-1340,Regular,Electronics,SKU-EL-104,6,254.9,0.0,Credit Card,Completed,4.0,4
 TXN-10674,2025-11-06,Pune,West,CUST-1172,New,Beauty & Personal Care,SKU-BP-501,1,27.79,0.2,UPI,Completed,3.9,3
@@ -323,26 +323,26 @@ TXN-10228,2025-03-04,Delhi,North,CUST-1111,Regular,Beauty & Personal Care,SKU-BP
 TXN-11076,2025-10-01,Delhi,North,CUST-1289,Regular,Apparel,SKU-AP-203,5,35.36,0.05,UPI,Completed,4.0,3
 TXN-10555,2025-02-10,Hyderabad,South,CUST-1161,Loyalty,Groceries,SKU-GR-301,2,18.63,0.0,Cash,Pending,4.7,0
 TXN-10766,2025-08-22,Mumbai,West,CUST-1087,New,Home & Kitchen,SKU-HK-401,6,142.58,0.0,Unknown,Completed,3.7,3
-TXN-11123,2025-06-15,Delhi,North,CUST-1185,Vip,Electronics,SKU-EL-101,8,466.78,0.25,Digital Wallet,Cancelled,4.2,1
+TXN-11123,2025-06-15,Delhi,North,CUST-1185,VIP,Electronics,SKU-EL-101,8,466.78,0.25,Digital Wallet,Cancelled,4.2,1
 TXN-10067,2025-06-03,Delhi,North,CUST-1217,Loyalty,Home & Kitchen,SKU-HK-403,1,202.17,0.0,Digital Wallet,Completed,4.6,0
-TXN-10068,2025-08-20,Bengaluru,South,CUST-1240,Vip,Electronics,SKU-EL-102,2,857.8,0.15,Unknown,Cancelled,4.3,1
+TXN-10068,2025-08-20,Bengaluru,South,CUST-1240,VIP,Electronics,SKU-EL-102,2,857.8,0.15,Unknown,Cancelled,4.3,1
 TXN-10356,2025-01-16,Delhi,North,CUST-1213,Loyalty,Electronics,SKU-EL-104,2,260.32,0.2,Credit Card,Cancelled,3.9,4
-TXN-10212,2025-09-22,Delhi,North,CUST-1045,Vip,Groceries,SKU-GR-301,1,19.09,0.0,Unknown,Completed,4.6,3
+TXN-10212,2025-09-22,Delhi,North,CUST-1045,VIP,Groceries,SKU-GR-301,1,19.09,0.0,Unknown,Completed,4.6,3
 TXN-10013,2025-01-01,Mumbai,West,CUST-1023,Regular,Beauty & Personal Care,SKU-BP-501,1,27.04,0.0,UPI,Completed,3.6,4
 TXN-10536,2025-01-07,Hyderabad,South,CUST-1140,Regular,Electronics,SKU-EL-104,4,237.55,0.05,UPI,Returned,4.2,1
 TXN-10683,2025-06-23,Delhi,North,CUST-1264,Loyalty,Groceries,SKU-GR-303,5,11.6,0.05,UPI,Completed,4.0,4
-TXN-10300,2025-01-24,Bengaluru,South,CUST-1254,Loyalty,Electronics,SKU-EL-102,1,895.675,0.25,Debit Card,Completed,3.9,2
+TXN-10300,2025-01-24,Bengaluru,South,CUST-1254,Loyalty,Electronics,SKU-EL-102,1,895.35,0.25,Debit Card,Completed,3.9,2
 TXN-10463,2025-05-02,Hyderabad,South,CUST-1053,Loyalty,Electronics,SKU-EL-103,1,129.09,0.2,Credit Card,Returned,4.5,1
 TXN-10821,2025-10-16,Pune,West,GUEST,Loyalty,Groceries,SKU-GR-302,3,43.38,0.0,Debit Card,Completed,3.2,6
 TXN-11108,2025-11-06,Bengaluru,South,CUST-1280,Regular,Home & Kitchen,SKU-HK-402,1,71.26,0.25,Credit Card,Completed,5.0,1
 TXN-10586,2025-12-13,Delhi,North,CUST-1088,New,Groceries,SKU-GR-303,2,12.49,0.1,Cash,Completed,4.1,3
 TXN-11028,2025-01-05,Hyderabad,South,CUST-1104,Loyalty,Apparel,SKU-AP-201,2,56.24,0.2,Digital Wallet,Returned,4.0,3
-TXN-11171,2025-10-11,Delhi,North,CUST-1260,Vip,Home & Kitchen,SKU-HK-402,5,75.66,0.0,UPI,Cancelled,3.2,5
-TXN-10568,2025-11-09,Mumbai,West,CUST-1072,Vip,Apparel,SKU-AP-204,4,120.31,0.05,Credit Card,Completed,3.7,2
+TXN-11171,2025-10-11,Delhi,North,CUST-1260,VIP,Home & Kitchen,SKU-HK-402,5,75.66,0.0,UPI,Cancelled,3.2,5
+TXN-10568,2025-11-09,Mumbai,West,CUST-1072,VIP,Apparel,SKU-AP-204,4,120.31,0.05,Credit Card,Completed,3.7,2
 TXN-11153,2025-05-04,Bengaluru,South,CUST-1291,New,Electronics,SKU-EL-104,4,260.45,0.0,Cash,Completed,4.3,0
 TXN-10600,2025-01-16,Mumbai,West,CUST-1137,New,Apparel,SKU-AP-204,1,116.45,0.0,UPI,Completed,4.5,0
 TXN-10274,2025-11-21,Mumbai,West,CUST-1060,Loyalty,Home & Kitchen,SKU-HK-402,1,77.86,0.2,Cash,Completed,3.6,0
-TXN-10889,2025-04-17,Delhi,North,CUST-1251,Regular,Groceries,SKU-GR-302,6,42.29,0.15,Debit Card,Completed,4.9,0
+TXN-10889,2025-04-17,Delhi,North,CUST-1251,Regular,Groceries,SKU-GR-302,6,42.27,0.15,Debit Card,Completed,4.9,0
 TXN-10363,2025-06-27,Mumbai,West,CUST-1233,Loyalty,Electronics,SKU-EL-103,2,135.38,0.1,Credit Card,Cancelled,4.2,5
 TXN-10238,2025-07-16,Bengaluru,South,CUST-1038,Loyalty,Electronics,SKU-EL-102,2,918.52,0.1,Debit Card,Completed,3.4,3
 TXN-10533,2025-07-30,Pune,West,CUST-1279,Regular,Groceries,SKU-GR-301,1,17.7,0.05,Digital Wallet,Completed,4.2,3
@@ -351,9 +351,9 @@ TXN-10007,2025-09-12,Bengaluru,South,CUST-1333,Loyalty,Home & Kitchen,SKU-HK-403
 TXN-10902,2025-09-24,Pune,West,CUST-1188,Loyalty,Electronics,SKU-EL-102,1,915.68,0.0,Cash,Completed,4.2,2
 TXN-10312,2025-12-21,Bengaluru,South,CUST-1024,Loyalty,Groceries,SKU-GR-303,10,12.35,0.3,Digital Wallet,Completed,4.3,0
 TXN-11061,2025-03-17,Mumbai,West,CUST-1330,Regular,Apparel,SKU-AP-204,1,119.53,0.15,Cash,Completed,4.7,1
-TXN-10913,2025-05-19,Mumbai,West,CUST-1150,Vip,Groceries,SKU-GR-302,2,41.65,0.0,Credit Card,Completed,4.2,4
+TXN-10913,2025-05-19,Mumbai,West,CUST-1150,VIP,Groceries,SKU-GR-302,2,41.65,0.0,Credit Card,Completed,4.2,4
 TXN-10523,2025-01-07,Pune,West,CUST-1241,Regular,Electronics,SKU-EL-102,1,878.59,0.0,Credit Card,Completed,4.3,2
-TXN-10644,2025-11-04,Pune,West,CUST-1245,Vip,Beauty & Personal Care,SKU-BP-503,3,18.83,0.0,Debit Card,Completed,4.9,1
+TXN-10644,2025-11-04,Pune,West,CUST-1245,VIP,Beauty & Personal Care,SKU-BP-503,3,18.83,0.0,Debit Card,Completed,4.9,1
 TXN-10216,2025-04-10,Bengaluru,South,CUST-1175,Regular,Groceries,SKU-GR-301,3,19.39,0.1,Digital Wallet,Cancelled,3.9,2
 TXN-11012,2025-03-17,Hyderabad,South,CUST-1013,Regular,Apparel,SKU-AP-204,4,123.84,0.0,Credit Card,Completed,4.6,2
 TXN-10028,2025-04-04,Delhi,North,CUST-1136,Loyalty,Apparel,SKU-AP-201,1,56.8,0.15,UPI,Cancelled,5.0,3
@@ -361,7 +361,7 @@ TXN-11191,2025-11-18,Hyderabad,South,CUST-1179,Regular,Groceries,SKU-GR-301,1,17
 TXN-10582,2025-10-27,Delhi,North,CUST-1178,Regular,Beauty & Personal Care,SKU-BP-503,1,18.69,0.1,UPI,Completed,4.2,4
 TXN-10406,2025-02-15,Bengaluru,South,CUST-1288,Regular,Electronics,SKU-EL-101,1,442.75,0.0,UPI,Completed,4.2,1
 TXN-11038,2025-01-05,Delhi,North,CUST-1134,Loyalty,Apparel,SKU-AP-202,1,85.84,0.0,Credit Card,Cancelled,4.9,1
-TXN-10590,2025-10-22,Bengaluru,South,CUST-1317,Vip,Electronics,SKU-EL-101,6,437.94,0.0,Credit Card,Completed,3.8,3
+TXN-10590,2025-10-22,Bengaluru,South,CUST-1317,VIP,Electronics,SKU-EL-101,6,437.94,0.0,Credit Card,Completed,3.8,3
 TXN-10757,2025-01-11,Hyderabad,South,CUST-1164,New,Apparel,SKU-AP-203,1,34.62,0.1,Cash,Completed,4.0,5
 TXN-11189,2025-02-04,Pune,West,GUEST,New,Apparel,SKU-AP-202,10,85.81,0.0,UPI,Completed,4.9,2
 TXN-10715,2025-10-15,Mumbai,West,CUST-1230,New,Home & Kitchen,SKU-HK-402,2,77.07,0.2,Digital Wallet,Completed,4.1,3
@@ -369,15 +369,15 @@ TXN-10529,2025-04-01,Mumbai,West,CUST-1324,Regular,Apparel,SKU-AP-201,2,54.48,0.
 TXN-10257,2025-10-20,Bengaluru,South,CUST-1085,New,Groceries,SKU-GR-302,1,40.42,0.0,Credit Card,Completed,4.8,3
 TXN-10292,2025-08-07,Bengaluru,South,CUST-1145,Loyalty,Groceries,SKU-GR-302,5,42.48,0.05,Debit Card,Completed,3.1,3
 TXN-10026,2025-12-31,Hyderabad,South,CUST-1109,New,Groceries,SKU-GR-303,4,11.42,0.3,Credit Card,Pending,4.7,4
-TXN-10337,2025-03-25,Pune,West,CUST-1213,Vip,Apparel,SKU-AP-203,4,35.48,0.25,Digital Wallet,Completed,3.7,3
+TXN-10337,2025-03-25,Pune,West,CUST-1213,VIP,Apparel,SKU-AP-203,4,35.48,0.25,Digital Wallet,Completed,3.7,3
 TXN-10436,2025-02-21,Bengaluru,South,CUST-1161,Regular,Home & Kitchen,SKU-HK-403,2,219.69,0.05,Debit Card,Completed,4.2,0
 TXN-10048,2025-07-18,Mumbai,West,CUST-1291,Loyalty,Electronics,SKU-EL-103,2,129.39,0.1,Digital Wallet,Completed,3.9,1
 TXN-10319,2025-10-05,Bengaluru,South,CUST-1255,New,Apparel,SKU-AP-201,2,53.25,0.0,Cash,Pending,4.0,1
-TXN-10107,2025-05-06,Bengaluru,South,CUST-1023,Vip,Groceries,SKU-GR-303,3,11.75,0.2,UPI,Completed,3.9,6
+TXN-10107,2025-05-06,Bengaluru,South,CUST-1023,VIP,Groceries,SKU-GR-303,3,11.75,0.2,UPI,Completed,3.9,6
 TXN-10851,2025-05-01,Bengaluru,South,CUST-1289,New,Home & Kitchen,SKU-HK-402,1,72.14,0.1,UPI,Pending,5.0,2
 TXN-10056,2025-10-31,Mumbai,West,GUEST,New,Electronics,SKU-EL-103,2,134.4,0.0,Digital Wallet,Completed,4.3,2
 TXN-10553,2025-07-23,Mumbai,West,CUST-1348,Regular,Home & Kitchen,SKU-HK-401,2,145.09,0.05,UPI,Completed,4.2,0
-TXN-10214,2025-10-28,Mumbai,West,CUST-1015,Vip,Groceries,SKU-GR-303,3,12.31,0.05,Cash,Completed,3.9,5
+TXN-10214,2025-10-28,Mumbai,West,CUST-1015,VIP,Groceries,SKU-GR-303,3,12.31,0.05,Cash,Completed,3.9,5
 TXN-10121,2025-09-11,Pune,West,CUST-1171,Loyalty,Home & Kitchen,SKU-HK-403,2,205.73,0.0,Debit Card,Completed,4.5,0
 TXN-10909,2025-05-08,Bengaluru,South,CUST-1313,Regular,Home & Kitchen,SKU-HK-403,1,220.38,0.1,Debit Card,Completed,4.2,6
 TXN-10621,2025-03-16,Bengaluru,South,CUST-1257,Regular,Electronics,SKU-EL-102,1,895.35,0.0,UPI,Completed,5.0,2
@@ -386,15 +386,15 @@ TXN-10073,2025-11-04,Pune,West,CUST-1094,Regular,Groceries,SKU-GR-301,1,17.91,0.
 TXN-10411,2025-04-25,Mumbai,West,CUST-1073,Regular,Electronics,SKU-EL-101,1,446.41,0.2,Credit Card,Completed,4.3,5
 TXN-10921,2025-08-02,Mumbai,West,CUST-1232,Loyalty,Electronics,SKU-EL-103,1,131.67,0.25,UPI,Completed,3.8,1
 TXN-10468,2025-05-06,Hyderabad,South,CUST-1324,New,Groceries,SKU-GR-303,1,12.14,0.0,UPI,Completed,4.4,2
-TXN-11085,2025-05-06,Bengaluru,South,CUST-1301,Vip,Apparel,SKU-AP-201,2,53.64,0.1,Credit Card,Completed,4.0,2
+TXN-11085,2025-05-06,Bengaluru,South,CUST-1301,VIP,Apparel,SKU-AP-201,2,53.64,0.1,Credit Card,Completed,4.0,2
 TXN-11040,2025-01-21,Mumbai,West,CUST-1285,Loyalty,Apparel,SKU-AP-204,3,121.63,0.0,UPI,Completed,4.6,2
 TXN-10585,2025-02-15,Bengaluru,South,CUST-1321,Regular,Electronics,SKU-EL-103,2,135.18,0.15,UPI,Completed,4.3,0
 TXN-10595,2025-04-01,Delhi,North,CUST-1213,Regular,Beauty & Personal Care,SKU-BP-502,1,64.96,0.0,Digital Wallet,Completed,4.0,5
-TXN-10478,2025-10-28,Hyderabad,South,CUST-1010,Regular,Home & Kitchen,SKU-HK-401,4,145.09,0.0,Credit Card,Completed,4.2,0
+TXN-10478,2025-10-28,Hyderabad,South,CUST-1010,Regular,Home & Kitchen,SKU-HK-401,4,145.14,0.0,Credit Card,Completed,4.2,0
 TXN-10599,2025-05-06,Mumbai,West,CUST-1055,New,Groceries,SKU-GR-303,5,12.43,0.0,UPI,Completed,4.7,1
-TXN-10326,2025-07-06,Hyderabad,South,CUST-1234,Vip,Apparel,SKU-AP-203,3,33.85,0.1,Credit Card,Pending,4.5,3
+TXN-10326,2025-07-06,Hyderabad,South,CUST-1234,VIP,Apparel,SKU-AP-203,3,33.85,0.1,Credit Card,Pending,4.5,3
 TXN-10543,2025-03-31,Delhi,North,CUST-1152,New,Beauty & Personal Care,SKU-BP-501,6,28.61,0.1,UPI,Returned,3.9,5
-TXN-10985,2025-06-10,Delhi,North,CUST-1133,Vip,Apparel,SKU-AP-202,1,87.97,0.15,Digital Wallet,Completed,3.9,2
+TXN-10985,2025-06-10,Delhi,North,CUST-1133,VIP,Apparel,SKU-AP-202,1,87.97,0.15,Digital Wallet,Completed,3.9,2
 TXN-10887,2025-12-15,Pune,West,CUST-1197,Regular,Home & Kitchen,SKU-HK-403,1,219.34,0.15,Credit Card,Completed,5.0,0
 TXN-10886,2025-06-20,Bengaluru,South,CUST-1215,Loyalty,Apparel,SKU-AP-201,6,53.65,0.1,UPI,Completed,3.6,2
 TXN-10559,2025-02-10,Bengaluru,South,CUST-1135,Loyalty,Groceries,SKU-GR-301,1,19.28,0.0,UPI,Completed,3.1,4
@@ -405,23 +405,23 @@ TXN-10579,2025-07-22,Delhi,North,CUST-1266,Regular,Groceries,SKU-GR-302,1,41.58,
 TXN-10061,2025-05-05,Bengaluru,South,CUST-1035,Regular,Groceries,SKU-GR-303,5,11.79,0.0,Credit Card,Completed,3.5,3
 TXN-10434,2025-08-20,Bengaluru,South,CUST-1022,Regular,Electronics,SKU-EL-101,3,460.96,0.05,UPI,Completed,5.0,0
 TXN-10093,2025-07-09,Pune,West,CUST-1344,Regular,Groceries,SKU-GR-302,2,44.07,0.1,Debit Card,Completed,4.8,0
-TXN-10915,2025-12-12,Bengaluru,South,CUST-1264,Vip,Electronics,SKU-EL-104,1,239.26,0.2,Digital Wallet,Completed,3.9,2
-TXN-10443,2025-12-31,Delhi,North,CUST-1174,Regular,Apparel,SKU-AP-204,4,119.07,0.2,UPI,Completed,4.2,3
+TXN-10915,2025-12-12,Bengaluru,South,CUST-1264,VIP,Electronics,SKU-EL-104,1,239.26,0.2,Digital Wallet,Completed,3.9,2
+TXN-10443,2025-12-31,Delhi,North,CUST-1174,Regular,Apparel,SKU-AP-204,4,119.18,0.2,UPI,Completed,4.2,3
 TXN-10352,2025-06-08,Bengaluru,South,CUST-1020,Regular,Groceries,SKU-GR-302,3,42.36,0.0,UPI,Completed,3.9,4
 TXN-10995,2025-04-01,Hyderabad,South,CUST-1023,New,Electronics,SKU-EL-101,3,467.92,0.0,Cash,Pending,4.2,0
-TXN-10281,2025-01-09,Mumbai,West,CUST-1160,Loyalty,Electronics,SKU-EL-101,3,452.995,0.2,Credit Card,Completed,4.4,1
+TXN-10281,2025-01-09,Mumbai,West,CUST-1160,Loyalty,Electronics,SKU-EL-101,3,453.24,0.2,Credit Card,Completed,4.4,1
 TXN-10965,2025-11-18,Mumbai,West,CUST-1185,Regular,Groceries,SKU-GR-303,8,12.07,0.0,Credit Card,Completed,3.5,2
 TXN-10448,2025-11-07,Delhi,North,CUST-1331,Regular,Apparel,SKU-AP-201,1,57.52,0.15,UPI,Completed,4.2,0
-TXN-10360,2025-12-07,Delhi,North,CUST-1051,Vip,Home & Kitchen,SKU-HK-401,1,140.01,0.1,Debit Card,Completed,4.0,2
+TXN-10360,2025-12-07,Delhi,North,CUST-1051,VIP,Home & Kitchen,SKU-HK-401,1,140.01,0.1,Debit Card,Completed,4.0,2
 TXN-11106,2025-11-06,Pune,West,CUST-1225,Regular,Home & Kitchen,SKU-HK-403,1,202.49,0.0,Digital Wallet,Completed,4.2,3
-TXN-11005,2025-09-21,Mumbai,West,CUST-1239,Vip,Groceries,SKU-GR-302,1,41.45,0.0,Cash,Completed,4.0,1
-TXN-10888,2025-01-19,Bengaluru,South,CUST-1250,Vip,Apparel,SKU-AP-202,8,90.18,0.0,Credit Card,Pending,4.6,0
+TXN-11005,2025-09-21,Mumbai,West,CUST-1239,VIP,Groceries,SKU-GR-302,1,41.45,0.0,Cash,Completed,4.0,1
+TXN-10888,2025-01-19,Bengaluru,South,CUST-1250,VIP,Apparel,SKU-AP-202,8,90.18,0.0,Credit Card,Pending,4.6,0
 TXN-11101,2025-08-06,Mumbai,West,GUEST,Loyalty,Groceries,SKU-GR-301,3,17.69,0.15,UPI,Completed,4.4,1
 TXN-10709,2025-08-27,Bengaluru,South,CUST-1345,Regular,Groceries,SKU-GR-302,1,43.15,0.0,UPI,Cancelled,4.0,1
 TXN-11070,2025-01-29,Delhi,North,CUST-1052,Loyalty,Apparel,SKU-AP-204,1,116.09,0.0,Digital Wallet,Completed,4.2,4
 TXN-10679,2025-12-29,Hyderabad,South,CUST-1099,Regular,Electronics,SKU-EL-104,4,257.7,0.0,UPI,Completed,3.2,3
-TXN-10528,2025-12-04,Pune,West,CUST-1090,Vip,Beauty & Personal Care,SKU-BP-501,4,27.29,0.15,Credit Card,Completed,4.3,3
-TXN-10111,2025-02-16,Hyderabad,South,CUST-1058,Vip,Electronics,SKU-EL-103,4,135.36,0.0,UPI,Completed,4.7,1
+TXN-10528,2025-12-04,Pune,West,CUST-1090,VIP,Beauty & Personal Care,SKU-BP-501,4,27.29,0.15,Credit Card,Completed,4.3,3
+TXN-10111,2025-02-16,Hyderabad,South,CUST-1058,VIP,Electronics,SKU-EL-103,4,135.36,0.0,UPI,Completed,4.7,1
 TXN-10371,2025-08-31,Mumbai,West,CUST-1142,New,Apparel,SKU-AP-201,1,54.27,0.1,Debit Card,Completed,4.2,0
 TXN-10459,2025-12-09,Bengaluru,South,CUST-1331,Regular,Electronics,SKU-EL-103,1,131.82,0.15,Debit Card,Cancelled,4.8,0
 TXN-10240,2025-12-23,Hyderabad,South,GUEST,Regular,Apparel,SKU-AP-204,3,114.33,0.05,Credit Card,Completed,4.3,2
@@ -436,7 +436,7 @@ TXN-10922,2025-02-24,Bengaluru,South,CUST-1207,Regular,Beauty & Personal Care,SK
 TXN-10584,2025-05-06,Pune,West,GUEST,New,Groceries,SKU-GR-301,1,18.89,0.1,Debit Card,Completed,4.1,3
 TXN-10514,2025-02-01,Bengaluru,South,CUST-1123,Loyalty,Home & Kitchen,SKU-HK-403,3,206.2,0.0,UPI,Completed,4.4,3
 TXN-10184,2025-10-02,Delhi,North,CUST-1202,Loyalty,Electronics,SKU-EL-101,2,453.41,0.15,UPI,Completed,3.2,4
-TXN-10138,2025-02-22,Mumbai,West,CUST-1001,Vip,Apparel,SKU-AP-203,3,35.38,0.0,Digital Wallet,Completed,5.0,3
+TXN-10138,2025-02-22,Mumbai,West,CUST-1001,VIP,Apparel,SKU-AP-203,3,35.38,0.0,Digital Wallet,Completed,5.0,3
 TXN-11194,2025-06-26,Hyderabad,South,CUST-1340,Loyalty,Groceries,SKU-GR-302,3,40.62,0.0,Debit Card,Completed,4.6,1
 TXN-10747,2025-12-19,Mumbai,West,CUST-1194,Loyalty,Electronics,SKU-EL-102,1,866.92,0.1,Credit Card,Completed,3.7,4
 TXN-10629,2025-12-26,Delhi,North,CUST-1289,Loyalty,Groceries,SKU-GR-302,4,40.88,0.0,Digital Wallet,Completed,2.9,5
@@ -444,10 +444,10 @@ TXN-10843,2025-08-10,Mumbai,West,CUST-1130,Regular,Apparel,SKU-AP-201,6,54.87,0.
 TXN-10807,2025-07-25,Bengaluru,South,CUST-1138,Regular,Home & Kitchen,SKU-HK-402,1,76.72,0.0,Debit Card,Completed,4.2,0
 TXN-10030,2025-12-19,Bengaluru,South,CUST-1300,Regular,Home & Kitchen,SKU-HK-403,1,211.38,0.1,Cash,Completed,3.8,5
 TXN-10494,2025-11-23,Mumbai,West,GUEST,Loyalty,Apparel,SKU-AP-201,3,55.62,0.1,Unknown,Cancelled,3.9,6
-TXN-10472,2025-03-26,Bengaluru,South,CUST-1159,Regular,Home & Kitchen,SKU-HK-402,4,75.04499999999999,0.15,Credit Card,Completed,3.7,4
-TXN-10967,2025-01-16,Hyderabad,South,CUST-1350,Vip,Apparel,SKU-AP-202,1,86.84,0.1,Debit Card,Cancelled,4.1,1
-TXN-10249,2025-12-29,Hyderabad,South,CUST-1002,Vip,Home & Kitchen,SKU-HK-403,2,203.72,0.1,Debit Card,Completed,5.0,1
-TXN-10308,2025-10-09,Pune,West,CUST-1250,Loyalty,Electronics,SKU-EL-102,3,895.675,0.25,Credit Card,Cancelled,3.6,4
+TXN-10472,2025-03-26,Bengaluru,South,CUST-1159,Regular,Home & Kitchen,SKU-HK-402,4,74.9,0.15,Credit Card,Completed,3.7,4
+TXN-10967,2025-01-16,Hyderabad,South,CUST-1350,VIP,Apparel,SKU-AP-202,1,86.84,0.1,Debit Card,Cancelled,4.1,1
+TXN-10249,2025-12-29,Hyderabad,South,CUST-1002,VIP,Home & Kitchen,SKU-HK-403,2,203.72,0.1,Debit Card,Completed,5.0,1
+TXN-10308,2025-10-09,Pune,West,CUST-1250,Loyalty,Electronics,SKU-EL-102,3,895.35,0.25,Credit Card,Cancelled,3.6,4
 TXN-10482,2025-04-11,Mumbai,West,CUST-1260,Regular,Beauty & Personal Care,SKU-BP-503,2,18.87,0.05,Credit Card,Completed,3.8,1
 TXN-10810,2025-05-12,Delhi,North,CUST-1003,New,Groceries,SKU-GR-302,2,42.25,0.1,Credit Card,Completed,4.4,3
 TXN-10615,2025-09-03,Hyderabad,South,CUST-1206,Loyalty,Electronics,SKU-EL-102,2,936.4,0.0,Digital Wallet,Completed,4.2,1
@@ -456,26 +456,26 @@ TXN-10335,2025-10-07,Bengaluru,South,CUST-1159,Regular,Beauty & Personal Care,SK
 TXN-10286,2025-05-03,Pune,West,CUST-1213,New,Beauty & Personal Care,SKU-BP-502,3,61.93,0.0,Digital Wallet,Cancelled,5.0,1
 TXN-11014,2025-10-04,Pune,West,CUST-1193,Loyalty,Groceries,SKU-GR-302,3,42.87,0.25,Unknown,Completed,3.9,2
 TXN-10098,2025-01-31,Bengaluru,South,CUST-1146,Regular,Apparel,SKU-AP-202,4,89.18,0.15,Credit Card,Completed,4.2,3
-TXN-10876,2025-03-22,Mumbai,West,CUST-1161,Vip,Home & Kitchen,SKU-HK-402,3,74.66,0.2,Debit Card,Completed,4.2,2
-TXN-11069,2025-01-24,Mumbai,West,CUST-1272,Vip,Home & Kitchen,SKU-HK-401,4,147.47,0.25,Digital Wallet,Completed,4.2,2
+TXN-10876,2025-03-22,Mumbai,West,CUST-1161,VIP,Home & Kitchen,SKU-HK-402,3,74.66,0.2,Debit Card,Completed,4.2,2
+TXN-11069,2025-01-24,Mumbai,West,CUST-1272,VIP,Home & Kitchen,SKU-HK-401,4,147.47,0.25,Digital Wallet,Completed,4.2,2
 TXN-10974,2025-01-15,Mumbai,West,CUST-1043,New,Groceries,SKU-GR-302,10,41.66,0.0,Debit Card,Completed,4.9,0
 TXN-10635,2025-12-13,Mumbai,West,CUST-1088,Regular,Beauty & Personal Care,SKU-BP-503,1,19.83,0.3,Credit Card,Completed,3.6,6
 TXN-11010,2025-06-03,Bengaluru,South,CUST-1101,Regular,Apparel,SKU-AP-204,4,114.92,0.2,UPI,Completed,3.6,3
 TXN-11035,2025-08-06,Mumbai,West,CUST-1111,Loyalty,Groceries,SKU-GR-303,2,12.51,0.1,Cash,Completed,5.0,2
 TXN-10803,2025-12-25,Pune,West,CUST-1168,Regular,Electronics,SKU-EL-101,3,452.93,0.0,UPI,Completed,3.3,5
-TXN-10728,2025-12-03,Delhi,North,CUST-1307,Vip,Electronics,SKU-EL-102,2,902.08,0.0,Cash,Completed,3.9,6
+TXN-10728,2025-12-03,Delhi,North,CUST-1307,VIP,Electronics,SKU-EL-102,2,902.08,0.0,Cash,Completed,3.9,6
 TXN-10066,2025-09-09,Bengaluru,South,CUST-1050,Regular,Home & Kitchen,SKU-HK-403,2,206.94,0.05,Credit Card,Completed,4.6,2
 TXN-10672,2025-01-09,Delhi,North,CUST-1005,Loyalty,Groceries,SKU-GR-302,5,40.67,0.2,Debit Card,Completed,4.1,0
 TXN-10789,2025-02-25,Bengaluru,South,CUST-1195,Loyalty,Beauty & Personal Care,SKU-BP-502,1,66.69,0.0,Cash,Completed,3.5,2
 TXN-10964,2025-03-24,Mumbai,West,CUST-1271,Regular,Electronics,SKU-EL-101,1,428.71,0.0,UPI,Completed,3.7,1
-TXN-11117,2025-08-17,Mumbai,West,CUST-1221,Vip,Apparel,SKU-AP-202,1,89.57,0.2,Unknown,Completed,4.7,1
+TXN-11117,2025-08-17,Mumbai,West,CUST-1221,VIP,Apparel,SKU-AP-202,1,89.57,0.2,Unknown,Completed,4.7,1
 TXN-11132,2025-12-05,Mumbai,West,CUST-1135,Regular,Beauty & Personal Care,SKU-BP-501,1,27.58,0.15,Digital Wallet,Completed,5.0,2
 TXN-10303,2025-12-01,Pune,West,CUST-1210,Regular,Apparel,SKU-AP-201,2,56.13,0.1,Credit Card,Completed,4.0,2
 TXN-10994,2025-07-14,Mumbai,West,CUST-1053,New,Electronics,SKU-EL-104,3,257.18,0.1,Credit Card,Completed,3.8,3
 TXN-10389,2025-03-19,Delhi,North,CUST-1310,Regular,Home & Kitchen,SKU-HK-403,2,202.59,0.3,UPI,Pending,4.6,7
 TXN-10236,2025-09-19,Pune,West,CUST-1245,Regular,Electronics,SKU-EL-104,2,241.4,0.1,Debit Card,Returned,4.2,2
 TXN-10862,2025-12-11,Bengaluru,South,CUST-1164,Loyalty,Groceries,SKU-GR-302,2,41.66,0.1,Debit Card,Completed,3.9,5
-TXN-10306,2025-02-03,Bengaluru,South,CUST-1333,Vip,Electronics,SKU-EL-103,2,128.41,0.0,Debit Card,Returned,3.9,3
+TXN-10306,2025-02-03,Bengaluru,South,CUST-1333,VIP,Electronics,SKU-EL-103,2,128.41,0.0,Debit Card,Returned,3.9,3
 TXN-10900,2025-11-18,Bengaluru,South,CUST-1087,New,Beauty & Personal Care,SKU-BP-502,4,65.81,0.2,Digital Wallet,Completed,4.5,0
 TXN-10978,2025-05-08,Delhi,North,CUST-1159,Regular,Home & Kitchen,SKU-HK-403,1,215.41,0.2,UPI,Returned,4.8,2
 TXN-10250,2025-05-21,Bengaluru,South,CUST-1305,Loyalty,Beauty & Personal Care,SKU-BP-502,5,63.43,0.2,Digital Wallet,Completed,4.6,0
@@ -485,12 +485,12 @@ TXN-10095,2025-06-24,Bengaluru,South,CUST-1038,Loyalty,Electronics,SKU-EL-101,5,
 TXN-11103,2025-04-21,Mumbai,West,CUST-1180,Loyalty,Groceries,SKU-GR-301,10,19.13,0.15,Digital Wallet,Returned,4.1,3
 TXN-10815,2025-05-24,Bengaluru,South,CUST-1046,New,Home & Kitchen,SKU-HK-401,1,149.64,0.0,UPI,Completed,3.5,3
 TXN-10449,2025-11-15,Delhi,North,CUST-1121,Loyalty,Apparel,SKU-AP-201,2,56.04,0.0,Credit Card,Completed,4.1,2
-TXN-10446,2025-09-21,Pune,West,CUST-1272,Vip,Beauty & Personal Care,SKU-BP-503,2,20.39,0.15,Credit Card,Completed,4.4,2
+TXN-10446,2025-09-21,Pune,West,CUST-1272,VIP,Beauty & Personal Care,SKU-BP-503,2,20.39,0.15,Credit Card,Completed,4.4,2
 TXN-10877,2025-08-04,Hyderabad,South,CUST-1301,Loyalty,Electronics,SKU-EL-104,1,256.69,0.0,Digital Wallet,Completed,4.7,2
 TXN-10619,2025-05-20,Delhi,North,CUST-1050,Loyalty,Home & Kitchen,SKU-HK-402,1,77.12,0.05,Digital Wallet,Completed,4.2,2
 TXN-10721,2025-05-23,Pune,West,CUST-1153,Loyalty,Home & Kitchen,SKU-HK-403,3,212.0,0.0,UPI,Cancelled,4.2,4
 TXN-10078,2025-08-04,Pune,West,CUST-1206,Regular,Electronics,SKU-EL-102,2,900.12,0.0,Digital Wallet,Completed,4.4,2
-TXN-10085,2025-02-07,Delhi,North,CUST-1030,Regular,Electronics,SKU-EL-103,2,130.24,0.0,Unknown,Completed,3.4,5
+TXN-10085,2025-02-07,Delhi,North,CUST-1030,Regular,Electronics,SKU-EL-103,2,131.05,0.0,Unknown,Completed,3.4,5
 TXN-10571,2025-06-13,Delhi,North,CUST-1045,Regular,Electronics,SKU-EL-103,1,126.61,0.0,Debit Card,Completed,3.9,4
 TXN-10458,2025-10-16,Mumbai,West,CUST-1030,Loyalty,Groceries,SKU-GR-302,1,43.42,0.05,Credit Card,Returned,3.9,2
 TXN-10782,2025-05-23,Mumbai,West,GUEST,Regular,Beauty & Personal Care,SKU-BP-503,1,19.67,0.1,UPI,Completed,4.1,3
@@ -499,7 +499,7 @@ TXN-10950,2025-09-28,Mumbai,West,CUST-1189,Loyalty,Groceries,SKU-GR-302,3,42.86,
 TXN-10405,2025-07-21,Bengaluru,South,CUST-1294,Loyalty,Home & Kitchen,SKU-HK-403,3,216.2,0.1,Credit Card,Completed,5.0,2
 TXN-11078,2025-06-11,Mumbai,West,CUST-1252,Regular,Electronics,SKU-EL-102,1,889.62,0.1,UPI,Completed,4.7,1
 TXN-10826,2025-08-06,Hyderabad,South,CUST-1127,Regular,Beauty & Personal Care,SKU-BP-502,3,61.61,0.0,Credit Card,Returned,4.7,2
-TXN-10893,2025-05-25,Delhi,North,CUST-1249,Vip,Apparel,SKU-AP-203,1,34.18,0.0,Debit Card,Returned,5.0,1
+TXN-10893,2025-05-25,Delhi,North,CUST-1249,VIP,Apparel,SKU-AP-203,1,34.18,0.0,Debit Card,Returned,5.0,1
 TXN-10105,2025-08-14,Bengaluru,South,CUST-1325,Loyalty,Groceries,SKU-GR-301,1,17.96,0.2,Digital Wallet,Pending,2.7,6
 TXN-11000,2025-10-15,Delhi,North,CUST-1214,Loyalty,Groceries,SKU-GR-303,3,11.95,0.15,UPI,Returned,2.9,7
 TXN-10063,2025-10-13,Bengaluru,South,CUST-1343,Regular,Apparel,SKU-AP-203,1,33.56,0.1,Credit Card,Completed,3.2,7
@@ -523,10 +523,10 @@ TXN-11138,2025-05-15,Mumbai,West,CUST-1199,New,Beauty & Personal Care,SKU-BP-503
 TXN-10145,2025-01-26,Pune,West,CUST-1341,New,Apparel,SKU-AP-202,2,84.94,0.1,Debit Card,Completed,3.5,6
 TXN-10502,2025-11-02,Pune,West,GUEST,Loyalty,Home & Kitchen,SKU-HK-403,6,204.7,0.0,Cash,Completed,4.2,1
 TXN-11141,2025-02-02,Bengaluru,South,CUST-1041,Regular,Home & Kitchen,SKU-HK-402,1,72.84,0.0,UPI,Completed,4.3,4
-TXN-10178,2025-11-21,Mumbai,West,CUST-1181,Vip,Groceries,SKU-GR-302,4,42.98,0.15,Debit Card,Completed,4.8,0
-TXN-11192,2025-05-21,Bengaluru,South,CUST-1239,Vip,Beauty & Personal Care,SKU-BP-503,2,18.71,0.0,UPI,Cancelled,3.1,7
+TXN-10178,2025-11-21,Mumbai,West,CUST-1181,VIP,Groceries,SKU-GR-302,4,42.98,0.15,Debit Card,Completed,4.8,0
+TXN-11192,2025-05-21,Bengaluru,South,CUST-1239,VIP,Beauty & Personal Care,SKU-BP-503,2,18.71,0.0,UPI,Cancelled,3.1,7
 TXN-10738,2025-10-14,Bengaluru,South,CUST-1254,Loyalty,Home & Kitchen,SKU-HK-401,2,142.09,0.05,Credit Card,Completed,4.8,2
-TXN-10733,2025-06-22,Mumbai,West,CUST-1295,Vip,Groceries,SKU-GR-303,5,11.55,0.3,UPI,Completed,2.8,7
+TXN-10733,2025-06-22,Mumbai,West,CUST-1295,VIP,Groceries,SKU-GR-303,5,11.55,0.3,UPI,Completed,2.8,7
 TXN-10008,2025-04-22,Bengaluru,South,CUST-1302,Regular,Groceries,SKU-GR-301,5,19.02,0.0,Digital Wallet,Completed,5.0,0
 TXN-10589,2025-08-10,Mumbai,West,CUST-1108,Loyalty,Home & Kitchen,SKU-HK-403,1,209.79,0.1,Unknown,Completed,4.3,3
 TXN-10899,2025-04-06,Mumbai,West,CUST-1116,Regular,Groceries,SKU-GR-302,1,42.02,0.0,Credit Card,Completed,4.2,0
@@ -534,11 +534,11 @@ TXN-10358,2025-07-01,Mumbai,West,CUST-1017,Loyalty,Home & Kitchen,SKU-HK-401,3,1
 TXN-10330,2025-06-14,Pune,West,CUST-1005,Loyalty,Electronics,SKU-EL-102,1,884.52,0.2,Debit Card,Completed,4.2,3
 TXN-10947,2025-03-12,Bengaluru,South,CUST-1217,New,Apparel,SKU-AP-201,4,56.23,0.0,UPI,Completed,5.0,0
 TXN-10885,2025-03-08,Bengaluru,South,CUST-1262,New,Home & Kitchen,SKU-HK-402,3,74.25,0.1,UPI,Completed,3.8,1
-TXN-10259,2025-11-18,Mumbai,West,CUST-1207,Loyalty,Groceries,SKU-GR-301,2,18.475,0.0,Unknown,Cancelled,3.9,4
+TXN-10259,2025-11-18,Mumbai,West,CUST-1207,Loyalty,Groceries,SKU-GR-301,2,18.48,0.0,Unknown,Cancelled,3.9,4
 TXN-10926,2025-01-19,Delhi,North,CUST-1341,Loyalty,Home & Kitchen,SKU-HK-401,2,138.27,0.05,UPI,Completed,4.7,0
 TXN-10951,2025-12-28,Mumbai,West,CUST-1036,New,Beauty & Personal Care,SKU-BP-503,3,19.42,0.2,Debit Card,Completed,4.1,2
 TXN-10849,2025-08-14,Delhi,North,CUST-1056,Loyalty,Home & Kitchen,SKU-HK-401,3,139.28,0.15,UPI,Completed,3.3,6
-TXN-10652,2025-11-12,Bengaluru,South,CUST-1287,Vip,Groceries,SKU-GR-301,5,18.8,0.05,UPI,Completed,4.2,0
+TXN-10652,2025-11-12,Bengaluru,South,CUST-1287,VIP,Groceries,SKU-GR-301,5,18.8,0.05,UPI,Completed,4.2,0
 TXN-10526,2025-11-03,Bengaluru,South,CUST-1298,Regular,Groceries,SKU-GR-303,1,11.52,0.0,Credit Card,Returned,4.2,3
 TXN-10901,2025-04-28,Hyderabad,South,CUST-1262,Loyalty,Electronics,SKU-EL-104,2,258.48,0.0,Credit Card,Cancelled,4.5,2
 TXN-11092,2025-11-06,Pune,West,CUST-1115,New,Apparel,SKU-AP-202,4,89.67,0.0,UPI,Completed,3.4,1
@@ -549,8 +549,8 @@ TXN-11024,2025-10-19,Hyderabad,South,CUST-1122,New,Groceries,SKU-GR-302,3,40.48,
 TXN-10229,2025-12-01,Bengaluru,South,CUST-1052,Loyalty,Groceries,SKU-GR-302,1,41.1,0.25,Credit Card,Completed,3.5,4
 TXN-11073,2025-07-01,Bengaluru,South,CUST-1089,Loyalty,Apparel,SKU-AP-204,2,123.71,0.1,UPI,Completed,4.3,2
 TXN-10213,2025-06-13,Bengaluru,South,CUST-1238,Regular,Home & Kitchen,SKU-HK-402,1,71.78,0.15,Credit Card,Completed,3.7,6
-TXN-10080,2025-07-29,Bengaluru,South,CUST-1136,Loyalty,Groceries,SKU-GR-302,1,42.29,0.05,UPI,Completed,3.4,7
-TXN-10149,2025-01-11,Hyderabad,South,CUST-1262,Vip,Apparel,SKU-AP-202,1,91.06,0.15,UPI,Completed,5.0,0
+TXN-10080,2025-07-29,Bengaluru,South,CUST-1136,Loyalty,Groceries,SKU-GR-302,1,42.27,0.05,UPI,Completed,3.4,7
+TXN-10149,2025-01-11,Hyderabad,South,CUST-1262,VIP,Apparel,SKU-AP-202,1,91.06,0.15,UPI,Completed,5.0,0
 TXN-10625,2025-11-11,Mumbai,West,CUST-1168,Loyalty,Groceries,SKU-GR-303,1,12.24,0.0,UPI,Completed,3.8,3
 TXN-10623,2025-05-13,Mumbai,West,CUST-1243,New,Beauty & Personal Care,SKU-BP-501,1,29.18,0.05,Debit Card,Completed,4.5,1
 TXN-10134,2025-08-26,Mumbai,West,CUST-1306,Loyalty,Home & Kitchen,SKU-HK-401,1,145.68,0.1,UPI,Completed,3.8,2
@@ -559,11 +559,11 @@ TXN-10409,2025-01-17,Bengaluru,South,CUST-1180,Regular,Electronics,SKU-EL-101,10
 TXN-10711,2025-02-01,Hyderabad,South,CUST-1024,Loyalty,Home & Kitchen,SKU-HK-401,1,145.2,0.05,Credit Card,Completed,4.5,2
 TXN-10508,2025-12-09,Mumbai,West,CUST-1147,Regular,Apparel,SKU-AP-201,4,57.35,0.0,UPI,Completed,4.4,1
 TXN-10936,2025-01-16,Bengaluru,South,GUEST,Regular,Apparel,SKU-AP-201,5,57.73,0.05,Debit Card,Completed,3.9,3
-TXN-10505,2025-11-17,Pune,West,CUST-1042,Vip,Apparel,SKU-AP-204,6,114.93,0.2,Cash,Completed,4.1,1
-TXN-10713,2025-08-18,Delhi,North,CUST-1242,Vip,Electronics,SKU-EL-102,3,868.47,0.0,Credit Card,Completed,3.8,5
+TXN-10505,2025-11-17,Pune,West,CUST-1042,VIP,Apparel,SKU-AP-204,6,114.93,0.2,Cash,Completed,4.1,1
+TXN-10713,2025-08-18,Delhi,North,CUST-1242,VIP,Electronics,SKU-EL-102,3,868.47,0.0,Credit Card,Completed,3.8,5
 TXN-10387,2025-04-04,Pune,West,CUST-1320,Regular,Groceries,SKU-GR-303,2,12.51,0.0,Credit Card,Completed,4.7,1
-TXN-10001,2025-04-13,Mumbai,West,CUST-1328,Loyalty,Electronics,SKU-EL-101,1,452.995,0.3,Unknown,Completed,4.6,0
-TXN-10361,2025-11-10,Mumbai,West,CUST-1279,Vip,Home & Kitchen,SKU-HK-401,2,142.73,0.0,Debit Card,Completed,4.7,2
+TXN-10001,2025-04-13,Mumbai,West,CUST-1328,Loyalty,Electronics,SKU-EL-101,1,453.24,0.3,Unknown,Completed,4.6,0
+TXN-10361,2025-11-10,Mumbai,West,CUST-1279,VIP,Home & Kitchen,SKU-HK-401,2,142.73,0.0,Debit Card,Completed,4.7,2
 TXN-11167,2025-08-15,Mumbai,West,CUST-1331,Loyalty,Apparel,SKU-AP-203,10,34.91,0.0,Debit Card,Completed,4.2,3
 TXN-10476,2025-02-11,Delhi,North,CUST-1270,Loyalty,Electronics,SKU-EL-103,1,128.92,0.0,UPI,Completed,3.6,3
 TXN-10895,2025-07-19,Bengaluru,South,CUST-1210,Loyalty,Beauty & Personal Care,SKU-BP-502,2,62.01,0.0,Debit Card,Completed,5.0,0
@@ -577,33 +577,33 @@ TXN-10091,2025-02-16,Mumbai,West,CUST-1105,Loyalty,Groceries,SKU-GR-303,2,12.59,
 TXN-11195,2025-07-06,Mumbai,West,CUST-1056,Regular,Beauty & Personal Care,SKU-BP-502,2,63.32,0.0,UPI,Completed,3.1,5
 TXN-10182,2025-03-19,Bengaluru,South,CUST-1085,Regular,Beauty & Personal Care,SKU-BP-501,2,27.22,0.25,UPI,Completed,3.4,3
 TXN-10696,2025-02-14,Pune,West,CUST-1311,Regular,Home & Kitchen,SKU-HK-401,1,147.63,0.15,Debit Card,Completed,5.0,2
-TXN-10415,2025-04-23,Bengaluru,South,CUST-1167,Vip,Electronics,SKU-EL-103,3,135.27,0.0,Debit Card,Cancelled,3.4,2
+TXN-10415,2025-04-23,Bengaluru,South,CUST-1167,VIP,Electronics,SKU-EL-103,3,135.27,0.0,Debit Card,Cancelled,3.4,2
 TXN-10252,2025-05-07,Pune,West,CUST-1119,Loyalty,Groceries,SKU-GR-302,3,42.46,0.0,UPI,Returned,5.0,0
 TXN-10070,2025-10-15,Mumbai,West,CUST-1207,Loyalty,Groceries,SKU-GR-303,1,11.64,0.1,Digital Wallet,Cancelled,4.2,2
 TXN-10132,2025-09-13,Hyderabad,South,CUST-1348,Loyalty,Groceries,SKU-GR-303,1,12.38,0.25,Credit Card,Completed,5.0,0
 TXN-10301,2025-12-06,Bengaluru,South,CUST-1052,Regular,Beauty & Personal Care,SKU-BP-501,1,28.66,0.0,UPI,Returned,4.5,3
-TXN-10707,2025-01-27,Delhi,North,CUST-1263,Vip,Home & Kitchen,SKU-HK-403,1,220.27,0.1,Debit Card,Completed,4.2,5
+TXN-10707,2025-01-27,Delhi,North,CUST-1263,VIP,Home & Kitchen,SKU-HK-403,1,220.27,0.1,Debit Card,Completed,4.2,5
 TXN-10327,2025-04-11,Bengaluru,South,GUEST,Regular,Electronics,SKU-EL-104,1,246.9,0.0,Digital Wallet,Cancelled,5.0,0
 TXN-11175,2025-07-08,Mumbai,West,CUST-1128,Regular,Electronics,SKU-EL-102,2,876.3,0.1,Credit Card,Pending,4.1,5
 TXN-10980,2025-06-15,Pune,West,CUST-1233,Loyalty,Electronics,SKU-EL-102,1,902.14,0.0,Cash,Completed,3.7,2
 TXN-10496,2025-01-13,Bengaluru,South,CUST-1284,Loyalty,Electronics,SKU-EL-104,1,250.81,0.25,UPI,Pending,4.3,1
 TXN-10339,2025-03-20,Bengaluru,South,CUST-1140,Loyalty,Apparel,SKU-AP-202,2,92.69,0.15,Credit Card,Returned,4.3,2
-TXN-10165,2025-04-02,Pune,West,CUST-1219,Vip,Beauty & Personal Care,SKU-BP-501,2,29.06,0.0,UPI,Completed,3.2,6
+TXN-10165,2025-04-02,Pune,West,CUST-1219,VIP,Beauty & Personal Care,SKU-BP-501,2,29.06,0.0,UPI,Completed,3.2,6
 TXN-10029,2025-10-15,Pune,West,CUST-1127,Loyalty,Groceries,SKU-GR-301,1,18.74,0.0,Debit Card,Returned,5.0,1
 TXN-10517,2025-12-22,Hyderabad,South,CUST-1256,Loyalty,Electronics,SKU-EL-101,3,468.43,0.0,UPI,Completed,5.0,1
-TXN-10194,2025-09-11,Pune,West,CUST-1123,Vip,Beauty & Personal Care,SKU-BP-502,4,62.73,0.15,UPI,Completed,3.6,7
+TXN-10194,2025-09-11,Pune,West,CUST-1123,VIP,Beauty & Personal Care,SKU-BP-502,4,62.73,0.15,UPI,Completed,3.6,7
 TXN-10842,2025-02-17,Bengaluru,South,GUEST,New,Groceries,SKU-GR-302,2,41.16,0.1,UPI,Completed,3.2,6
 TXN-10827,2025-12-02,Pune,West,CUST-1316,Loyalty,Beauty & Personal Care,SKU-BP-501,3,28.78,0.0,Credit Card,Completed,4.0,2
 TXN-10170,2025-10-24,Pune,West,CUST-1147,Loyalty,Groceries,SKU-GR-301,2,18.54,0.0,Digital Wallet,Completed,5.0,3
 TXN-11119,2025-03-19,Bengaluru,South,CUST-1081,Regular,Electronics,SKU-EL-104,2,251.88,0.0,Credit Card,Pending,4.7,2
-TXN-10653,2025-10-29,Bengaluru,South,CUST-1148,Loyalty,Electronics,SKU-EL-104,4,250.81,0.0,UPI,Completed,3.1,5
+TXN-10653,2025-10-29,Bengaluru,South,CUST-1148,Loyalty,Electronics,SKU-EL-104,4,250.86,0.0,UPI,Completed,3.1,5
 TXN-10174,2025-04-21,Delhi,North,CUST-1170,New,Beauty & Personal Care,SKU-BP-501,6,28.99,0.0,UPI,Completed,4.2,0
 TXN-10519,2025-01-17,Bengaluru,South,CUST-1124,Loyalty,Home & Kitchen,SKU-HK-403,4,215.39,0.2,Cash,Completed,3.2,7
 TXN-10981,2025-09-29,Hyderabad,South,CUST-1337,Loyalty,Apparel,SKU-AP-202,1,89.93,0.2,Credit Card,Completed,4.7,2
-TXN-10742,2025-07-16,Mumbai,West,CUST-1238,Vip,Electronics,SKU-EL-102,2,898.42,0.0,UPI,Completed,3.2,2
+TXN-10742,2025-07-16,Mumbai,West,CUST-1238,VIP,Electronics,SKU-EL-102,2,898.42,0.0,UPI,Completed,3.2,2
 TXN-10492,2025-05-16,Pune,West,CUST-1271,Regular,Home & Kitchen,SKU-HK-403,6,203.06,0.15,UPI,Completed,4.5,1
 TXN-10074,2025-11-15,Mumbai,West,CUST-1227,Regular,Electronics,SKU-EL-104,2,242.04,0.15,Cash,Completed,4.3,2
-TXN-11034,2025-01-30,Delhi,North,CUST-1156,Vip,Electronics,SKU-EL-102,1,890.62,0.0,UPI,Completed,4.7,0
+TXN-11034,2025-01-30,Delhi,North,CUST-1156,VIP,Electronics,SKU-EL-102,1,890.62,0.0,UPI,Completed,4.7,0
 TXN-10588,2025-08-15,Pune,West,CUST-1329,Loyalty,Groceries,SKU-GR-301,2,18.62,0.2,Credit Card,Completed,3.7,4
 TXN-10658,2025-01-03,Delhi,North,CUST-1288,Regular,Groceries,SKU-GR-301,1,17.68,0.1,Debit Card,Completed,5.0,0
 TXN-10235,2025-09-20,Mumbai,West,CUST-1175,Loyalty,Electronics,SKU-EL-102,2,879.87,0.0,UPI,Pending,4.2,2
@@ -614,11 +614,11 @@ TXN-10824,2025-06-09,Bengaluru,South,CUST-1154,Regular,Beauty & Personal Care,SK
 TXN-10890,2025-08-14,Hyderabad,South,CUST-1072,Regular,Apparel,SKU-AP-202,10,87.5,0.0,Credit Card,Completed,4.2,2
 TXN-11003,2025-05-10,Mumbai,West,CUST-1265,Loyalty,Home & Kitchen,SKU-HK-402,2,77.62,0.0,Digital Wallet,Completed,4.4,3
 TXN-10186,2025-01-26,Pune,West,CUST-1094,New,Electronics,SKU-EL-102,1,930.33,0.15,Debit Card,Returned,4.1,2
-TXN-10042,2025-02-21,Pune,West,CUST-1321,Vip,Beauty & Personal Care,SKU-BP-503,4,19.75,0.1,Credit Card,Completed,4.0,2
+TXN-10042,2025-02-21,Pune,West,CUST-1321,VIP,Beauty & Personal Care,SKU-BP-503,4,19.75,0.1,Credit Card,Completed,4.0,2
 TXN-10109,2025-05-12,Hyderabad,South,CUST-1283,Regular,Home & Kitchen,SKU-HK-403,2,217.97,0.0,UPI,Completed,4.4,2
 TXN-10906,2025-11-17,Bengaluru,South,CUST-1045,Loyalty,Beauty & Personal Care,SKU-BP-501,2,27.07,0.0,UPI,Completed,3.7,1
 TXN-10569,2025-09-22,Bengaluru,South,CUST-1185,Loyalty,Home & Kitchen,SKU-HK-401,1,152.03,0.0,Unknown,Completed,3.8,3
-TXN-11046,2025-07-30,Delhi,North,CUST-1039,Vip,Electronics,SKU-EL-101,5,428.59,0.1,Digital Wallet,Completed,4.6,2
+TXN-11046,2025-07-30,Delhi,North,CUST-1039,VIP,Electronics,SKU-EL-101,5,428.59,0.1,Digital Wallet,Completed,4.6,2
 TXN-11188,2025-06-23,Mumbai,West,CUST-1243,Loyalty,Apparel,SKU-AP-201,3,52.36,0.0,Credit Card,Completed,4.5,2
 TXN-10484,2025-09-28,Mumbai,West,CUST-1079,Regular,Apparel,SKU-AP-202,3,91.92,0.0,UPI,Completed,4.6,1
 TXN-10469,2025-04-06,Pune,West,CUST-1286,New,Home & Kitchen,SKU-HK-402,2,73.87,0.15,UPI,Completed,4.9,2
@@ -629,7 +629,7 @@ TXN-10972,2025-03-15,Bengaluru,South,CUST-1213,New,Home & Kitchen,SKU-HK-403,2,2
 TXN-11044,2025-06-06,Hyderabad,South,CUST-1323,Regular,Electronics,SKU-EL-103,3,128.99,0.0,Cash,Completed,3.8,2
 TXN-10367,2025-12-02,Pune,West,CUST-1290,Regular,Apparel,SKU-AP-203,10,33.53,0.1,UPI,Completed,4.6,0
 TXN-10998,2025-12-04,Bengaluru,South,CUST-1077,Regular,Electronics,SKU-EL-102,1,870.63,0.1,Debit Card,Returned,3.3,4
-TXN-11086,2025-12-05,Pune,West,CUST-1270,Vip,Electronics,SKU-EL-103,1,132.73,0.05,Credit Card,Completed,4.5,2
+TXN-11086,2025-12-05,Pune,West,CUST-1270,VIP,Electronics,SKU-EL-103,1,132.73,0.05,Credit Card,Completed,4.5,2
 TXN-10384,2025-06-03,Hyderabad,South,CUST-1252,Loyalty,Beauty & Personal Care,SKU-BP-501,1,27.05,0.15,UPI,Completed,4.1,2
 TXN-10455,2025-11-29,Bengaluru,South,CUST-1029,Loyalty,Home & Kitchen,SKU-HK-401,2,141.3,0.2,UPI,Completed,4.2,1
 TXN-10265,2025-07-11,Mumbai,West,CUST-1266,Loyalty,Beauty & Personal Care,SKU-BP-501,4,27.86,0.1,Credit Card,Cancelled,5.0,0
@@ -642,10 +642,10 @@ TXN-10019,2025-08-17,Bengaluru,South,CUST-1182,New,Apparel,SKU-AP-203,6,33.45,0.
 TXN-11084,2025-12-13,Mumbai,West,CUST-1012,Regular,Apparel,SKU-AP-201,3,52.26,0.2,Debit Card,Completed,3.8,1
 TXN-10746,2025-04-03,Pune,West,CUST-1190,Regular,Electronics,SKU-EL-103,1,131.81,0.0,Cash,Completed,3.1,5
 TXN-10596,2025-07-08,Bengaluru,South,CUST-1105,Regular,Apparel,SKU-AP-201,1,55.17,0.05,UPI,Completed,4.0,1
-TXN-10062,2025-03-08,Pune,West,CUST-1264,Vip,Apparel,SKU-AP-204,1,119.07,0.0,Cash,Completed,3.5,3
-TXN-10273,2025-05-08,Delhi,North,CUST-1233,Vip,Electronics,SKU-EL-103,4,134.87,0.2,Credit Card,Completed,4.6,0
+TXN-10062,2025-03-08,Pune,West,CUST-1264,VIP,Apparel,SKU-AP-204,1,119.07,0.0,Cash,Completed,3.5,3
+TXN-10273,2025-05-08,Delhi,North,CUST-1233,VIP,Electronics,SKU-EL-103,4,134.87,0.2,Credit Card,Completed,4.6,0
 TXN-11159,2025-12-27,Mumbai,West,CUST-1203,Loyalty,Apparel,SKU-AP-204,2,122.9,0.1,Cash,Completed,4.2,0
-TXN-10279,2025-01-23,Bengaluru,South,CUST-1225,Vip,Beauty & Personal Care,SKU-BP-502,2,65.2,0.0,UPI,Completed,4.4,2
+TXN-10279,2025-01-23,Bengaluru,South,CUST-1225,VIP,Beauty & Personal Care,SKU-BP-502,2,65.2,0.0,UPI,Completed,4.4,2
 TXN-11187,2025-11-09,Mumbai,West,CUST-1263,Regular,Electronics,SKU-EL-101,2,450.87,0.0,Digital Wallet,Completed,4.6,2
 TXN-10695,2025-05-07,Delhi,North,CUST-1079,Regular,Beauty & Personal Care,SKU-BP-501,2,27.82,0.2,Credit Card,Completed,2.6,5
 TXN-10369,2025-01-01,Pune,West,CUST-1111,Loyalty,Apparel,SKU-AP-204,1,114.19,0.0,UPI,Completed,4.9,2
@@ -658,10 +658,10 @@ TXN-10548,2025-01-05,Delhi,North,CUST-1039,Loyalty,Home & Kitchen,SKU-HK-402,2,7
 TXN-10939,2025-05-30,Delhi,North,CUST-1333,Loyalty,Apparel,SKU-AP-202,4,89.03,0.05,UPI,Completed,4.1,3
 TXN-10689,2025-05-27,Delhi,North,CUST-1185,Regular,Apparel,SKU-AP-204,1,117.9,0.05,Credit Card,Completed,4.8,1
 TXN-10968,2025-11-10,Mumbai,West,CUST-1009,New,Electronics,SKU-EL-103,5,127.25,0.0,Credit Card,Completed,4.3,2
-TXN-10457,2025-04-07,Mumbai,West,CUST-1232,Vip,Electronics,SKU-EL-102,3,896.64,0.0,UPI,Completed,4.0,3
+TXN-10457,2025-04-07,Mumbai,West,CUST-1232,VIP,Electronics,SKU-EL-102,3,896.64,0.0,UPI,Completed,4.0,3
 TXN-10394,2025-05-17,Bengaluru,South,CUST-1161,New,Groceries,SKU-GR-303,2,12.41,0.0,Cash,Cancelled,4.2,1
 TXN-10676,2025-01-09,Mumbai,West,GUEST,Loyalty,Beauty & Personal Care,SKU-BP-502,4,63.55,0.0,UPI,Completed,4.5,2
-TXN-11093,2025-06-08,Bengaluru,South,CUST-1158,Vip,Groceries,SKU-GR-302,2,43.94,0.1,UPI,Cancelled,4.8,1
+TXN-11093,2025-06-08,Bengaluru,South,CUST-1158,VIP,Groceries,SKU-GR-302,2,43.94,0.1,UPI,Cancelled,4.8,1
 TXN-10420,2025-07-26,Delhi,North,CUST-1311,Regular,Beauty & Personal Care,SKU-BP-501,2,27.23,0.1,Debit Card,Completed,3.7,1
 TXN-10376,2025-10-07,Pune,West,CUST-1009,Regular,Apparel,SKU-AP-202,2,88.74,0.0,Digital Wallet,Completed,4.0,0
 TXN-10413,2025-11-26,Pune,West,CUST-1233,New,Groceries,SKU-GR-303,1,12.07,0.05,Cash,Completed,4.6,3
@@ -670,18 +670,18 @@ TXN-11199,2025-08-21,Bengaluru,South,CUST-1265,New,Apparel,SKU-AP-204,1,122.39,0
 TXN-10920,2025-03-15,Delhi,North,CUST-1073,Loyalty,Groceries,SKU-GR-301,5,18.91,0.1,Cash,Completed,5.0,0
 TXN-10501,2025-02-06,Bengaluru,South,CUST-1179,New,Electronics,SKU-EL-101,2,456.14,0.0,Credit Card,Completed,4.3,2
 TXN-10853,2025-04-22,Mumbai,West,CUST-1133,Loyalty,Beauty & Personal Care,SKU-BP-503,4,20.06,0.15,UPI,Cancelled,4.5,3
-TXN-10617,2025-01-09,Hyderabad,South,CUST-1198,Loyalty,Beauty & Personal Care,SKU-BP-503,2,19.564999999999998,0.0,Debit Card,Completed,4.3,2
-TXN-10115,2025-01-29,Hyderabad,South,CUST-1187,Vip,Electronics,SKU-EL-102,1,872.43,0.0,Credit Card,Completed,5.0,2
+TXN-10617,2025-01-09,Hyderabad,South,CUST-1198,Loyalty,Beauty & Personal Care,SKU-BP-503,2,19.57,0.0,Debit Card,Completed,4.3,2
+TXN-10115,2025-01-29,Hyderabad,South,CUST-1187,VIP,Electronics,SKU-EL-102,1,872.43,0.0,Credit Card,Completed,5.0,2
 TXN-10602,2025-08-12,Bengaluru,South,CUST-1149,Loyalty,Home & Kitchen,SKU-HK-402,1,77.22,0.2,Debit Card,Completed,4.3,2
-TXN-10605,2025-02-17,Delhi,North,CUST-1264,Vip,Beauty & Personal Care,SKU-BP-502,10,66.16,0.2,Cash,Completed,2.9,7
+TXN-10605,2025-02-17,Delhi,North,CUST-1264,VIP,Beauty & Personal Care,SKU-BP-502,10,66.16,0.2,Cash,Completed,2.9,7
 TXN-10090,2025-11-10,Delhi,North,CUST-1162,Regular,Groceries,SKU-GR-301,2,17.76,0.0,UPI,Completed,3.7,2
 TXN-10969,2025-04-17,Mumbai,West,CUST-1008,Regular,Apparel,SKU-AP-203,1,33.84,0.2,Digital Wallet,Completed,4.3,3
 TXN-11182,2025-12-14,Bengaluru,South,CUST-1177,Loyalty,Groceries,SKU-GR-301,3,18.12,0.0,Debit Card,Completed,4.3,4
 TXN-10499,2025-09-29,Bengaluru,South,CUST-1140,Loyalty,Beauty & Personal Care,SKU-BP-503,1,19.98,0.1,Credit Card,Completed,4.9,0
-TXN-10935,2025-02-28,Delhi,North,CUST-1234,Vip,Electronics,SKU-EL-101,1,436.57,0.0,UPI,Returned,4.5,0
+TXN-10935,2025-02-28,Delhi,North,CUST-1234,VIP,Electronics,SKU-EL-101,1,436.57,0.0,UPI,Returned,4.5,0
 TXN-10942,2025-09-02,Pune,West,CUST-1049,Loyalty,Electronics,SKU-EL-101,1,470.43,0.15,Cash,Completed,4.7,3
 TXN-10940,2025-03-25,Mumbai,West,CUST-1321,New,Groceries,SKU-GR-302,1,43.63,0.2,UPI,Completed,3.7,2
-TXN-10012,2025-09-28,Mumbai,West,CUST-1050,Vip,Home & Kitchen,SKU-HK-401,3,151.9,0.0,UPI,Completed,4.3,3
+TXN-10012,2025-09-28,Mumbai,West,CUST-1050,VIP,Home & Kitchen,SKU-HK-401,3,151.9,0.0,UPI,Completed,4.3,3
 TXN-10397,2025-12-11,Bengaluru,South,CUST-1050,New,Home & Kitchen,SKU-HK-401,2,146.1,0.15,UPI,Pending,3.7,2
 TXN-10880,2025-04-14,Mumbai,West,CUST-1315,Regular,Electronics,SKU-EL-103,3,132.66,0.0,UPI,Pending,3.9,0
 TXN-10556,2025-08-05,Mumbai,West,CUST-1014,New,Apparel,SKU-AP-202,4,89.34,0.25,Credit Card,Completed,5.0,0
@@ -691,19 +691,19 @@ TXN-10417,2025-10-17,Mumbai,West,CUST-1346,Loyalty,Electronics,SKU-EL-103,5,128.
 TXN-10577,2025-02-02,Bengaluru,South,GUEST,Loyalty,Apparel,SKU-AP-202,1,85.81,0.0,Cash,Completed,3.4,3
 TXN-10268,2025-01-10,Pune,West,CUST-1179,Regular,Home & Kitchen,SKU-HK-403,3,218.56,0.1,Credit Card,Completed,3.6,1
 TXN-10860,2025-03-29,Bengaluru,South,CUST-1234,Loyalty,Apparel,SKU-AP-203,1,35.35,0.0,Digital Wallet,Completed,3.2,5
-TXN-10427,2025-09-23,Pune,West,CUST-1109,Vip,Apparel,SKU-AP-201,1,55.54,0.0,Cash,Completed,4.2,1
+TXN-10427,2025-09-23,Pune,West,CUST-1109,VIP,Apparel,SKU-AP-201,1,55.54,0.0,Cash,Completed,4.2,1
 TXN-10691,2025-06-22,Bengaluru,South,CUST-1239,Loyalty,Groceries,SKU-GR-302,6,40.07,0.15,UPI,Completed,4.2,2
-TXN-10545,2025-11-02,Mumbai,West,CUST-1180,Vip,Beauty & Personal Care,SKU-BP-501,3,27.27,0.05,UPI,Completed,3.8,4
-TXN-11156,2025-03-09,Delhi,North,CUST-1293,Vip,Beauty & Personal Care,SKU-BP-502,6,62.34,0.05,Debit Card,Completed,3.1,3
+TXN-10545,2025-11-02,Mumbai,West,CUST-1180,VIP,Beauty & Personal Care,SKU-BP-501,3,27.27,0.05,UPI,Completed,3.8,4
+TXN-11156,2025-03-09,Delhi,North,CUST-1293,VIP,Beauty & Personal Care,SKU-BP-502,6,62.34,0.05,Debit Card,Completed,3.1,3
 TXN-10675,2025-05-18,Pune,West,GUEST,Regular,Beauty & Personal Care,SKU-BP-503,1,18.88,0.15,Debit Card,Completed,4.6,4
 TXN-10690,2025-12-18,Mumbai,West,CUST-1032,Loyalty,Electronics,SKU-EL-104,1,250.1,0.05,Debit Card,Completed,4.1,1
 TXN-11088,2025-03-27,Mumbai,West,CUST-1173,Regular,Groceries,SKU-GR-303,2,12.45,0.0,Debit Card,Completed,3.2,4
 TXN-10160,2025-11-01,Pune,West,CUST-1026,Regular,Apparel,SKU-AP-204,1,114.73,0.0,Cash,Pending,3.5,3
 TXN-10943,2025-07-21,Delhi,North,GUEST,Regular,Beauty & Personal Care,SKU-BP-502,3,65.71,0.0,Debit Card,Completed,3.3,6
 TXN-10903,2025-03-28,Pune,West,CUST-1226,Loyalty,Apparel,SKU-AP-203,3,34.78,0.1,UPI,Completed,4.2,1
-TXN-10336,2025-09-29,Delhi,North,CUST-1068,Vip,Electronics,SKU-EL-103,1,133.35,0.1,Debit Card,Completed,4.7,0
+TXN-10336,2025-09-29,Delhi,North,CUST-1068,VIP,Electronics,SKU-EL-103,1,133.35,0.1,Debit Card,Completed,4.7,0
 TXN-10016,2025-07-02,Delhi,North,CUST-1339,Loyalty,Apparel,SKU-AP-204,5,117.83,0.25,Debit Card,Completed,4.2,4
-TXN-10962,2025-02-22,Bengaluru,South,CUST-1123,Vip,Home & Kitchen,SKU-HK-402,1,75.04499999999999,0.0,Cash,Cancelled,5.0,0
+TXN-10962,2025-02-22,Bengaluru,South,CUST-1123,VIP,Home & Kitchen,SKU-HK-402,1,74.9,0.0,Cash,Cancelled,5.0,0
 TXN-10325,2025-10-18,Delhi,North,CUST-1328,Loyalty,Groceries,SKU-GR-301,2,17.74,0.0,Credit Card,Completed,4.6,0
 TXN-10769,2025-12-24,Bengaluru,South,CUST-1025,Regular,Home & Kitchen,SKU-HK-403,4,204.99,0.2,UPI,Completed,4.2,4
 TXN-10608,2025-03-23,Mumbai,West,CUST-1124,Regular,Apparel,SKU-AP-203,1,35.48,0.05,Credit Card,Completed,4.2,3
@@ -716,9 +716,9 @@ TXN-10100,2025-06-24,Delhi,North,CUST-1342,Regular,Groceries,SKU-GR-302,3,41.41,
 TXN-10758,2025-04-28,Delhi,North,CUST-1161,New,Electronics,SKU-EL-102,8,855.45,0.05,Debit Card,Completed,4.4,2
 TXN-10522,2025-02-10,Pune,West,CUST-1284,Regular,Electronics,SKU-EL-101,4,456.44,0.0,Credit Card,Cancelled,3.6,2
 TXN-10762,2025-07-02,Hyderabad,South,CUST-1101,Regular,Groceries,SKU-GR-303,2,12.24,0.25,Digital Wallet,Completed,4.3,0
-TXN-10023,2025-05-06,Mumbai,West,CUST-1328,Vip,Apparel,SKU-AP-204,5,122.01,0.0,UPI,Completed,4.3,2
+TXN-10023,2025-05-06,Mumbai,West,CUST-1328,VIP,Apparel,SKU-AP-204,5,122.01,0.0,UPI,Completed,4.3,2
 TXN-10734,2025-06-08,Mumbai,West,CUST-1074,Loyalty,Beauty & Personal Care,SKU-BP-503,2,19.14,0.0,UPI,Completed,4.2,6
-TXN-11025,2025-08-31,Mumbai,West,CUST-1202,Vip,Groceries,SKU-GR-303,3,12.07,0.1,Debit Card,Completed,4.1,2
+TXN-11025,2025-08-31,Mumbai,West,CUST-1202,VIP,Groceries,SKU-GR-303,3,12.07,0.1,Debit Card,Completed,4.1,2
 TXN-11145,2025-02-03,Mumbai,West,CUST-1065,Regular,Electronics,SKU-EL-102,1,917.47,0.0,Credit Card,Completed,3.6,3
 TXN-10612,2025-09-01,Bengaluru,South,CUST-1275,New,Electronics,SKU-EL-101,6,460.91,0.1,Credit Card,Completed,4.8,3
 TXN-11051,2025-10-15,Pune,West,CUST-1026,Regular,Home & Kitchen,SKU-HK-403,2,211.79,0.1,Credit Card,Cancelled,3.7,5
@@ -728,22 +728,22 @@ TXN-11200,2025-01-19,Bengaluru,South,CUST-1308,Regular,Home & Kitchen,SKU-HK-402
 TXN-10204,2025-05-08,Pune,West,CUST-1339,New,Home & Kitchen,SKU-HK-401,10,147.63,0.1,Debit Card,Completed,4.6,0
 TXN-10966,2025-02-07,Hyderabad,South,CUST-1199,Regular,Home & Kitchen,SKU-HK-403,6,220.35,0.05,Digital Wallet,Returned,4.1,3
 TXN-10984,2025-05-27,Mumbai,West,CUST-1178,Regular,Beauty & Personal Care,SKU-BP-503,2,20.16,0.1,Digital Wallet,Returned,3.5,6
-TXN-10094,2025-05-20,Delhi,North,CUST-1235,Vip,Groceries,SKU-GR-303,1,11.99,0.05,Credit Card,Cancelled,3.8,5
-TXN-10850,2025-09-18,Pune,West,GUEST,Vip,Apparel,SKU-AP-202,3,88.09,0.05,Debit Card,Completed,3.1,4
-TXN-10069,2025-01-28,Pune,West,CUST-1345,Vip,Electronics,SKU-EL-104,1,250.81,0.0,UPI,Cancelled,4.6,2
+TXN-10094,2025-05-20,Delhi,North,CUST-1235,VIP,Groceries,SKU-GR-303,1,11.99,0.05,Credit Card,Cancelled,3.8,5
+TXN-10850,2025-09-18,Pune,West,GUEST,VIP,Apparel,SKU-AP-202,3,88.09,0.05,Debit Card,Completed,3.1,4
+TXN-10069,2025-01-28,Pune,West,CUST-1345,VIP,Electronics,SKU-EL-104,1,250.86,0.0,UPI,Cancelled,4.6,2
 TXN-10989,2025-11-27,Mumbai,West,CUST-1269,Regular,Groceries,SKU-GR-301,10,18.15,0.2,Credit Card,Returned,4.1,3
-TXN-10285,2025-03-12,Bengaluru,South,GUEST,Regular,Groceries,SKU-GR-301,2,18.475,0.0,Debit Card,Completed,4.3,0
+TXN-10285,2025-03-12,Bengaluru,South,GUEST,Regular,Groceries,SKU-GR-301,2,18.48,0.0,Debit Card,Completed,4.3,0
 TXN-10697,2025-03-03,Delhi,North,CUST-1282,Loyalty,Beauty & Personal Care,SKU-BP-502,2,66.01,0.15,UPI,Completed,4.3,0
 TXN-10086,2025-08-20,Pune,West,CUST-1036,Loyalty,Electronics,SKU-EL-103,1,135.77,0.05,Unknown,Completed,3.9,2
 TXN-10435,2025-07-02,Delhi,North,CUST-1236,Regular,Electronics,SKU-EL-103,1,128.62,0.0,Credit Card,Completed,4.7,1
 TXN-10847,2025-03-28,Mumbai,West,CUST-1279,Regular,Electronics,SKU-EL-102,10,905.61,0.3,Debit Card,Cancelled,3.9,3
 TXN-10154,2025-11-02,Bengaluru,South,CUST-1313,New,Electronics,SKU-EL-103,3,131.09,0.2,Debit Card,Completed,4.7,1
 TXN-10076,2025-05-02,Pune,West,CUST-1122,Regular,Apparel,SKU-AP-202,4,85.94,0.0,Credit Card,Completed,4.3,0
-TXN-11075,2025-10-05,Delhi,North,CUST-1181,Vip,Apparel,SKU-AP-201,3,52.77,0.2,UPI,Completed,4.4,1
+TXN-11075,2025-10-05,Delhi,North,CUST-1181,VIP,Apparel,SKU-AP-201,3,52.77,0.2,UPI,Completed,4.4,1
 TXN-10790,2025-07-22,Delhi,North,CUST-1029,New,Electronics,SKU-EL-101,1,468.26,0.15,UPI,Completed,4.2,3
 TXN-10581,2025-11-10,Hyderabad,South,CUST-1166,Regular,Apparel,SKU-AP-204,8,114.13,0.3,Credit Card,Completed,5.0,0
 TXN-10447,2025-12-13,Mumbai,West,CUST-1100,Loyalty,Home & Kitchen,SKU-HK-401,4,146.96,0.05,Unknown,Completed,3.8,0
-TXN-10704,2025-07-01,Delhi,North,CUST-1227,Vip,Electronics,SKU-EL-104,8,257.09,0.25,UPI,Completed,3.9,6
+TXN-10704,2025-07-01,Delhi,North,CUST-1227,VIP,Electronics,SKU-EL-104,8,257.09,0.25,UPI,Completed,3.9,6
 TXN-10189,2025-11-01,Delhi,North,CUST-1173,Loyalty,Home & Kitchen,SKU-HK-402,3,76.79,0.0,UPI,Returned,3.5,4
 TXN-10272,2025-10-23,Delhi,North,CUST-1282,Regular,Electronics,SKU-EL-102,8,931.23,0.1,Credit Card,Completed,4.6,0
 TXN-10237,2025-07-18,Hyderabad,South,CUST-1206,Regular,Beauty & Personal Care,SKU-BP-502,1,61.85,0.0,Credit Card,Cancelled,4.6,1
@@ -758,20 +758,20 @@ TXN-10513,2025-02-21,Bengaluru,South,CUST-1155,Loyalty,Electronics,SKU-EL-102,10
 TXN-10634,2025-04-27,Delhi,North,CUST-1027,Regular,Beauty & Personal Care,SKU-BP-502,1,66.91,0.3,UPI,Completed,3.8,2
 TXN-10835,2025-02-10,Hyderabad,South,CUST-1125,Loyalty,Groceries,SKU-GR-303,1,12.25,0.0,Credit Card,Completed,4.5,0
 TXN-11048,2025-04-10,Pune,West,CUST-1331,Regular,Beauty & Personal Care,SKU-BP-501,1,27.74,0.05,Digital Wallet,Completed,3.0,7
-TXN-10127,2025-06-22,Bengaluru,South,CUST-1115,Regular,Electronics,SKU-EL-101,4,452.995,0.0,UPI,Returned,3.9,4
+TXN-10127,2025-06-22,Bengaluru,South,CUST-1115,Regular,Electronics,SKU-EL-101,4,453.24,0.0,UPI,Returned,3.9,4
 TXN-10791,2025-04-10,Delhi,North,CUST-1043,Regular,Beauty & Personal Care,SKU-BP-502,1,62.02,0.0,UPI,Pending,3.8,4
-TXN-10830,2025-09-08,Hyderabad,South,CUST-1318,Vip,Groceries,SKU-GR-303,3,11.42,0.0,UPI,Completed,2.9,7
+TXN-10830,2025-09-08,Hyderabad,South,CUST-1318,VIP,Groceries,SKU-GR-303,3,11.42,0.0,UPI,Completed,2.9,7
 TXN-10117,2025-06-13,Mumbai,West,CUST-1342,Regular,Electronics,SKU-EL-104,5,256.65,0.15,Credit Card,Completed,4.3,0
-TXN-10474,2025-09-26,Hyderabad,South,CUST-1287,Vip,Home & Kitchen,SKU-HK-402,2,74.82,0.05,Credit Card,Returned,4.4,0
+TXN-10474,2025-09-26,Hyderabad,South,CUST-1287,VIP,Home & Kitchen,SKU-HK-402,2,74.82,0.05,Credit Card,Returned,4.4,0
 TXN-10741,2025-01-01,Hyderabad,South,CUST-1124,Regular,Groceries,SKU-GR-302,1,42.92,0.1,UPI,Completed,4.2,7
-TXN-11043,2025-03-17,Delhi,North,CUST-1114,New,Apparel,SKU-AP-203,4,34.91,0.0,Digital Wallet,Completed,4.2,4
+TXN-11043,2025-03-17,Delhi,North,CUST-1114,New,Apparel,SKU-AP-203,4,34.89,0.0,Digital Wallet,Completed,4.2,4
 TXN-10058,2025-10-29,Hyderabad,South,GUEST,Regular,Apparel,SKU-AP-204,1,118.22,0.05,UPI,Completed,3.8,3
 TXN-10604,2025-05-28,Hyderabad,South,CUST-1168,Regular,Groceries,SKU-GR-303,10,12.38,0.2,Credit Card,Cancelled,4.2,1
-TXN-10787,2025-08-22,Bengaluru,South,CUST-1154,New,Electronics,SKU-EL-103,6,130.24,0.0,Debit Card,Completed,5.0,0
-TXN-10831,2025-03-11,Bengaluru,South,CUST-1226,Vip,Home & Kitchen,SKU-HK-403,1,200.82,0.1,Credit Card,Returned,3.5,5
-TXN-10120,2025-10-03,Hyderabad,South,CUST-1212,Vip,Electronics,SKU-EL-101,4,455.95,0.0,UPI,Returned,4.1,4
+TXN-10787,2025-08-22,Bengaluru,South,CUST-1154,New,Electronics,SKU-EL-103,6,131.05,0.0,Debit Card,Completed,5.0,0
+TXN-10831,2025-03-11,Bengaluru,South,CUST-1226,VIP,Home & Kitchen,SKU-HK-403,1,200.82,0.1,Credit Card,Returned,3.5,5
+TXN-10120,2025-10-03,Hyderabad,South,CUST-1212,VIP,Electronics,SKU-EL-101,4,455.95,0.0,UPI,Returned,4.1,4
 TXN-10657,2025-06-17,Bengaluru,South,CUST-1246,Regular,Apparel,SKU-AP-203,1,34.57,0.0,UPI,Cancelled,3.9,0
-TXN-10963,2025-02-01,Bengaluru,South,CUST-1256,Vip,Electronics,SKU-EL-103,2,128.0,0.0,Credit Card,Completed,4.1,2
+TXN-10963,2025-02-01,Bengaluru,South,CUST-1256,VIP,Electronics,SKU-EL-103,2,128.0,0.0,Credit Card,Completed,4.1,2
 TXN-10983,2025-03-12,Pune,West,CUST-1084,Loyalty,Beauty & Personal Care,SKU-BP-502,1,61.23,0.0,UPI,Completed,4.8,2
 TXN-10106,2025-01-19,Mumbai,West,CUST-1048,Loyalty,Home & Kitchen,SKU-HK-403,8,217.44,0.0,Credit Card,Completed,4.0,4
 TXN-10636,2025-01-17,Bengaluru,South,CUST-1076,Loyalty,Apparel,SKU-AP-204,3,118.36,0.0,Cash,Completed,4.4,2
@@ -786,20 +786,20 @@ TXN-10774,2025-10-09,Pune,West,GUEST,Regular,Beauty & Personal Care,SKU-BP-502,3
 TXN-10196,2025-10-01,Hyderabad,South,CUST-1132,Regular,Home & Kitchen,SKU-HK-401,6,142.48,0.05,Credit Card,Completed,4.0,0
 TXN-10103,2025-06-02,Bengaluru,South,GUEST,Loyalty,Apparel,SKU-AP-203,1,35.99,0.05,UPI,Completed,4.2,2
 TXN-10005,2025-08-19,Delhi,North,CUST-1048,New,Apparel,SKU-AP-203,4,36.37,0.15,UPI,Completed,4.1,0
-TXN-10620,2025-07-11,Pune,West,CUST-1174,Vip,Home & Kitchen,SKU-HK-401,8,152.06,0.0,Credit Card,Completed,4.7,1
+TXN-10620,2025-07-11,Pune,West,CUST-1174,VIP,Home & Kitchen,SKU-HK-401,8,152.06,0.0,Credit Card,Completed,4.7,1
 TXN-10572,2025-03-28,Bengaluru,South,CUST-1246,Loyalty,Beauty & Personal Care,SKU-BP-503,1,19.57,0.0,Credit Card,Completed,3.8,6
 TXN-10053,2025-11-22,Pune,West,GUEST,Regular,Apparel,SKU-AP-203,1,34.8,0.05,UPI,Cancelled,4.7,1
 TXN-11126,2025-08-22,Hyderabad,South,CUST-1327,Loyalty,Groceries,SKU-GR-302,3,42.04,0.2,Debit Card,Completed,4.1,2
 TXN-10444,2025-06-25,Bengaluru,South,CUST-1171,Loyalty,Electronics,SKU-EL-103,1,125.32,0.05,Cash,Completed,4.5,0
 TXN-10783,2025-08-28,Pune,West,CUST-1130,Loyalty,Home & Kitchen,SKU-HK-401,1,147.54,0.0,UPI,Cancelled,3.9,4
-TXN-10838,2025-12-06,Delhi,North,CUST-1059,Vip,Apparel,SKU-AP-203,3,36.21,0.15,Debit Card,Returned,3.7,7
-TXN-10692,2025-01-09,Hyderabad,South,CUST-1082,Vip,Home & Kitchen,SKU-HK-402,8,74.68,0.1,Credit Card,Returned,4.2,2
+TXN-10838,2025-12-06,Delhi,North,CUST-1059,VIP,Apparel,SKU-AP-203,3,36.21,0.15,Debit Card,Returned,3.7,7
+TXN-10692,2025-01-09,Hyderabad,South,CUST-1082,VIP,Home & Kitchen,SKU-HK-402,8,74.68,0.1,Credit Card,Returned,4.2,2
 TXN-10305,2025-04-11,Delhi,North,CUST-1174,Loyalty,Home & Kitchen,SKU-HK-402,2,75.95,0.0,UPI,Completed,3.9,2
-TXN-10342,2025-12-19,Pune,West,CUST-1073,Vip,Apparel,SKU-AP-204,3,114.85,0.15,Digital Wallet,Cancelled,4.6,4
+TXN-10342,2025-12-19,Pune,West,CUST-1073,VIP,Apparel,SKU-AP-204,3,114.85,0.15,Digital Wallet,Cancelled,4.6,4
 TXN-10925,2025-05-04,Bengaluru,South,CUST-1048,Loyalty,Beauty & Personal Care,SKU-BP-501,1,27.19,0.05,UPI,Returned,4.9,1
 TXN-10314,2025-11-23,Pune,West,CUST-1192,Regular,Home & Kitchen,SKU-HK-403,2,217.21,0.0,Debit Card,Returned,4.5,2
 TXN-10150,2025-04-03,Pune,West,CUST-1338,Regular,Groceries,SKU-GR-302,1,40.25,0.0,Credit Card,Completed,4.4,2
-TXN-10125,2025-03-03,Pune,West,CUST-1114,Regular,Apparel,SKU-AP-203,2,34.91,0.0,Credit Card,Completed,5.0,1
+TXN-10125,2025-03-03,Pune,West,CUST-1114,Regular,Apparel,SKU-AP-203,2,34.89,0.0,Credit Card,Completed,5.0,1
 TXN-10575,2025-08-16,Hyderabad,South,CUST-1038,Regular,Beauty & Personal Care,SKU-BP-501,3,27.58,0.1,UPI,Completed,2.9,7
 TXN-10698,2025-08-13,Bengaluru,South,CUST-1127,New,Electronics,SKU-EL-103,2,127.71,0.0,Debit Card,Completed,4.0,1
 TXN-10665,2025-07-22,Bengaluru,South,CUST-1335,Regular,Beauty & Personal Care,SKU-BP-502,3,64.04,0.15,Credit Card,Returned,4.2,1
@@ -807,15 +807,15 @@ TXN-10051,2025-08-31,Hyderabad,South,CUST-1136,Loyalty,Beauty & Personal Care,SK
 TXN-10918,2025-04-08,Delhi,North,CUST-1068,Regular,Apparel,SKU-AP-201,4,56.58,0.0,Digital Wallet,Completed,4.2,2
 TXN-10727,2025-03-25,Hyderabad,South,CUST-1305,Loyalty,Electronics,SKU-EL-102,10,943.6,0.25,UPI,Completed,4.6,1
 TXN-10800,2025-11-09,Mumbai,West,CUST-1257,Loyalty,Home & Kitchen,SKU-HK-401,1,146.38,0.0,Debit Card,Completed,4.4,2
-TXN-10834,2025-01-15,Delhi,North,CUST-1150,Vip,Beauty & Personal Care,SKU-BP-502,1,63.29,0.0,Credit Card,Completed,4.2,2
+TXN-10834,2025-01-15,Delhi,North,CUST-1150,VIP,Beauty & Personal Care,SKU-BP-502,1,63.29,0.0,Credit Card,Completed,4.2,2
 TXN-10354,2025-04-01,Mumbai,West,CUST-1199,Loyalty,Home & Kitchen,SKU-HK-401,1,140.03,0.15,Credit Card,Completed,4.0,6
 TXN-11186,2025-03-28,Mumbai,West,CUST-1347,Regular,Apparel,SKU-AP-203,3,36.7,0.25,Credit Card,Completed,3.1,2
 TXN-10143,2025-12-24,Mumbai,West,GUEST,Regular,Home & Kitchen,SKU-HK-403,2,219.2,0.3,Cash,Completed,4.3,3
 TXN-10471,2025-06-15,Delhi,North,CUST-1042,Regular,Apparel,SKU-AP-201,2,52.55,0.1,UPI,Completed,4.6,0
-TXN-10654,2025-09-14,Mumbai,West,CUST-1203,Vip,Apparel,SKU-AP-201,1,53.05,0.0,UPI,Completed,4.5,2
-TXN-10400,2025-06-16,Bengaluru,South,CUST-1341,Vip,Home & Kitchen,SKU-HK-403,2,213.83,0.1,Debit Card,Completed,4.2,2
+TXN-10654,2025-09-14,Mumbai,West,CUST-1203,VIP,Apparel,SKU-AP-201,1,53.05,0.0,UPI,Completed,4.5,2
+TXN-10400,2025-06-16,Bengaluru,South,CUST-1341,VIP,Home & Kitchen,SKU-HK-403,2,213.83,0.1,Debit Card,Completed,4.2,2
 TXN-10977,2025-01-09,Bengaluru,South,CUST-1301,Regular,Electronics,SKU-EL-103,2,128.75,0.05,Debit Card,Completed,4.2,0
-TXN-10321,2025-01-25,Mumbai,West,CUST-1131,Vip,Electronics,SKU-EL-101,2,463.69,0.05,Digital Wallet,Completed,4.2,3
+TXN-10321,2025-01-25,Mumbai,West,CUST-1131,VIP,Electronics,SKU-EL-101,2,463.69,0.05,Digital Wallet,Completed,4.2,3
 TXN-10020,2025-02-15,Hyderabad,South,CUST-1344,New,Electronics,SKU-EL-103,4,135.78,0.15,Digital Wallet,Completed,4.0,0
 TXN-10685,2025-08-27,Bengaluru,South,CUST-1072,New,Beauty & Personal Care,SKU-BP-502,1,64.46,0.1,UPI,Completed,4.2,3
 TXN-10036,2025-04-25,Delhi,North,CUST-1129,Loyalty,Electronics,SKU-EL-101,3,451.33,0.0,Credit Card,Completed,4.5,1
@@ -825,23 +825,23 @@ TXN-11104,2025-11-16,Mumbai,West,CUST-1056,Loyalty,Electronics,SKU-EL-101,1,429.
 TXN-10408,2025-09-20,Bengaluru,South,CUST-1159,Loyalty,Groceries,SKU-GR-303,5,11.46,0.05,Digital Wallet,Completed,3.9,4
 TXN-10867,2025-03-13,Bengaluru,South,CUST-1237,Loyalty,Apparel,SKU-AP-204,1,114.82,0.0,Digital Wallet,Completed,5.0,2
 TXN-10538,2025-05-21,Mumbai,West,CUST-1198,Regular,Groceries,SKU-GR-303,2,11.59,0.0,Credit Card,Completed,5.0,0
-TXN-10759,2025-02-26,Delhi,North,GUEST,Vip,Apparel,SKU-AP-204,1,116.22,0.1,Cash,Completed,5.0,0
+TXN-10759,2025-02-26,Delhi,North,GUEST,VIP,Apparel,SKU-AP-204,1,116.22,0.1,Cash,Completed,5.0,0
 TXN-11102,2025-09-30,Bengaluru,South,CUST-1108,Regular,Apparel,SKU-AP-204,2,114.25,0.1,UPI,Completed,2.6,5
 TXN-10953,2025-07-05,Pune,West,CUST-1226,Regular,Apparel,SKU-AP-203,1,34.88,0.05,Debit Card,Completed,4.2,2
 TXN-10039,2025-03-22,Bengaluru,South,CUST-1081,New,Electronics,SKU-EL-101,6,453.06,0.0,UPI,Cancelled,3.2,4
-TXN-10176,2025-12-08,Hyderabad,South,CUST-1300,Vip,Electronics,SKU-EL-101,1,430.69,0.2,Debit Card,Completed,4.2,7
-TXN-10246,2025-05-04,Pune,West,CUST-1321,Vip,Groceries,SKU-GR-301,5,18.7,0.15,UPI,Completed,4.4,2
+TXN-10176,2025-12-08,Hyderabad,South,CUST-1300,VIP,Electronics,SKU-EL-101,1,430.69,0.2,Debit Card,Completed,4.2,7
+TXN-10246,2025-05-04,Pune,West,CUST-1321,VIP,Groceries,SKU-GR-301,5,18.7,0.15,UPI,Completed,4.4,2
 TXN-10811,2025-10-15,Mumbai,West,CUST-1139,Loyalty,Apparel,SKU-AP-201,6,54.64,0.15,Cash,Cancelled,3.3,5
 TXN-11118,2025-01-20,Mumbai,West,CUST-1311,Loyalty,Home & Kitchen,SKU-HK-403,1,204.69,0.0,UPI,Completed,4.2,4
 TXN-11179,2025-05-29,Hyderabad,South,CUST-1124,Regular,Home & Kitchen,SKU-HK-401,1,138.68,0.05,UPI,Cancelled,4.2,1
 TXN-10155,2025-12-06,Bengaluru,South,CUST-1323,New,Apparel,SKU-AP-203,1,35.69,0.15,Debit Card,Completed,3.9,3
-TXN-10639,2025-03-11,Hyderabad,South,CUST-1212,Vip,Apparel,SKU-AP-203,8,34.91,0.0,Digital Wallet,Completed,5.0,1
+TXN-10639,2025-03-11,Hyderabad,South,CUST-1212,VIP,Apparel,SKU-AP-203,8,34.89,0.0,Digital Wallet,Completed,5.0,1
 TXN-10663,2025-11-19,Pune,West,CUST-1242,New,Apparel,SKU-AP-201,6,54.91,0.1,Debit Card,Completed,4.9,2
 TXN-10854,2025-12-11,Delhi,North,CUST-1266,Regular,Apparel,SKU-AP-204,2,124.74,0.0,UPI,Completed,3.1,3
 TXN-10288,2025-08-05,Delhi,North,CUST-1197,Regular,Apparel,SKU-AP-203,2,36.08,0.0,UPI,Returned,3.8,2
 TXN-10626,2025-01-30,Mumbai,West,CUST-1084,Loyalty,Home & Kitchen,SKU-HK-402,4,74.99,0.25,UPI,Completed,2.8,5
 TXN-11160,2025-06-19,Mumbai,West,GUEST,Loyalty,Beauty & Personal Care,SKU-BP-502,1,62.99,0.15,UPI,Cancelled,4.2,6
-TXN-10686,2025-01-28,Mumbai,West,CUST-1128,Vip,Groceries,SKU-GR-301,3,18.85,0.0,Digital Wallet,Completed,3.6,4
+TXN-10686,2025-01-28,Mumbai,West,CUST-1128,VIP,Groceries,SKU-GR-301,3,18.85,0.0,Digital Wallet,Completed,3.6,4
 TXN-11049,2025-10-05,Mumbai,West,CUST-1066,Loyalty,Electronics,SKU-EL-103,2,131.1,0.15,Debit Card,Completed,4.1,2
 TXN-10931,2025-03-01,Bengaluru,South,CUST-1290,New,Groceries,SKU-GR-303,4,11.66,0.1,Digital Wallet,Completed,4.7,2
 TXN-10570,2025-03-07,Mumbai,West,CUST-1283,Regular,Apparel,SKU-AP-201,2,54.62,0.1,Debit Card,Completed,4.3,5
@@ -853,7 +853,7 @@ TXN-10256,2025-09-23,Pune,West,CUST-1073,Loyalty,Electronics,SKU-EL-103,1,129.04
 TXN-11006,2025-08-04,Mumbai,West,CUST-1045,Regular,Beauty & Personal Care,SKU-BP-501,5,27.56,0.0,Credit Card,Completed,4.9,0
 TXN-10928,2025-10-22,Pune,West,CUST-1220,Loyalty,Apparel,SKU-AP-203,5,35.33,0.0,UPI,Returned,2.6,4
 TXN-10191,2025-06-16,Pune,West,CUST-1241,Loyalty,Electronics,SKU-EL-102,3,883.23,0.0,UPI,Returned,4.1,4
-TXN-10116,2025-11-18,Mumbai,West,CUST-1184,Regular,Apparel,SKU-AP-204,5,119.07,0.25,Digital Wallet,Completed,4.4,0
+TXN-10116,2025-11-18,Mumbai,West,CUST-1184,Regular,Apparel,SKU-AP-204,5,119.18,0.25,Digital Wallet,Completed,4.4,0
 TXN-10949,2025-05-05,Mumbai,West,CUST-1053,Loyalty,Electronics,SKU-EL-104,3,259.66,0.0,Credit Card,Completed,4.6,0
 TXN-10607,2025-08-20,Pune,West,CUST-1047,New,Beauty & Personal Care,SKU-BP-503,2,20.37,0.0,Digital Wallet,Completed,4.5,1
 TXN-10181,2025-07-26,Mumbai,West,CUST-1200,Loyalty,Groceries,SKU-GR-303,8,12.43,0.0,Credit Card,Cancelled,4.3,0
@@ -871,8 +871,8 @@ TXN-10046,2025-04-30,Delhi,North,CUST-1058,Regular,Home & Kitchen,SKU-HK-401,1,1
 TXN-10477,2025-07-08,Mumbai,West,CUST-1331,Loyalty,Home & Kitchen,SKU-HK-403,1,203.01,0.0,Digital Wallet,Returned,5.0,0
 TXN-10158,2025-03-14,Pune,West,CUST-1055,Regular,Home & Kitchen,SKU-HK-403,1,211.07,0.0,UPI,Returned,5.0,2
 TXN-10512,2025-09-12,Mumbai,West,CUST-1217,Regular,Groceries,SKU-GR-302,1,43.62,0.0,Digital Wallet,Pending,3.2,4
-TXN-10049,2025-02-01,Delhi,North,CUST-1249,Vip,Electronics,SKU-EL-103,2,127.51,0.25,Credit Card,Returned,4.2,7
-TXN-10192,2025-08-22,Mumbai,West,CUST-1334,Vip,Electronics,SKU-EL-102,2,894.42,0.1,UPI,Completed,2.9,7
+TXN-10049,2025-02-01,Delhi,North,CUST-1249,VIP,Electronics,SKU-EL-103,2,127.51,0.25,Credit Card,Returned,4.2,7
+TXN-10192,2025-08-22,Mumbai,West,CUST-1334,VIP,Electronics,SKU-EL-102,2,894.42,0.1,UPI,Completed,2.9,7
 TXN-10547,2025-09-30,Bengaluru,South,CUST-1141,New,Electronics,SKU-EL-102,1,891.51,0.1,Credit Card,Completed,5.0,1
 TXN-10659,2025-03-07,Bengaluru,South,CUST-1056,Loyalty,Apparel,SKU-AP-204,2,115.66,0.0,UPI,Completed,3.2,5
 TXN-11001,2025-02-01,Mumbai,West,CUST-1139,New,Home & Kitchen,SKU-HK-401,1,146.89,0.25,Unknown,Completed,4.4,3
@@ -890,7 +890,7 @@ TXN-10027,2025-01-26,Delhi,North,CUST-1330,Loyalty,Beauty & Personal Care,SKU-BP
 TXN-11183,2025-11-08,Delhi,North,CUST-1047,Regular,Electronics,SKU-EL-101,6,428.66,0.15,Credit Card,Completed,5.0,0
 TXN-10438,2025-01-16,Hyderabad,South,CUST-1208,Regular,Electronics,SKU-EL-101,10,447.07,0.0,Credit Card,Returned,5.0,0
 TXN-10365,2025-11-02,Mumbai,West,CUST-1329,Loyalty,Electronics,SKU-EL-101,6,470.96,0.2,UPI,Completed,4.1,2
-TXN-10230,2025-08-20,Mumbai,West,CUST-1185,Vip,Apparel,SKU-AP-202,3,91.03,0.0,Credit Card,Completed,3.9,2
+TXN-10230,2025-08-20,Mumbai,West,CUST-1185,VIP,Apparel,SKU-AP-202,3,91.03,0.0,Credit Card,Completed,3.9,2
 TXN-10670,2025-10-31,Mumbai,West,CUST-1019,Regular,Beauty & Personal Care,SKU-BP-502,4,66.01,0.05,UPI,Returned,3.6,3
 TXN-10750,2025-06-17,Hyderabad,South,CUST-1008,New,Apparel,SKU-AP-203,5,33.62,0.1,Cash,Completed,4.9,0
 TXN-10375,2025-12-06,Pune,West,CUST-1122,New,Groceries,SKU-GR-303,1,12.29,0.0,UPI,Cancelled,5.0,2
@@ -898,7 +898,7 @@ TXN-10470,2025-03-21,Pune,West,CUST-1130,Regular,Apparel,SKU-AP-201,1,57.29,0.1,
 TXN-10883,2025-06-28,Pune,West,CUST-1157,Regular,Electronics,SKU-EL-104,2,241.92,0.1,Credit Card,Completed,5.0,0
 TXN-11135,2025-03-30,Delhi,North,CUST-1078,New,Electronics,SKU-EL-104,3,255.8,0.05,Debit Card,Completed,3.7,3
 TXN-10688,2025-03-09,Mumbai,West,CUST-1155,New,Electronics,SKU-EL-101,1,445.68,0.1,UPI,Completed,4.2,0
-TXN-10640,2025-05-23,Bengaluru,South,GUEST,Vip,Beauty & Personal Care,SKU-BP-503,1,19.35,0.3,Debit Card,Completed,4.2,3
+TXN-10640,2025-05-23,Bengaluru,South,GUEST,VIP,Beauty & Personal Care,SKU-BP-503,1,19.35,0.3,Debit Card,Completed,4.2,3
 TXN-11071,2025-08-28,Delhi,North,CUST-1274,Loyalty,Electronics,SKU-EL-102,1,920.67,0.1,UPI,Completed,4.7,0
 TXN-10195,2025-05-24,Hyderabad,South,CUST-1059,Loyalty,Apparel,SKU-AP-203,2,35.42,0.0,Credit Card,Completed,4.3,0
 TXN-11147,2025-03-28,Delhi,North,CUST-1104,Regular,Apparel,SKU-AP-201,2,52.91,0.2,Digital Wallet,Completed,4.2,1
@@ -915,11 +915,11 @@ TXN-11164,2025-09-17,Delhi,North,CUST-1051,Regular,Apparel,SKU-AP-201,4,55.76,0.
 TXN-10163,2025-01-30,Bengaluru,South,GUEST,New,Groceries,SKU-GR-303,1,12.17,0.0,Cash,Completed,3.0,4
 TXN-10822,2025-03-22,Pune,West,CUST-1253,Loyalty,Apparel,SKU-AP-201,6,54.6,0.05,Debit Card,Completed,3.1,6
 TXN-10706,2025-07-10,Hyderabad,South,CUST-1047,Regular,Beauty & Personal Care,SKU-BP-503,3,19.14,0.0,Debit Card,Completed,4.2,6
-TXN-11050,2025-09-27,Bengaluru,South,CUST-1063,Regular,Beauty & Personal Care,SKU-BP-501,5,27.79,0.1,Debit Card,Returned,4.1,0
+TXN-11050,2025-09-27,Bengaluru,South,CUST-1063,Regular,Beauty & Personal Care,SKU-BP-501,5,27.7,0.1,Debit Card,Returned,4.1,0
 TXN-10878,2025-08-08,Pune,West,CUST-1181,Loyalty,Beauty & Personal Care,SKU-BP-501,1,29.39,0.0,Cash,Completed,4.2,0
-TXN-10896,2025-12-31,Pune,West,CUST-1213,Loyalty,Beauty & Personal Care,SKU-BP-501,2,27.79,0.0,Debit Card,Completed,5.0,1
+TXN-10896,2025-12-31,Pune,West,CUST-1213,Loyalty,Beauty & Personal Care,SKU-BP-501,2,27.7,0.0,Debit Card,Completed,5.0,1
 TXN-10628,2025-05-05,Pune,West,CUST-1261,Loyalty,Beauty & Personal Care,SKU-BP-502,1,63.88,0.0,UPI,Completed,3.5,6
-TXN-10153,2025-05-04,Bengaluru,South,CUST-1076,Regular,Electronics,SKU-EL-102,1,895.675,0.2,Unknown,Completed,4.6,0
+TXN-10153,2025-05-04,Bengaluru,South,CUST-1076,Regular,Electronics,SKU-EL-102,1,895.35,0.2,Unknown,Completed,4.6,0
 TXN-11176,2025-04-13,Delhi,North,CUST-1026,Regular,Home & Kitchen,SKU-HK-401,1,138.86,0.05,UPI,Returned,4.1,1
 TXN-11047,2025-01-04,Bengaluru,South,CUST-1034,Loyalty,Apparel,SKU-AP-203,4,33.95,0.25,Credit Card,Completed,4.2,0
 TXN-10510,2025-02-11,Mumbai,West,CUST-1132,Regular,Apparel,SKU-AP-203,1,35.71,0.0,UPI,Completed,3.8,3
@@ -929,10 +929,10 @@ TXN-11037,2025-05-19,Bengaluru,South,CUST-1263,Regular,Electronics,SKU-EL-102,1,
 TXN-10104,2025-08-21,Delhi,North,CUST-1176,Loyalty,Apparel,SKU-AP-203,1,36.08,0.0,Credit Card,Completed,4.7,2
 TXN-10587,2025-06-18,Pune,West,CUST-1042,Loyalty,Electronics,SKU-EL-102,1,924.52,0.1,Credit Card,Completed,4.8,2
 TXN-11094,2025-07-08,Pune,West,CUST-1091,Regular,Electronics,SKU-EL-101,4,429.73,0.0,UPI,Returned,4.4,1
-TXN-10054,2025-04-30,Bengaluru,South,CUST-1205,Vip,Home & Kitchen,SKU-HK-401,1,151.29,0.0,UPI,Completed,2.6,5
+TXN-10054,2025-04-30,Bengaluru,South,CUST-1205,VIP,Home & Kitchen,SKU-HK-401,1,151.29,0.0,UPI,Completed,2.6,5
 TXN-10152,2025-10-27,Hyderabad,South,CUST-1345,Regular,Groceries,SKU-GR-302,2,41.63,0.0,Digital Wallet,Completed,4.4,2
 TXN-10404,2025-09-02,Hyderabad,South,CUST-1180,Regular,Home & Kitchen,SKU-HK-401,1,143.46,0.0,UPI,Returned,5.0,2
-TXN-10208,2025-12-15,Delhi,North,CUST-1091,Vip,Beauty & Personal Care,SKU-BP-503,1,20.47,0.0,Credit Card,Completed,4.8,0
+TXN-10208,2025-12-15,Delhi,North,CUST-1091,VIP,Beauty & Personal Care,SKU-BP-503,1,20.47,0.0,Credit Card,Completed,4.8,0
 TXN-11168,2025-10-27,Bengaluru,South,CUST-1227,Regular,Apparel,SKU-AP-203,1,33.88,0.25,Credit Card,Returned,4.7,4
 TXN-11015,2025-04-05,Bengaluru,South,CUST-1106,Regular,Beauty & Personal Care,SKU-BP-503,2,19.56,0.1,Credit Card,Completed,4.8,1
 TXN-10453,2025-01-14,Bengaluru,South,CUST-1226,Regular,Electronics,SKU-EL-103,1,130.24,0.1,Digital Wallet,Completed,3.4,4
@@ -942,15 +942,15 @@ TXN-11082,2025-02-04,Mumbai,West,CUST-1067,New,Groceries,SKU-GR-303,3,11.85,0.1,
 TXN-10881,2025-04-13,Mumbai,West,CUST-1345,Loyalty,Groceries,SKU-GR-303,3,11.79,0.1,Digital Wallet,Returned,4.8,2
 TXN-11166,2025-01-08,Hyderabad,South,CUST-1138,Loyalty,Home & Kitchen,SKU-HK-403,3,212.93,0.05,Debit Card,Completed,3.0,7
 TXN-10624,2025-06-25,Bengaluru,South,CUST-1311,Regular,Beauty & Personal Care,SKU-BP-503,2,19.8,0.0,UPI,Completed,3.5,3
-TXN-10346,2025-05-17,Delhi,North,CUST-1327,Vip,Home & Kitchen,SKU-HK-401,1,151.67,0.1,Credit Card,Cancelled,4.1,2
+TXN-10346,2025-05-17,Delhi,North,CUST-1327,VIP,Home & Kitchen,SKU-HK-401,1,151.67,0.1,Credit Card,Cancelled,4.1,2
 TXN-11063,2025-03-23,Bengaluru,South,CUST-1279,Regular,Beauty & Personal Care,SKU-BP-502,1,62.27,0.3,Credit Card,Completed,4.6,3
 TXN-10263,2025-07-18,Mumbai,West,CUST-1118,Loyalty,Electronics,SKU-EL-101,3,459.95,0.0,Digital Wallet,Completed,4.0,1
-TXN-10151,2025-12-10,Mumbai,West,CUST-1264,Vip,Groceries,SKU-GR-303,3,12.46,0.0,Credit Card,Returned,4.1,1
-TXN-10473,2025-07-02,Bengaluru,South,CUST-1067,Vip,Electronics,SKU-EL-103,4,124.6,0.0,Credit Card,Returned,3.4,4
+TXN-10151,2025-12-10,Mumbai,West,CUST-1264,VIP,Groceries,SKU-GR-303,3,12.46,0.0,Credit Card,Returned,4.1,1
+TXN-10473,2025-07-02,Bengaluru,South,CUST-1067,VIP,Electronics,SKU-EL-103,4,124.6,0.0,Credit Card,Returned,3.4,4
 TXN-10641,2025-03-11,Pune,West,CUST-1314,Regular,Beauty & Personal Care,SKU-BP-502,2,61.47,0.3,Credit Card,Completed,4.3,2
-TXN-11163,2025-08-01,Mumbai,West,CUST-1144,Vip,Beauty & Personal Care,SKU-BP-502,2,64.36,0.05,UPI,Returned,4.0,3
+TXN-11163,2025-08-01,Mumbai,West,CUST-1144,VIP,Beauty & Personal Care,SKU-BP-502,2,64.36,0.05,UPI,Returned,4.0,3
 TXN-10551,2025-04-17,Delhi,North,CUST-1035,New,Apparel,SKU-AP-204,2,125.41,0.0,Unknown,Completed,3.1,2
-TXN-10489,2025-06-29,Mumbai,West,CUST-1241,Vip,Apparel,SKU-AP-203,1,34.94,0.1,Digital Wallet,Returned,3.4,7
+TXN-10489,2025-06-29,Mumbai,West,CUST-1241,VIP,Apparel,SKU-AP-203,1,34.94,0.1,Digital Wallet,Returned,3.4,7
 TXN-11114,2025-12-08,Hyderabad,South,CUST-1088,New,Apparel,SKU-AP-202,3,92.64,0.2,UPI,Completed,4.2,3
 TXN-10147,2025-06-22,Mumbai,West,CUST-1221,Regular,Groceries,SKU-GR-303,1,11.66,0.1,Debit Card,Completed,3.7,4
 TXN-10403,2025-04-01,Pune,West,CUST-1337,Regular,Beauty & Personal Care,SKU-BP-502,2,66.82,0.0,UPI,Completed,3.9,2
@@ -965,7 +965,7 @@ TXN-10198,2025-12-08,Hyderabad,South,GUEST,Regular,Electronics,SKU-EL-101,1,441.
 TXN-10884,2025-02-01,Bengaluru,South,CUST-1192,Loyalty,Apparel,SKU-AP-201,5,52.76,0.05,Credit Card,Completed,4.4,5
 TXN-10280,2025-11-16,Mumbai,West,CUST-1323,Loyalty,Apparel,SKU-AP-204,1,118.08,0.1,Debit Card,Completed,3.9,5
 TXN-10294,2025-05-24,Pune,West,CUST-1248,Loyalty,Home & Kitchen,SKU-HK-401,2,144.73,0.05,Debit Card,Completed,4.4,3
-TXN-11122,2025-02-13,Mumbai,West,CUST-1293,Vip,Beauty & Personal Care,SKU-BP-502,1,62.47,0.0,Debit Card,Completed,4.2,7
+TXN-11122,2025-02-13,Mumbai,West,CUST-1293,VIP,Beauty & Personal Care,SKU-BP-502,1,62.47,0.0,Debit Card,Completed,4.2,7
 TXN-10401,2025-11-28,Hyderabad,South,CUST-1027,Regular,Groceries,SKU-GR-302,2,42.27,0.0,Credit Card,Completed,4.4,0
 TXN-10123,2025-01-11,Delhi,North,CUST-1056,New,Home & Kitchen,SKU-HK-402,3,76.89,0.2,UPI,Completed,4.2,2
 TXN-10203,2025-01-18,Delhi,North,CUST-1178,Loyalty,Home & Kitchen,SKU-HK-403,3,212.09,0.1,Digital Wallet,Completed,4.3,1
@@ -976,38 +976,38 @@ TXN-11161,2025-07-17,Delhi,North,CUST-1138,Regular,Home & Kitchen,SKU-HK-401,5,1
 TXN-10385,2025-10-21,Mumbai,West,CUST-1042,New,Groceries,SKU-GR-303,3,11.9,0.05,Debit Card,Completed,4.7,0
 TXN-10855,2025-05-10,Delhi,North,CUST-1201,New,Beauty & Personal Care,SKU-BP-503,3,19.34,0.0,UPI,Returned,4.6,3
 TXN-10220,2025-03-26,Mumbai,West,CUST-1230,Loyalty,Electronics,SKU-EL-101,1,457.4,0.0,Cash,Completed,4.4,4
-TXN-10642,2025-10-24,Hyderabad,South,CUST-1071,Vip,Beauty & Personal Care,SKU-BP-503,2,18.57,0.0,Cash,Completed,5.0,0
+TXN-10642,2025-10-24,Hyderabad,South,CUST-1071,VIP,Beauty & Personal Care,SKU-BP-503,2,18.57,0.0,Cash,Completed,5.0,0
 TXN-10002,2025-12-30,Bengaluru,South,CUST-1126,New,Apparel,SKU-AP-204,1,119.28,0.0,Cash,Completed,4.6,0
 TXN-10113,2025-09-27,Mumbai,West,CUST-1190,Regular,Apparel,SKU-AP-201,1,56.18,0.0,Digital Wallet,Completed,4.7,0
 TXN-10699,2025-01-13,Pune,West,CUST-1270,Regular,Beauty & Personal Care,SKU-BP-501,2,28.37,0.1,UPI,Completed,4.6,1
-TXN-10952,2025-05-17,Mumbai,West,CUST-1313,Vip,Apparel,SKU-AP-202,3,92.56,0.25,Debit Card,Completed,4.7,0
+TXN-10952,2025-05-17,Mumbai,West,CUST-1313,VIP,Apparel,SKU-AP-202,3,92.56,0.25,Debit Card,Completed,4.7,0
 TXN-11112,2025-06-24,Hyderabad,South,CUST-1011,New,Groceries,SKU-GR-301,2,19.29,0.1,Debit Card,Completed,5.0,1
 TXN-10442,2025-01-21,Mumbai,West,CUST-1203,Regular,Groceries,SKU-GR-302,1,43.65,0.2,UPI,Completed,4.0,1
-TXN-10664,2025-10-28,Mumbai,West,GUEST,Vip,Apparel,SKU-AP-202,1,89.65,0.0,UPI,Completed,3.6,5
-TXN-11129,2025-02-02,Mumbai,West,CUST-1339,Vip,Groceries,SKU-GR-301,1,18.79,0.15,Credit Card,Returned,3.1,1
+TXN-10664,2025-10-28,Mumbai,West,GUEST,VIP,Apparel,SKU-AP-202,1,89.65,0.0,UPI,Completed,3.6,5
+TXN-11129,2025-02-02,Mumbai,West,CUST-1339,VIP,Groceries,SKU-GR-301,1,18.79,0.15,Credit Card,Returned,3.1,1
 TXN-10318,2025-02-24,Hyderabad,South,CUST-1350,Regular,Apparel,SKU-AP-204,3,115.21,0.1,Unknown,Completed,3.8,5
-TXN-10710,2025-12-16,Hyderabad,South,CUST-1131,Vip,Electronics,SKU-EL-101,1,431.7,0.0,Debit Card,Cancelled,4.2,7
+TXN-10710,2025-12-16,Hyderabad,South,CUST-1131,VIP,Electronics,SKU-EL-101,1,431.7,0.0,Debit Card,Cancelled,4.2,7
 TXN-10973,2025-03-20,Delhi,North,CUST-1206,Loyalty,Apparel,SKU-AP-201,10,55.17,0.0,Credit Card,Completed,3.4,2
 TXN-10633,2025-08-17,Bengaluru,South,CUST-1336,Loyalty,Apparel,SKU-AP-204,8,114.94,0.0,Cash,Completed,4.0,2
-TXN-11140,2025-01-06,Bengaluru,South,CUST-1244,Loyalty,Groceries,SKU-GR-302,3,42.29,0.1,UPI,Completed,4.0,4
+TXN-11140,2025-01-06,Bengaluru,South,CUST-1244,Loyalty,Groceries,SKU-GR-302,3,42.27,0.1,UPI,Completed,4.0,4
 TXN-10646,2025-12-01,Mumbai,West,GUEST,New,Groceries,SKU-GR-303,2,12.33,0.05,Credit Card,Returned,5.0,1
 TXN-11013,2025-09-04,Hyderabad,South,CUST-1172,Regular,Electronics,SKU-EL-101,1,458.17,0.05,UPI,Completed,3.4,4
 TXN-10557,2025-01-05,Bengaluru,South,CUST-1256,Regular,Beauty & Personal Care,SKU-BP-503,1,18.65,0.05,UPI,Completed,3.8,4
-TXN-10682,2025-09-19,Delhi,North,CUST-1291,Vip,Apparel,SKU-AP-203,1,36.09,0.15,UPI,Completed,4.2,6
-TXN-10578,2025-02-26,Hyderabad,South,CUST-1258,Vip,Electronics,SKU-EL-102,2,910.18,0.0,Debit Card,Returned,4.6,2
+TXN-10682,2025-09-19,Delhi,North,CUST-1291,VIP,Apparel,SKU-AP-203,1,36.09,0.15,UPI,Completed,4.2,6
+TXN-10578,2025-02-26,Hyderabad,South,CUST-1258,VIP,Electronics,SKU-EL-102,2,910.18,0.0,Debit Card,Returned,4.6,2
 TXN-10525,2025-05-24,Delhi,North,CUST-1035,Regular,Home & Kitchen,SKU-HK-401,1,150.09,0.0,Debit Card,Completed,3.6,2
-TXN-11060,2025-12-28,Bengaluru,South,CUST-1071,Regular,Home & Kitchen,SKU-HK-403,1,212.89,0.0,UPI,Completed,4.6,2
-TXN-10541,2025-11-04,Hyderabad,South,CUST-1041,Vip,Home & Kitchen,SKU-HK-403,1,217.07,0.1,Unknown,Returned,4.2,3
-TXN-10749,2025-03-03,Pune,West,CUST-1171,Vip,Groceries,SKU-GR-302,5,42.13,0.15,UPI,Completed,4.2,1
+TXN-11060,2025-12-28,Bengaluru,South,CUST-1071,Regular,Home & Kitchen,SKU-HK-403,1,212.43,0.0,UPI,Completed,4.6,2
+TXN-10541,2025-11-04,Hyderabad,South,CUST-1041,VIP,Home & Kitchen,SKU-HK-403,1,217.07,0.1,Unknown,Returned,4.2,3
+TXN-10749,2025-03-03,Pune,West,CUST-1171,VIP,Groceries,SKU-GR-302,5,42.13,0.15,UPI,Completed,4.2,1
 TXN-11143,2025-07-25,Delhi,North,CUST-1293,Loyalty,Apparel,SKU-AP-201,2,52.42,0.05,Credit Card,Completed,4.7,0
-TXN-10485,2025-08-05,Hyderabad,South,CUST-1320,Vip,Apparel,SKU-AP-202,3,88.34,0.2,UPI,Returned,3.7,5
-TXN-10096,2025-02-26,Hyderabad,South,CUST-1038,Vip,Apparel,SKU-AP-203,1,36.13,0.2,UPI,Completed,4.9,1
-TXN-11021,2025-01-23,Mumbai,West,CUST-1327,Vip,Home & Kitchen,SKU-HK-402,1,74.03,0.1,Unknown,Completed,2.8,6
+TXN-10485,2025-08-05,Hyderabad,South,CUST-1320,VIP,Apparel,SKU-AP-202,3,88.34,0.2,UPI,Returned,3.7,5
+TXN-10096,2025-02-26,Hyderabad,South,CUST-1038,VIP,Apparel,SKU-AP-203,1,36.13,0.2,UPI,Completed,4.9,1
+TXN-11021,2025-01-23,Mumbai,West,CUST-1327,VIP,Home & Kitchen,SKU-HK-402,1,74.03,0.1,Unknown,Completed,2.8,6
 TXN-10564,2025-09-20,Bengaluru,South,CUST-1342,New,Electronics,SKU-EL-103,2,134.19,0.25,Debit Card,Completed,3.9,3
-TXN-10743,2025-10-18,Bengaluru,South,CUST-1214,Vip,Beauty & Personal Care,SKU-BP-503,1,20.18,0.3,UPI,Completed,3.6,1
+TXN-10743,2025-10-18,Bengaluru,South,CUST-1214,VIP,Beauty & Personal Care,SKU-BP-503,1,20.18,0.3,UPI,Completed,3.6,1
 TXN-10864,2025-05-14,Pune,West,CUST-1332,Regular,Apparel,SKU-AP-202,8,88.19,0.0,Unknown,Completed,4.3,0
-TXN-10892,2025-06-07,Pune,West,CUST-1028,Vip,Home & Kitchen,SKU-HK-401,2,139.6,0.25,Debit Card,Completed,3.6,5
-TXN-11039,2025-01-24,Delhi,North,CUST-1016,Vip,Home & Kitchen,SKU-HK-402,2,75.1,0.05,UPI,Completed,4.1,1
+TXN-10892,2025-06-07,Pune,West,CUST-1028,VIP,Home & Kitchen,SKU-HK-401,2,139.6,0.25,Debit Card,Completed,3.6,5
+TXN-11039,2025-01-24,Delhi,North,CUST-1016,VIP,Home & Kitchen,SKU-HK-402,2,75.1,0.05,UPI,Completed,4.1,1
 TXN-10207,2025-04-02,Pune,West,CUST-1326,Regular,Apparel,SKU-AP-201,1,55.02,0.0,UPI,Completed,3.6,4
 TXN-10871,2025-12-28,Pune,West,CUST-1304,Regular,Home & Kitchen,SKU-HK-402,4,76.81,0.2,Debit Card,Completed,4.8,0
 TXN-10398,2025-10-05,Bengaluru,South,CUST-1285,New,Electronics,SKU-EL-102,4,943.12,0.1,UPI,Returned,4.0,4
@@ -1020,7 +1020,7 @@ TXN-10726,2025-06-01,Mumbai,West,CUST-1106,New,Electronics,SKU-EL-104,2,248.99,0
 TXN-10684,2025-07-15,Mumbai,West,CUST-1206,Loyalty,Electronics,SKU-EL-104,1,259.44,0.05,Credit Card,Completed,4.2,2
 TXN-10099,2025-12-15,Mumbai,West,CUST-1279,Loyalty,Groceries,SKU-GR-302,2,43.44,0.15,Credit Card,Pending,4.7,3
 TXN-10805,2025-09-09,Hyderabad,South,CUST-1096,Regular,Home & Kitchen,SKU-HK-402,1,75.54,0.15,Credit Card,Completed,4.9,0
-TXN-10407,2025-05-18,Bengaluru,South,CUST-1015,Regular,Apparel,SKU-AP-202,1,89.105,0.15,Debit Card,Completed,4.2,2
+TXN-10407,2025-05-18,Bengaluru,South,CUST-1015,Regular,Apparel,SKU-AP-202,1,88.88,0.15,Debit Card,Completed,4.2,2
 TXN-10503,2025-12-13,Bengaluru,South,GUEST,New,Beauty & Personal Care,SKU-BP-503,2,19.25,0.1,Digital Wallet,Returned,4.4,3
 TXN-11072,2025-01-13,Delhi,North,CUST-1113,Regular,Home & Kitchen,SKU-HK-402,10,77.7,0.2,UPI,Completed,4.2,1
 TXN-11057,2025-09-12,Bengaluru,South,CUST-1332,Loyalty,Groceries,SKU-GR-302,1,40.13,0.0,Digital Wallet,Cancelled,5.0,1
@@ -1035,14 +1035,14 @@ TXN-10379,2025-12-11,Mumbai,West,CUST-1230,New,Home & Kitchen,SKU-HK-401,10,139.
 TXN-10289,2025-09-23,Pune,West,CUST-1307,Regular,Beauty & Personal Care,SKU-BP-503,1,20.35,0.1,UPI,Completed,5.0,0
 TXN-10419,2025-03-17,Delhi,North,CUST-1227,Regular,Home & Kitchen,SKU-HK-403,3,215.61,0.0,UPI,Completed,4.2,0
 TXN-10392,2025-07-29,Bengaluru,South,CUST-1212,Loyalty,Groceries,SKU-GR-303,3,11.9,0.0,Debit Card,Returned,4.2,0
-TXN-10593,2025-02-10,Delhi,North,CUST-1248,Vip,Apparel,SKU-AP-204,1,121.58,0.1,Credit Card,Cancelled,3.7,5
-TXN-11087,2025-09-08,Hyderabad,South,CUST-1192,Vip,Home & Kitchen,SKU-HK-402,2,73.31,0.1,Debit Card,Completed,4.2,1
-TXN-10648,2025-02-27,Pune,West,CUST-1248,Vip,Apparel,SKU-AP-203,1,33.93,0.0,UPI,Cancelled,4.2,5
+TXN-10593,2025-02-10,Delhi,North,CUST-1248,VIP,Apparel,SKU-AP-204,1,121.58,0.1,Credit Card,Cancelled,3.7,5
+TXN-11087,2025-09-08,Hyderabad,South,CUST-1192,VIP,Home & Kitchen,SKU-HK-402,2,73.31,0.1,Debit Card,Completed,4.2,1
+TXN-10648,2025-02-27,Pune,West,CUST-1248,VIP,Apparel,SKU-AP-203,1,33.93,0.0,UPI,Cancelled,4.2,5
 TXN-10521,2025-10-06,Bengaluru,South,CUST-1035,Regular,Beauty & Personal Care,SKU-BP-503,10,18.57,0.2,UPI,Returned,3.7,3
 TXN-10065,2025-01-25,Mumbai,West,CUST-1125,New,Beauty & Personal Care,SKU-BP-502,1,63.13,0.0,UPI,Completed,4.4,0
-TXN-10015,2025-05-04,Mumbai,West,CUST-1099,Regular,Electronics,SKU-EL-103,3,130.24,0.05,Credit Card,Completed,4.6,1
-TXN-11065,2025-08-19,Mumbai,West,CUST-1165,Vip,Home & Kitchen,SKU-HK-402,1,71.41,0.05,Debit Card,Cancelled,4.7,1
-TXN-10493,2025-06-22,Delhi,North,GUEST,Loyalty,Apparel,SKU-AP-203,2,34.91,0.15,UPI,Completed,4.8,2
+TXN-10015,2025-05-04,Mumbai,West,CUST-1099,Regular,Electronics,SKU-EL-103,3,131.05,0.05,Credit Card,Completed,4.6,1
+TXN-11065,2025-08-19,Mumbai,West,CUST-1165,VIP,Home & Kitchen,SKU-HK-402,1,71.41,0.05,Debit Card,Cancelled,4.7,1
+TXN-10493,2025-06-22,Delhi,North,GUEST,Loyalty,Apparel,SKU-AP-203,2,34.89,0.15,UPI,Completed,4.8,2
 TXN-10380,2025-03-22,Delhi,North,CUST-1232,Regular,Beauty & Personal Care,SKU-BP-503,3,18.85,0.1,UPI,Completed,4.2,0
 TXN-10188,2025-12-03,Bengaluru,South,CUST-1233,Regular,Groceries,SKU-GR-303,3,12.48,0.0,Credit Card,Returned,4.7,0
 TXN-10764,2025-01-31,Bengaluru,South,CUST-1132,Loyalty,Beauty & Personal Care,SKU-BP-502,1,66.87,0.0,Debit Card,Completed,3.7,5
@@ -1060,19 +1060,19 @@ TXN-10270,2025-01-26,Bengaluru,South,CUST-1169,Regular,Home & Kitchen,SKU-HK-403
 TXN-10996,2025-08-26,Pune,West,CUST-1126,Loyalty,Electronics,SKU-EL-102,3,912.27,0.0,Credit Card,Completed,3.5,1
 TXN-10202,2025-11-21,Hyderabad,South,CUST-1308,Loyalty,Electronics,SKU-EL-104,2,250.9,0.15,UPI,Completed,4.2,2
 TXN-10162,2025-01-16,Delhi,North,CUST-1238,Loyalty,Beauty & Personal Care,SKU-BP-503,4,19.23,0.0,UPI,Completed,4.3,2
-TXN-10730,2025-10-31,Hyderabad,South,CUST-1225,Vip,Apparel,SKU-AP-204,1,116.91,0.05,Digital Wallet,Completed,3.4,2
-TXN-10402,2025-02-12,Pune,West,CUST-1181,Vip,Beauty & Personal Care,SKU-BP-503,1,18.97,0.0,UPI,Returned,4.4,0
+TXN-10730,2025-10-31,Hyderabad,South,CUST-1225,VIP,Apparel,SKU-AP-204,1,116.91,0.05,Digital Wallet,Completed,3.4,2
+TXN-10402,2025-02-12,Pune,West,CUST-1181,VIP,Beauty & Personal Care,SKU-BP-503,1,18.97,0.0,UPI,Returned,4.4,0
 TXN-10703,2025-03-02,Bengaluru,South,CUST-1168,Loyalty,Beauty & Personal Care,SKU-BP-503,5,20.41,0.0,UPI,Completed,4.2,1
-TXN-11130,2025-11-29,Delhi,North,CUST-1095,Vip,Home & Kitchen,SKU-HK-402,1,73.31,0.3,UPI,Completed,4.7,1
+TXN-11130,2025-11-29,Delhi,North,CUST-1095,VIP,Home & Kitchen,SKU-HK-402,1,73.31,0.3,UPI,Completed,4.7,1
 TXN-10566,2025-05-19,Mumbai,West,CUST-1327,Regular,Apparel,SKU-AP-202,2,91.16,0.0,Digital Wallet,Completed,5.0,0
 TXN-11022,2025-09-12,Pune,West,GUEST,Loyalty,Electronics,SKU-EL-102,4,866.16,0.0,Debit Card,Completed,4.1,2
-TXN-11026,2025-09-27,Bengaluru,South,CUST-1163,Vip,Beauty & Personal Care,SKU-BP-501,8,29.13,0.2,Unknown,Completed,4.3,0
+TXN-11026,2025-09-27,Bengaluru,South,CUST-1163,VIP,Beauty & Personal Care,SKU-BP-501,8,29.13,0.2,Unknown,Completed,4.3,0
 TXN-11105,2025-10-08,Bengaluru,South,CUST-1025,Regular,Home & Kitchen,SKU-HK-402,1,75.1,0.1,Cash,Completed,4.0,2
 TXN-10206,2025-11-30,Bengaluru,South,CUST-1251,Regular,Home & Kitchen,SKU-HK-403,2,217.61,0.3,Digital Wallet,Completed,4.5,1
 TXN-10035,2025-11-26,Mumbai,West,CUST-1306,New,Beauty & Personal Care,SKU-BP-501,2,27.35,0.05,Credit Card,Completed,3.7,5
 TXN-10776,2025-11-15,Hyderabad,South,CUST-1007,New,Electronics,SKU-EL-101,4,465.5,0.0,Cash,Completed,4.3,0
 TXN-10509,2025-04-01,Delhi,North,CUST-1230,Loyalty,Electronics,SKU-EL-101,1,452.62,0.2,Credit Card,Completed,4.8,2
-TXN-10092,2025-11-11,Bengaluru,South,CUST-1136,Loyalty,Home & Kitchen,SKU-HK-402,1,75.04499999999999,0.3,Cash,Completed,4.3,1
+TXN-10092,2025-11-11,Bengaluru,South,CUST-1136,Loyalty,Home & Kitchen,SKU-HK-402,1,74.9,0.3,Cash,Completed,4.3,1
 TXN-10898,2025-12-11,Pune,West,CUST-1150,Regular,Electronics,SKU-EL-102,1,934.97,0.2,Cash,Completed,4.2,1
 TXN-10565,2025-05-23,Delhi,North,CUST-1282,Loyalty,Groceries,SKU-GR-302,1,41.18,0.05,Debit Card,Cancelled,4.4,1
 TXN-10777,2025-10-21,Mumbai,West,CUST-1275,Regular,Groceries,SKU-GR-302,1,43.01,0.0,UPI,Completed,3.8,2
@@ -1080,18 +1080,18 @@ TXN-10242,2025-04-26,Mumbai,West,CUST-1306,Loyalty,Apparel,SKU-AP-204,5,123.3,0.
 TXN-10014,2025-09-07,Bengaluru,South,CUST-1194,New,Groceries,SKU-GR-302,3,42.36,0.1,Debit Card,Cancelled,4.2,5
 TXN-10316,2025-06-19,Delhi,North,CUST-1290,Regular,Apparel,SKU-AP-202,1,91.42,0.25,UPI,Completed,3.3,5
 TXN-10601,2025-09-15,Delhi,North,CUST-1050,Regular,Electronics,SKU-EL-102,1,913.16,0.2,Credit Card,Completed,4.1,3
-TXN-10388,2025-01-28,Mumbai,West,CUST-1306,Vip,Groceries,SKU-GR-302,1,41.65,0.0,Credit Card,Completed,3.8,4
+TXN-10388,2025-01-28,Mumbai,West,CUST-1306,VIP,Groceries,SKU-GR-302,1,41.65,0.0,Credit Card,Completed,3.8,4
 TXN-10167,2025-07-10,Pune,West,CUST-1327,Regular,Groceries,SKU-GR-301,1,18.22,0.3,Digital Wallet,Completed,5.0,0
 TXN-10841,2025-09-29,Bengaluru,South,CUST-1036,Loyalty,Beauty & Personal Care,SKU-BP-502,3,66.01,0.0,UPI,Cancelled,4.2,3
-TXN-10647,2025-11-03,Pune,West,CUST-1349,Vip,Groceries,SKU-GR-301,2,17.85,0.0,UPI,Completed,3.4,0
+TXN-10647,2025-11-03,Pune,West,CUST-1349,VIP,Groceries,SKU-GR-301,2,17.85,0.0,UPI,Completed,3.4,0
 TXN-11155,2025-07-06,Delhi,North,CUST-1136,Regular,Beauty & Personal Care,SKU-BP-502,2,65.05,0.0,Debit Card,Completed,3.2,6
 TXN-10832,2025-12-22,Mumbai,West,CUST-1154,Loyalty,Groceries,SKU-GR-303,1,12.26,0.0,Credit Card,Completed,4.1,3
 TXN-10563,2025-05-20,Delhi,North,CUST-1045,Loyalty,Groceries,SKU-GR-303,2,11.6,0.1,UPI,Completed,5.0,1
 TXN-10687,2025-05-26,Bengaluru,South,CUST-1229,Regular,Groceries,SKU-GR-301,1,18.99,0.05,UPI,Returned,4.6,0
 TXN-10190,2025-12-20,Bengaluru,South,CUST-1143,Regular,Home & Kitchen,SKU-HK-403,3,210.6,0.1,Digital Wallet,Completed,4.5,1
-TXN-10976,2025-02-09,Delhi,North,CUST-1080,Vip,Groceries,SKU-GR-303,2,11.52,0.0,Digital Wallet,Completed,4.1,4
-TXN-10700,2025-07-18,Pune,West,CUST-1040,Vip,Electronics,SKU-EL-104,2,250.81,0.05,Credit Card,Completed,4.0,2
-TXN-10511,2025-04-29,Mumbai,West,CUST-1077,Vip,Beauty & Personal Care,SKU-BP-503,4,19.46,0.1,UPI,Completed,3.2,6
+TXN-10976,2025-02-09,Delhi,North,CUST-1080,VIP,Groceries,SKU-GR-303,2,11.52,0.0,Digital Wallet,Completed,4.1,4
+TXN-10700,2025-07-18,Pune,West,CUST-1040,VIP,Electronics,SKU-EL-104,2,250.86,0.05,Credit Card,Completed,4.0,2
+TXN-10511,2025-04-29,Mumbai,West,CUST-1077,VIP,Beauty & Personal Care,SKU-BP-503,4,19.46,0.1,UPI,Completed,3.2,6
 TXN-11083,2025-07-20,Bengaluru,South,CUST-1091,New,Groceries,SKU-GR-303,10,12.26,0.0,Digital Wallet,Completed,4.7,1
 TXN-10857,2025-02-07,Hyderabad,South,CUST-1248,Regular,Electronics,SKU-EL-104,4,236.8,0.1,Cash,Completed,4.2,2
 TXN-10748,2025-06-02,Mumbai,West,CUST-1301,New,Apparel,SKU-AP-203,2,34.12,0.0,Cash,Completed,4.1,5

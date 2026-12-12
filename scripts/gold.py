@@ -25,8 +25,8 @@ SEGMENTS = ["VIP", "Loyalty", "Regular", "New"]
 ORDER_STATUSES = ["Completed", "Returned", "Cancelled", "Pending"]
 DISCOUNT_TIERS = [
     "0% (Full Price)",
-    "1%-10% (Low)",
-    "11%-20% (Medium)",
+    "1%–10% (Low)",
+    "11%–20% (Medium)",
     ">20% (Deep)",
 ]
 

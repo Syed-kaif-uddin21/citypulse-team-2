@@ -14,7 +14,7 @@ def load_data():
 
     if "Discount_Tier" not in df.columns:
         bins = [-0.01, 0.0, 0.10, 0.20, 1.0]
-        labels = ["0% (Full Price)", "1%-10% (Low)", "11%-20% (Medium)", ">20% (Deep)"]
+        labels = ["0% (Full Price)", "1%–10% (Low)", "11%–20% (Medium)", ">20% (Deep)"]
         df["Discount_Tier"] = pd.cut(df["Discount_Pct"], bins=bins, labels=labels)
 
     return df
@@ -272,7 +272,12 @@ def plot_delivery_vs_rating(df):
 
 def plot_discount_tier(completed):
     """10. Bar chart of Average Net Revenue per Order by discount tier."""
-    tier_rev = completed.groupby("Discount_Tier", observed=False)["Net_Revenue"].mean()
+    tier_order = ["0% (Full Price)", "1%–10% (Low)", "11%–20% (Medium)", ">20% (Deep)"]
+    tier_rev = (
+        completed.groupby("Discount_Tier", observed=False)["Net_Revenue"]
+        .mean()
+        .reindex(tier_order)
+    )
 
     plt.figure(figsize=(8, 5))
     plt.bar(tier_rev.index.astype(str), tier_rev.values, color="#319795")
