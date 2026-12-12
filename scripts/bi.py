@@ -125,6 +125,124 @@ def plot_top5_skus(completed):
     plt.close()
 
 
+def plot_monthly_trend(completed):
+    """5. Line chart of monthly Net Revenue with MoM growth annotations."""
+    monthly = completed.groupby("Order_Month")["Net_Revenue"].sum().sort_index()
+    mom_growth = monthly.pct_change() * 100
+
+    plt.figure(figsize=(10, 5))
+    plt.plot(monthly.index, monthly.values, marker="o", color="#2b6cb0", linewidth=2)
+
+    for month, rev, growth in zip(monthly.index, monthly.values, mom_growth.values):
+        if pd.notna(growth):
+            plt.text(
+                month,
+                rev + 600,
+                f"{growth:+.1f}%",
+                ha="center",
+                va="bottom",
+                fontsize=8,
+            )
+
+    plt.title("Monthly Net Revenue Trend & MoM Growth (2025)")
+    plt.xlabel("Order Month")
+    plt.ylabel("Net Revenue ($)")
+    plt.xticks(rotation=45)
+    plt.tight_layout()
+    plt.savefig("reports/05_monthly_trend.png", dpi=150)
+    plt.close()
+
+
+def plot_day_of_week(completed):
+    """6. Bar chart of order count by weekday (Monday to Sunday)."""
+    day_order = [
+        "Monday",
+        "Tuesday",
+        "Wednesday",
+        "Thursday",
+        "Friday",
+        "Saturday",
+        "Sunday",
+    ]
+    dow_counts = (
+        completed["Order_DayOfWeek"]
+        .value_counts()
+        .reindex(day_order)
+    )
+
+    plt.figure(figsize=(9, 5))
+    plt.bar(dow_counts.index, dow_counts.values, color="#dd6b20")
+    plt.title("Completed Order Count by Day of Week")
+    plt.xlabel("Day of Week")
+    plt.ylabel("Order Count")
+    plt.xticks(rotation=25)
+    plt.tight_layout()
+    plt.savefig("reports/06_day_of_week.png", dpi=150)
+    plt.close()
+
+
+def plot_segment_value(completed):
+    """7. Grouped bar chart comparing Net Revenue and AOV by customer segment."""
+    seg = (
+        completed.groupby("Customer_Segment")
+        .agg(Net_Revenue=("Net_Revenue", "sum"), AOV=("Net_Revenue", "mean"))
+        .sort_values(by="Net_Revenue", ascending=False)
+    )
+
+    x = list(range(len(seg)))
+    width = 0.35
+
+    fig, ax1 = plt.subplots(figsize=(9, 5))
+    ax2 = ax1.twinx()
+
+    bars1 = ax1.bar(
+        [i - width / 2 for i in x],
+        seg["Net_Revenue"],
+        width=width,
+        color="#2b6cb0",
+        label="Net Revenue ($)",
+    )
+    bars2 = ax2.bar(
+        [i + width / 2 for i in x],
+        seg["AOV"],
+        width=width,
+        color="#38a169",
+        label="AOV ($)",
+    )
+
+    ax1.set_title("Net Revenue and AOV by Customer Segment")
+    ax1.set_xlabel("Customer Segment")
+    ax1.set_ylabel("Total Net Revenue ($)", color="#2b6cb0")
+    ax2.set_ylabel("Average Order Value ($)", color="#38a169")
+    ax1.set_xticks(x)
+    ax1.set_xticklabels(seg.index)
+
+    lines1, labels1 = ax1.get_legend_handles_labels()
+    lines2, labels2 = ax2.get_legend_handles_labels()
+    ax1.legend(lines1 + lines2, labels1 + labels2, loc="upper right")
+
+    plt.tight_layout()
+    plt.savefig("reports/07_segment_value.png", dpi=150)
+    plt.close()
+
+
+def plot_order_status(df):
+    """8. Pie chart of order status distribution."""
+    status_counts = df["Order_Status"].value_counts()
+
+    plt.figure(figsize=(7, 6))
+    plt.pie(
+        status_counts.values,
+        labels=status_counts.index,
+        autopct="%1.1f%%",
+        startangle=140,
+    )
+    plt.title("Order Status Distribution")
+    plt.tight_layout()
+    plt.savefig("reports/08_order_status.png", dpi=150)
+    plt.close()
+
+
 def main():
     df = load_data()
     completed = df[df["Order_Status"] == "Completed"].copy()
@@ -133,7 +251,11 @@ def main():
     plot_city_revenue(completed)
     plot_category_revenue(completed)
     plot_top5_skus(completed)
-    print("Generated charts 1-4 in reports/")
+    plot_monthly_trend(completed)
+    plot_day_of_week(completed)
+    plot_segment_value(completed)
+    plot_order_status(df)
+    print("Generated charts 1-8 in reports/")
 
 
 if __name__ == "__main__":
